@@ -1,0 +1,27 @@
+train extracts needed: 10 (0 cached)
+  extracted pristine.second.rmaefull_s1_ft_second in 9s
+  extracted variant.second.varsigft_s1 in 10s
+  extracted sigreg.second.scratch_s1 in 10s
+  extracted pristine.second.theirenv_ft_s1 in 10s
+  extracted variant.second.cw30_s1_ft_second in 10s
+  extracted variant.second.varradialmy_s1_ft_second in 11s
+  extracted variant.second.segft_cw30_s1_ft_second in 11s
+  extracted variant.second.varft_s1 in 11s
+  extracted pristine.second.theirenv_ft_s2 in 4s
+  extracted pristine.second.theirenv_ft_s3 in 6s
+set1 val   disagreement %: all 8.74 +- 0.37 [7.88-9.65] | Car 6.90 Ped 15.82 Cyc 12.79
+set1 train disagreement %: all 6.60 +- 0.34 [6.02-7.30] | Car 4.66 Ped 14.56 Cyc 7.78
+set1 train @val thr: all 7.75
+   sigreg.second.scratch_s1                      train Car 92.28 Ped 70.29 Cyc 85.57 mAP 82.72 | val mAP 66.04
+   pristine.second.theirenv_ft_s1                train Car 92.75 Ped 72.06 Cyc 87.77 mAP 84.19 | val mAP 67.11
+   variant.second.varft_s1                       train Car 92.37 Ped 71.02 Cyc 87.80 mAP 83.73 | val mAP 66.43
+   variant.second.varsigft_s1                    train Car 92.81 Ped 74.11 Cyc 87.62 mAP 84.85 | val mAP 65.97
+   variant.second.varradialmy_s1_ft_second       train Car 92.54 Ped 72.10 Cyc 85.65 mAP 83.43 | val mAP 66.58
+   pristine.second.rmaefull_s1_ft_second         train Car 92.39 Ped 70.46 Cyc 86.25 mAP 83.03 | val mAP 66.13
+   variant.second.cw30_s1_ft_second              train Car 92.13 Ped 69.79 Cyc 85.53 mAP 82.48 | val mAP 66.85
+   variant.second.segft_cw30_s1_ft_second        train Car 92.47 Ped 71.58 Cyc 85.13 mAP 83.06 | val mAP 66.16
+set2 val   disagreement %: all 8.81 +- 0.29 [8.30-9.39] | Car 7.00 Ped 15.75 Cyc 12.93
+set2 train pending (missing 7 train inferences)
+set3 val   disagreement %: all 8.89 +- 0.32 [8.35-9.76] | Car 6.95 Ped 16.34 Cyc 13.08
+set3 train pending (missing 7 train inferences)
+wrote /mnt/sda1/up2093/deep/teacher_disagreement.json

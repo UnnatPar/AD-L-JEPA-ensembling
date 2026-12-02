@@ -1,0 +1,19 @@
+pristine.second.theirenv_ft_s1                ext 67.1148 official 67.1148 | max class err 5.0e-05 OK
+pristine.second.theirenv_ft_s2                ext 66.9174 official 66.9174 | max class err 2.8e-05 OK
+pristine.second.theirenv_ft_s3                ext 67.8522 official 67.8522 | max class err 4.5e-05 OK
+pristine.second.theirenv_ft_s4                ext 65.9954 official 65.9954 | max class err 3.7e-05 OK
+pristine.second.theirenv_ft_s5                ext 66.9511 official 66.9511 | max class err 2.3e-05 OK
+pristine.second.theirenv_ft_s6                ext 67.1203 official 67.1203 | max class err 4.3e-05 OK
+pristine.second.theirenv_ft_s7                ext 66.2078 official 66.2078 | max class err 4.4e-05 OK
+pristine.second.theirenv_ft_s8                ext 66.3292 official 66.3292 | max class err 3.2e-05 OK
+variant.second_kdpv_rel.kdpv_rel_s1           ext 67.2413 official 67.2413 | max class err 4.8e-05 OK
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+The keyword argument 'parallel=True' was specified but no transformation for parallel execution was possible.
+
+
+File "../adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py", line 122:
+@numba.jit(nopython=True, parallel=True)
+def d3_box_overlap_kernel(boxes, qboxes, rinc, criterion=-1):
+^
+
+registered 1 new runs

@@ -1,0 +1,14 @@
+34:SEC = [k for k in E if '.pv_rcnn.' not in k and '.second_k' not in k]   # KD students excluded (2026-11-08)
+=== REFRESH ext 2026-11-08T14:23:55-05:00 ===
+exit 0
+=== REFRESH stats 2026-11-08T14:24:10-05:00 ===
+exit 0
+=== REFRESH analyze 2026-11-08T14:31:28-05:00 ===
+exit 0
+=== REFRESH proof 2026-11-08T14:32:16-05:00 ===
+exit 0
+=== REFRESH struct 2026-11-08T14:32:46-05:00 ===
+exit 0
+=== REFRESH ens 2026-11-08T14:35:05-05:00 ===
+exit 0
+=== REFRESH DONE 2026-11-08T15:04:43-05:00 ===

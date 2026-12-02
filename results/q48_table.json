@@ -1,0 +1,128 @@
+{
+ "note": "Re-evaluation table, 8 seeds per method (q48 s1-8; AD-L-JEPA theirenv_ft s1-8). mAP KITTI val mod 3D R40. perm = exact one-sided vs no pretraining; Holm over the 3 comparisons. eb3 = mean of max over all C(8,3) subsets. Paper table uses two-sided exact perm + Holm (matches ledger analysis 1).",
+ "rows": {
+  "scratch": {
+   "mean": 65.699075,
+   "sd": 0.5389963364572052,
+   "eb3": 66.18365,
+   "p_b3_reach_adl_table": 0.375,
+   "adl_table": 66.36,
+   "original": 65.35,
+   "delta": 0.0,
+   "perm": null,
+   "holm": null,
+   "per_class_mean": {
+    "car": 81.6098125,
+    "ped": 50.139775,
+    "cyc": 65.3477
+   }
+  },
+  "also": {
+   "mean": 66.3397,
+   "sd": 0.6058499271979104,
+   "eb3": 66.91254107142856,
+   "p_b3_reach_adl_table": 0.8214285714285714,
+   "adl_table": 66.64,
+   "original": 67.68,
+   "delta": 0.640625,
+   "per_class_mean": {
+    "car": 81.5954,
+    "ped": 49.921275,
+    "cyc": 67.502475
+   },
+   "perm_one_sided": 0.022377622377622378,
+   "holm_one_sided": 0.044755244755244755,
+   "perm_two_sided": 0.044755244755244755,
+   "holm_two_sided": 0.08951048951048951
+  },
+  "occmae": {
+   "mean": 66.23895,
+   "sd": 0.7301622911576341,
+   "eb3": 66.91337678571428,
+   "p_b3_reach_adl_table": 0.6428571428571429,
+   "adl_table": 67.08,
+   "original": 68.24,
+   "delta": 0.5398750000000092,
+   "per_class_mean": {
+    "car": 81.51638750000001,
+    "ped": 50.3277,
+    "cyc": 66.872825
+   },
+   "perm_one_sided": 0.056643356643356645,
+   "holm_one_sided": 0.056643356643356645,
+   "perm_two_sided": 0.11328671328671329,
+   "holm_two_sided": 0.11328671328671329
+  },
+  "adljepa": {
+   "mean": 66.81101157794807,
+   "sd": 0.6052342452488677,
+   "eb3": 67.35063598256568,
+   "p_b3_reach_adl_table": 0.0,
+   "adl_table": 67.92,
+   "original": 67.92,
+   "delta": 1.1119365779480717,
+   "per_class_mean": {
+    "car": 81.66437499999999,
+    "ped": 51.4237125,
+    "cyc": 67.34495
+   },
+   "perm_one_sided": 0.0011655011655011655,
+   "holm_one_sided": 0.0034965034965034965,
+   "perm_two_sided": 0.002331002331002331,
+   "holm_two_sided": 0.006993006993006993
+  }
+ },
+ "pooled_seed_sd": {
+  "car": 0.19104389477851144,
+  "ped": 1.0763145221865418,
+  "cyc": 1.437507119609699,
+  "mAP": 0.6239023657693835
+ },
+ "cyc_gain_vs_scratch": {
+  "also": 2.1547750000000008,
+  "occmae": 1.5251250000000027,
+  "adljepa": 1.997249999999994
+ },
+ "between_methods_two_sided": {
+  "adljepa-occmae": {
+   "delta": 0.5720615779480624,
+   "p": 0.11017871017871018,
+   "holm": 0.33053613053613057
+  },
+  "adljepa-also": {
+   "delta": 0.47131157794807166,
+   "p": 0.14048174048174047,
+   "holm": 0.33053613053613057
+  },
+  "also-occmae": {
+   "delta": 0.10074999999999079,
+   "p": 0.7605283605283605,
+   "holm": 0.7605283605283605
+  }
+ },
+ "per_class_delta_vs_scratch": {
+  "also": {
+   "car": -0.014412500000005934,
+   "ped": -0.2184999999999988,
+   "cyc": 2.1547750000000008
+  },
+  "occmae": {
+   "car": -0.09342499999999632,
+   "ped": 0.1879249999999999,
+   "cyc": 1.5251250000000027
+  },
+  "adljepa": {
+   "car": 0.054562499999988745,
+   "ped": 1.2839375000000004,
+   "cyc": 1.997249999999994
+  }
+ },
+ "best_single_seed": {
+  "scratch": 66.7647,
+  "also": 67.3444,
+  "occmae": 67.2113,
+  "adljepa_n24": 67.85219465049364,
+  "adljepa_n8": 67.85219465049364
+ },
+ "note2": "best_single_seed: max mAP over seeds (scratch/also/occmae n=8; adljepa n=24 and n=8, identical). per_class_delta_vs_scratch from per_class_mean. Added 2026-11-21 for paper tables tab:repro/tab:sig."
+}

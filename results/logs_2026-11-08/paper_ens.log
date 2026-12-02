@@ -1,0 +1,36 @@
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+E1. random 8-recipe ensembles (n=60): mean 71.17 sd 0.34 min 70.39 max 71.93 | paper 8-family: 71.39 / 71.48 / 71.72 -> percentile of 71.39: 73, of 70.97 (8 theirenv seeds): 28
+    leave out sigreg.second.scratch_s1                      71.25
+    leave out pristine.second.theirenv_ft_s1                71.04
+    leave out variant.second.varft_s1                       71.28
+    leave out variant.second.varsigft_s1                    71.55
+    leave out variant.second.varradialmy_s1_ft_second       71.32
+    leave out pristine.second.rmaefull_s1_ft_second         71.30
+    leave out variant.second.cw30_s1_ft_second              71.27
+    leave out variant.second.segft_cw30_s1_ft_second        71.13
+E1b. theirenv_ft, all 28 subsets of K=2: mean 69.03 sd 0.52 min 68.02 max 69.97
+E1b. theirenv_ft, all 70 subsets of K=4: mean 70.43 sd 0.30 min 69.69 max 71.01
+E1b. theirenv_ft, all 1 subsets of K=8: mean 70.97 sd 0.00 min 70.97 max 70.97
+     (8 families seed 1/2/3: 71.39 / 71.48 / 71.72)
+
+E2. coin model, tau fitted at K=8: 0.380
+    K= 1  recall obs 75.00%  pred 75.00% | per-object corr 1.000 | fused mAP 66.23
+    K= 2  recall obs 76.36%  pred 79.39% | per-object corr 0.970 | fused mAP 68.71
+    K= 3  recall obs 77.08%  pred 75.30% | per-object corr 0.975 | fused mAP 69.91
+    K= 4  recall obs 77.24%  pred 77.66% | per-object corr 0.978 | fused mAP 70.72
+    K= 6  recall obs 77.08%  pred 77.00% | per-object corr 0.982 | fused mAP 70.69
+    K= 8  recall obs 77.72%  pred 76.65% | per-object corr 0.973 | fused mAP 71.00
+    K=12  recall obs 77.87%  pred 77.93% | per-object corr 0.976 | fused mAP 71.38
+    K=16  recall obs 78.22%  pred 77.35% | per-object corr 0.973 | fused mAP 71.62
+    K=24  recall obs 78.14%  pred 77.58% | per-object corr 0.970 | fused mAP 71.66
+
+K-curve: A 71.84 B 5.72 R2 0.989 | fit without K=1: A 71.92 B 6.20 R2 0.970 -> K=1 predicted 65.72 (observed 66.23)
+    K= 1 mean 66.23 sd 0.71 recall obs 75.00%
+    K= 2 mean 68.71 sd 0.68 recall obs 76.36%
+    K= 3 mean 69.91 sd 0.69 recall obs 77.08%
+    K= 4 mean 70.72 sd 0.59 recall obs 77.24%
+    K= 6 mean 70.69 sd 0.16 recall obs 77.08%
+    K= 8 mean 71.00 sd 0.22 recall obs 77.72%
+    K=12 mean 71.38 sd 0.20 recall obs 77.87%
+    K=16 mean 71.62 sd 0.21 recall obs 78.22%
+    K=24 mean 71.66 sd 0.25 recall obs 78.14%

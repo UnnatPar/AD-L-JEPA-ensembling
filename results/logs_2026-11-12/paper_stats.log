@@ -1,0 +1,67 @@
+/mnt/sda1/up2093/adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py:10: NumbaDeprecationWarning: The 'nopython' keyword argument was not supplied to the 'numba.jit' decorator. The implicit default value for this argument is currently False, but it will be changed to True in Numba 0.59.0. See https://numba.readthedocs.io/en/stable/reference/deprecation.html#deprecation-of-object-mode-fall-back-behaviour-when-using-jit for details.
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+S0. 95 healthy SECOND detectors in 22 recipes (>= 3 seeds each)
+   variant.second.varft                         n=3 mean 66.74 sd 0.57 best 67.40
+   sigreg.second.released                       n=3 mean 66.74 sd 0.83 best 67.48
+   variant.second.pubssl_varft                  n=3 mean 66.69 sd 0.89 best 67.68
+   pristine.second.theirenv_ft                  n=24 mean 66.69 sd 0.63 best 67.85
+   variant.second.varradialmy_ft_second         n=3 mean 66.65 sd 0.21 best 66.88
+   variant.second.cw30_ft_second                n=3 mean 66.63 sd 0.77 best 67.27
+   variant.second.varsigft                      n=3 mean 66.53 sd 0.49 best 66.82
+   variant.second.mysigft                       n=3 mean 66.50 sd 0.33 best 66.88
+   pristine.second.psiglj2ft                    n=3 mean 66.42 sd 0.59 best 66.80
+   sigreg.second.ftpp005                        n=5 mean 66.32 sd 0.38 best 66.90
+   variant.second.varradial_ft_second           n=3 mean 66.31 sd 1.08 best 67.27
+   variant.second.segft_cw30_ft_second          n=3 mean 66.20 sd 1.04 best 67.26
+   sigreg.second.scratch                        n=3 mean 66.13 sd 0.10 best 66.24
+   pristine.second.rmaefull_ft_second           n=3 mean 66.11 sd 0.58 best 66.68
+   pristine.second.adljradial_ft_second         n=3 mean 66.09 sd 0.58 best 66.76
+   variant.second.varbaseft                     n=3 mean 65.96 sd 0.51 best 66.55
+   pristine.second.psigft                       n=3 mean 65.88 sd 0.62 best 66.36
+   pristine.second.pristine_full                n=3 mean 65.86 sd 1.37 best 67.13
+   sigreg.second.g5                             n=3 mean 65.75 sd 0.14 best 65.89
+   pristine.second.psigljft                     n=3 mean 65.66 sd 1.12 best 66.44
+   sigreg.second.base                           n=9 mean 65.65 sd 0.60 best 66.60
+   pristine.second.psigplft                     n=3 mean 65.59 sd 0.34 best 65.85
+
+S1. seed sd 0.67 mAP; recipe sd 0.27 (95% boot CI 0.18-0.57); ICC 0.14; F(21,73)=1.67 p=0.057
+    range of recipe means 1.15; permutation p (shuffled recipe labels) = 0.926
+
+S2. pair deltas by type (|dmAP|, object disagreement %)
+   a same init, other FT seed       pairs  291 | |dmAP| mean 0.72 median 0.63 p90 1.45 | disagree 8.55% (sd 0.29)
+   b same recipe, other SSL seed    pairs   88 | |dmAP| mean 0.76 median 0.63 p90 1.60 | disagree 8.80% (sd 0.35)
+   c different recipe               pairs 4086 | |dmAP| mean 0.82 median 0.69 p90 1.68 | disagree 8.89% (sd 0.31)
+   across - within recipe: |dmAP| +0.090 (perm p 0.125) | disagreement +0.282 pts (perm p 0.000)
+
+S3. arms (mAP per seed; per class Car/Ped/Cyc means)
+   AD-L-JEPA (original recipe)    67.11 65.92 66.64 67.58 67.00 66.07 66.61 65.55 66.60 66.79 66.77 66.92 66.43 65.40 66.80 67.39 67.62 67.85 66.00 66.95 67.12 66.21 66.33 66.94 mean 66.69 sd 0.63 | per class 81.67 / 51.40 / 67.01
+   released ckpt, our code        65.85 67.48 66.89 mean 66.74 sd 0.83 | per class 81.57 / 51.98 / 66.66
+   zero-token variant (varft)     66.43 67.40 66.40 mean 66.74 sd 0.57 | per class 81.53 / 51.83 / 66.87
+   KD loss off (control)          67.06 67.02 66.96 mean 67.01 sd 0.05 | per class 81.75 / 52.19 / 67.09
+   KD 8-family teacher            67.52 68.43 67.73 mean 67.89 sd 0.48 | per class 80.35 / 54.38 / 68.95
+   rel: KD loss off (control)     67.77 67.23 65.30 mean 66.77 sd 1.30 | per class 81.47 / 51.91 / 66.93
+   rel: KD 8-family teacher       67.85 67.52 68.02 mean 67.79 sd 0.26 | per class 80.14 / 55.42 / 67.82
+   rel: KD PV-RCNN teacher        67.24 67.52 67.82 mean 67.53 sd 0.29 | per class 79.77 / 54.01 / 68.79
+   rel: KD same-recipe teacher    67.52 67.30 67.32 mean 67.38 sd 0.12 | per class 79.85 / 53.77 / 68.52
+   KD 8-family teacher        - KD loss off (control)        d +0.88 | boot 95% CI -0.70..+2.71, P(d<=0) 0.145 | exact perm p 0.050 | Welch t 3.16
+   KD 8-family teacher        - AD-L-JEPA (original recipe)  d +1.20 | boot 95% CI -0.35..+2.64, P(d<=0) 0.074 | exact perm p 0.002 | Welch t 3.94
+   KD 8-family teacher        - zero-token variant (varft)   d +1.15 | boot 95% CI -0.52..+2.86, P(d<=0) 0.069 | exact perm p 0.050 | Welch t 2.68
+   AD-L-JEPA (original recipe) - zero-token variant (varft)   d -0.05 | boot 95% CI -1.11..+1.20, P(d<=0) 0.538 | exact perm p 0.548 | Welch t -0.15
+   AD-L-JEPA (original recipe) - released ckpt, our code      d -0.05 | boot 95% CI -1.25..+0.89, P(d<=0) 0.569 | exact perm p 0.537 | Welch t -0.10
+   rel: KD PV-RCNN teacher    - released ckpt, our code      d +0.79 | boot 95% CI -1.45..+2.84, P(d<=0) 0.238 | exact perm p 0.100 | Welch t 1.56
+   rel: KD PV-RCNN teacher    - AD-L-JEPA (original recipe)  d +0.84 | boot 95% CI -0.70..+2.69, P(d<=0) 0.139 | exact perm p 0.011 | Welch t 3.97
+   rel: KD PV-RCNN teacher    - rel: KD loss off (control)   d +0.76 | boot 95% CI -1.42..+3.18, P(d<=0) 0.194 | exact perm p 0.200 | Welch t 0.99
+   rel: KD 8-family teacher   - released ckpt, our code      d +1.06 | boot 95% CI -1.34..+3.30, P(d<=0) 0.211 | exact perm p 0.050 | Welch t 2.11
+   rel: KD 8-family teacher   - AD-L-JEPA (original recipe)  d +1.10 | boot 95% CI -0.77..+2.78, P(d<=0) 0.115 | exact perm p 0.002 | Welch t 5.65
+   rel: KD 8-family teacher   - rel: KD loss off (control)   d +1.03 | boot 95% CI -1.23..+3.09, P(d<=0) 0.166 | exact perm p 0.100 | Welch t 1.34
+   rel: KD same-recipe teacher - released ckpt, our code      d +0.64 | boot 95% CI -1.67..+2.86, P(d<=0) 0.349 | exact perm p 0.150 | Welch t 1.33
+   rel: KD same-recipe teacher - AD-L-JEPA (original recipe)  d +0.69 | boot 95% CI -1.06..+2.43, P(d<=0) 0.266 | exact perm p 0.028 | Welch t 4.73
+   rel: KD same-recipe teacher - rel: KD loss off (control)   d +0.61 | boot 95% CI -1.46..+2.77, P(d<=0) 0.288 | exact perm p 0.350 | Welch t 0.81
+   rel: KD loss off (control) - released ckpt, our code      d +0.03 | boot 95% CI -2.02..+1.37, P(d<=0) 0.520 | exact perm p 0.500 | Welch t 0.03
+   rel: KD loss off (control) - AD-L-JEPA (original recipe)  d +0.08 | boot 95% CI -1.61..+1.32, P(d<=0) 0.479 | exact perm p 0.445 | Welch t 0.10
+
+   power: seed sd 0.67, drive-noise sd of a seed-averaged difference 0.36
+   delta 0.30 mAP -> > 40 (drive noise floor) seeds per arm
+   delta 0.50 mAP -> > 40 (drive noise floor) seeds per arm
+   delta 0.75 mAP -> > 40 (drive noise floor) seeds per arm
+   delta 1.00 mAP -> 29 seeds per arm

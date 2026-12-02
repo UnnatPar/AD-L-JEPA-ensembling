@@ -1,0 +1,6 @@
+full-val mAP: {'sigreg.second.base_s1': 66.42, 'sigreg.second.base_s2': 64.89, 'sigreg.second.base_s3': 66.6, 'sigreg.second.nest_c1_f2': 65.49, 'sigreg.second.nest_c1_f3': 65.58, 'sigreg.second.nest_c2_f2': 64.84, 'sigreg.second.nest_c2_f3': 65.85, 'sigreg.second.nest_c3_f2': 65.82, 'sigreg.second.nest_c3_f3': 65.35}
+n=1  seed-split sd of diff 0.85 | drive-bootstrap sd (fixed split) 0.82 | combined sd 1.14
+n=2  seed-split sd of diff 0.57 | drive-bootstrap sd (fixed split) 0.58 | combined sd 0.79
+n=3  seed-split sd of diff 0.51 | drive-bootstrap sd (fixed split) 0.48 | combined sd 0.68
+n=4  seed-split sd of diff 0.44 | drive-bootstrap sd (fixed split) 0.41 | combined sd 0.59
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):

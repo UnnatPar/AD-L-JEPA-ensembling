@@ -1,0 +1,82 @@
+{
+ "paper_reported": 67.92,
+ "authors_ckpt_our_eval": 67.91,
+ "null_arms": {
+  "n": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "seed_sd": [
+   0.85,
+   0.57,
+   0.51,
+   0.44
+  ],
+  "drive_sd": [
+   0.82,
+   0.58,
+   0.48,
+   0.41
+  ]
+ },
+ "sigma_run": 0.6,
+ "claimed_gains": [
+  [
+   1.56,
+   "AD-L-JEPA vs scratch"
+  ],
+  [
+   0.72,
+   "vs Occupancy-MAE"
+  ],
+  [
+   0.28,
+   "vs ALSO"
+  ]
+ ],
+ "best_single": 67.85219465049364,
+ "mean_single": 66.21135589916646,
+ "n_detectors": 74,
+ "orig8_ens": 70.97,
+ "arms": {
+  "AD-L-JEPA (original recipe)": [
+   67.11,
+   66.92,
+   67.85
+  ],
+  "zero-token variant (varft)": [
+   66.43,
+   67.4,
+   66.4
+  ],
+  "KD loss off (control)": [
+   67.06,
+   67.02,
+   66.96
+  ],
+  "KD 8-family teacher": [
+   67.52,
+   68.43,
+   67.73
+  ]
+ },
+ "teacher_8fam": 71.39,
+ "pv6_ens": 74.93,
+ "midfusion_k8l5": 67.54,
+ "orig8_ens_rescore": 69.23,
+ "orig8_seeds": [
+  67.11,
+  66.92,
+  67.85,
+  66.0,
+  66.95,
+  67.12,
+  66.21,
+  66.33
+ ],
+ "kdpv_rel": [
+  67.24
+ ]
+}

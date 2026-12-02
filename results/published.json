@@ -1,0 +1,5 @@
+{
+  "note": "Published KITTI val moderate 3D AP R40 mAP (Car/Ped/Cyc) for SECOND. adl_table = AD-L-JEPA paper Table 1 (their re-runs, best of 3); original = each method's own paper (ALSO Table 2a; Occupancy-MAE Table V, whose scratch row is copied from ALSO's 65.35; AD-L-JEPA Table 1).",
+  "adl_table": {"scratch": 66.36, "also": 66.64, "occmae": 67.08, "adljepa": 67.92},
+  "original": {"scratch": 65.35, "also": 67.68, "occmae": 68.24, "adljepa": 67.92}
+}

@@ -1,0 +1,361 @@
+{
+ "pool": [
+  "q48.scratch_te_s1",
+  "q48.scratch_te_s2",
+  "q48.scratch_te_s3",
+  "q48.scratch_te_s4",
+  "q48.scratch_te_s5",
+  "q48.scratch_te_s6",
+  "q48.scratch_te_s7",
+  "q48.scratch_te_s8",
+  "q48.scratch_te_s9",
+  "q48.scratch_te_s10",
+  "q48.scratch_te_s11",
+  "q48.scratch_te_s12",
+  "q48.scratch_te_s13",
+  "q48.scratch_te_s14",
+  "q48.scratch_te_s15",
+  "q48.scratch_te_s16",
+  "q48.scratch_te_s17",
+  "q48.scratch_te_s18",
+  "q48.scratch_te_s19",
+  "q48.scratch_te_s20",
+  "q48.scratch_te_s21",
+  "q48.scratch_te_s22",
+  "q48.scratch_te_s23",
+  "q48.scratch_te_s24",
+  "q48.also_te_s1",
+  "q48.also_te_s2",
+  "q48.also_te_s3",
+  "q48.also_te_s4",
+  "q48.also_te_s5",
+  "q48.also_te_s6",
+  "q48.also_te_s7",
+  "q48.also_te_s8",
+  "q48.also_te_s9",
+  "q48.also_te_s10",
+  "q48.also_te_s11",
+  "q48.also_te_s12",
+  "q48.also_te_s13",
+  "q48.also_te_s14",
+  "q48.also_te_s15",
+  "q48.also_te_s16",
+  "q48.also_te_s17",
+  "q48.also_te_s18",
+  "q48.also_te_s19",
+  "q48.also_te_s20",
+  "q48.also_te_s21",
+  "q48.also_te_s22",
+  "q48.also_te_s23",
+  "q48.also_te_s24",
+  "q48.occmae_te_s1",
+  "q48.occmae_te_s2",
+  "q48.occmae_te_s3",
+  "q48.occmae_te_s4",
+  "q48.occmae_te_s5",
+  "q48.occmae_te_s6",
+  "q48.occmae_te_s7",
+  "q48.occmae_te_s8",
+  "q48.occmae_te_s9",
+  "q48.occmae_te_s10",
+  "q48.occmae_te_s11",
+  "q48.occmae_te_s12",
+  "q48.occmae_te_s13",
+  "q48.occmae_te_s14",
+  "q48.occmae_te_s15",
+  "q48.occmae_te_s16",
+  "q48.occmae_te_s17",
+  "q48.occmae_te_s18",
+  "q48.occmae_te_s19",
+  "q48.occmae_te_s20",
+  "q48.occmae_te_s21",
+  "q48.occmae_te_s22",
+  "q48.occmae_te_s23",
+  "q48.occmae_te_s24",
+  "pristine.second.theirenv_ft_s1",
+  "pristine.second.theirenv_ft_s2",
+  "pristine.second.theirenv_ft_s3",
+  "pristine.second.theirenv_ft_s4",
+  "pristine.second.theirenv_ft_s5",
+  "pristine.second.theirenv_ft_s6",
+  "pristine.second.theirenv_ft_s7",
+  "pristine.second.theirenv_ft_s8",
+  "pristine.second.theirenv_ft_s9",
+  "pristine.second.theirenv_ft_s10",
+  "pristine.second.theirenv_ft_s11",
+  "pristine.second.theirenv_ft_s12",
+  "pristine.second.theirenv_ft_s13",
+  "pristine.second.theirenv_ft_s14",
+  "pristine.second.theirenv_ft_s15",
+  "pristine.second.theirenv_ft_s16",
+  "pristine.second.theirenv_ft_s17",
+  "pristine.second.theirenv_ft_s18",
+  "pristine.second.theirenv_ft_s19",
+  "pristine.second.theirenv_ft_s20",
+  "pristine.second.theirenv_ft_s21",
+  "pristine.second.theirenv_ft_s22",
+  "pristine.second.theirenv_ft_s23",
+  "pristine.second.theirenv_ft_s24"
+ ],
+ "n_detectors": 96,
+ "thresholds_f1": {
+  "Car": [
+   0.7382066249847412,
+   0.6891031861305237,
+   0.7648438215255737
+  ],
+  "Pedestrian": [
+   0.5402310192584991,
+   0.4994453489780426,
+   0.5959515571594238
+  ],
+  "Cyclist": [
+   0.5622734427452087,
+   0.4982348084449768,
+   0.625244140625
+  ]
+ },
+ "rules": {
+  "F1-optimal (paper)": {
+   "found_rate": 0.7516562879459158,
+   "cuts": {
+    "0.05-0.95": {
+     "all": 0.2708476912474156,
+     "never": 0.12434774047454958,
+     "always": 0.6048045682780349,
+     "Car": 0.2160274320548641,
+     "Pedestrian": 0.4928119608970673,
+     "Cyclist": 0.3547794117647059
+    },
+    "0.1-0.9": {
+     "all": 0.20823077680417446,
+     "never": 0.14699222211282859,
+     "always": 0.644777001082997,
+     "Car": 0.1634493268986538,
+     "Pedestrian": 0.3893041978148361,
+     "Cyclist": 0.2775735294117647
+    },
+    "0.2-0.8": {
+     "all": 0.13714679531357685,
+     "never": 0.17810377079846412,
+     "always": 0.6847494338879591,
+     "Car": 0.10515621031242063,
+     "Pedestrian": 0.2639447958596895,
+     "Cyclist": 0.1948529411764706
+    },
+    "0.025-0.975": {
+     "all": 0.3100324899084375,
+     "never": 0.10997341734764202,
+     "always": 0.5799940927439204,
+     "Car": 0.2508255016510033,
+     "Pedestrian": 0.5485911443358252,
+     "Cyclist": 0.40441176470588236
+    }
+   },
+   "any_disagreement": 0.3945062518460175,
+   "disagree_same": 0.08573734755640787,
+   "disagree_diff": 0.09404456514208409
+  },
+  "F1-optimal - 0.1": {
+   "found_rate": 0.7951084637852385,
+   "cuts": {
+    "0.05-0.95": {
+     "all": 0.25223983459682975,
+     "never": 0.09461455154080929,
+     "always": 0.6531456138623609,
+     "Car": 0.19634239268478537,
+     "Pedestrian": 0.48533640023001723,
+     "Cyclist": 0.3161764705882353
+    },
+    "0.1-0.9": {
+     "all": 0.19631781037707985,
+     "never": 0.1121394112434774,
+     "always": 0.6915427783794428,
+     "Car": 0.1478282956565913,
+     "Pedestrian": 0.3956296722254169,
+     "Cyclist": 0.2610294117647059
+    },
+    "0.2-0.8": {
+     "all": 0.12858127399822783,
+     "never": 0.13882051786944963,
+     "always": 0.7325982081323226,
+     "Car": 0.09652019304038609,
+     "Pedestrian": 0.2593444508338125,
+     "Cyclist": 0.17463235294117646
+    },
+    "0.025-0.975": {
+     "all": 0.28817564241409865,
+     "never": 0.08329231072166979,
+     "always": 0.6285320468642316,
+     "Car": 0.22783845567691136,
+     "Pedestrian": 0.5370902817711328,
+     "Cyclist": 0.36580882352941174
+    }
+   },
+   "any_disagreement": 0.36821896229201534,
+   "disagree_same": 0.08059873036800493,
+   "disagree_diff": 0.08794974456587136
+  },
+  "F1-optimal + 0.1": {
+   "found_rate": 0.6609091431196876,
+   "cuts": {
+    "0.05-0.95": {
+     "all": 0.29664270946145516,
+     "never": 0.19631781037707985,
+     "always": 0.507039480161465,
+     "Car": 0.25946151892303787,
+     "Pedestrian": 0.43128234617596317,
+     "Cyclist": 0.40441176470588236
+    },
+    "0.1-0.9": {
+     "all": 0.22890617308260314,
+     "never": 0.2271339962587378,
+     "always": 0.543959830658659,
+     "Car": 0.19939039878079756,
+     "Pedestrian": 0.3364002300172513,
+     "Cyclist": 0.3125
+    },
+    "0.2-0.8": {
+     "all": 0.14925667027665648,
+     "never": 0.2631682583439992,
+     "always": 0.5875750713793443,
+     "Car": 0.12877825755651512,
+     "Pedestrian": 0.22656699252443932,
+     "Cyclist": 0.19852941176470587
+    },
+    "0.025-0.975": {
+     "all": 0.3402579501821404,
+     "never": 0.17692231958255392,
+     "always": 0.4828197302353057,
+     "Car": 0.30035560071120143,
+     "Pedestrian": 0.48936170212765956,
+     "Cyclist": 0.4411764705882353
+    }
+   },
+   "any_disagreement": 0.4333956877030619,
+   "disagree_same": 0.0930699610320861,
+   "disagree_diff": 0.10276141431379199
+  },
+  "fixed score 0.3": {
+   "found_rate": 0.8345465770732828,
+   "cuts": {
+    "0.05-0.95": {
+     "all": 0.2258540907748351,
+     "never": 0.06911489613074727,
+     "always": 0.7050310130944176,
+     "Car": 0.17805435610871223,
+     "Pedestrian": 0.43645773433007473,
+     "Cyclist": 0.24448529411764705
+    },
+    "0.1-0.9": {
+     "all": 0.17140888057497292,
+     "never": 0.08634439302943783,
+     "always": 0.7422467263955892,
+     "Car": 0.13411226822453645,
+     "Pedestrian": 0.3392754456584244,
+     "Cyclist": 0.17463235294117646
+    },
+    "0.2-0.8": {
+     "all": 0.11371467953135768,
+     "never": 0.10613370089593384,
+     "always": 0.7801516195727085,
+     "Car": 0.08636017272034544,
+     "Pedestrian": 0.23231742380678552,
+     "Cyclist": 0.13051470588235295
+    },
+    "0.025-0.975": {
+     "all": 0.2549965541006203,
+     "never": 0.061140100423353355,
+     "always": 0.6838633454760263,
+     "Car": 0.20396240792481585,
+     "Pedestrian": 0.4761357101782634,
+     "Cyclist": 0.2867647058823529
+    }
+   },
+   "any_disagreement": 0.3333661514226642,
+   "disagree_same": 0.0714846653910418,
+   "disagree_diff": 0.0779556677751888
+  },
+  "fixed score 0.5": {
+   "found_rate": 0.8013880000656362,
+   "cuts": {
+    "0.05-0.95": {
+     "all": 0.24377276754947327,
+     "never": 0.09057792655311608,
+     "always": 0.6656493058974107,
+     "Car": 0.18351536703073407,
+     "Pedestrian": 0.49223691776883266,
+     "Cyclist": 0.32169117647058826
+    },
+    "0.1-0.9": {
+     "all": 0.18804765186570838,
+     "never": 0.11036723441961209,
+     "always": 0.7015851137146796,
+     "Car": 0.13766827533655068,
+     "Pedestrian": 0.39160437032777456,
+     "Cyclist": 0.2665441176470588
+    },
+    "0.2-0.8": {
+     "all": 0.12493846608250468,
+     "never": 0.13389780446982377,
+     "always": 0.7411637294476715,
+     "Car": 0.08978917957835916,
+     "Pedestrian": 0.2622196664749856,
+     "Cyclist": 0.1948529411764706
+    },
+    "0.025-0.975": {
+     "all": 0.2782317613468544,
+     "never": 0.07905877719799154,
+     "always": 0.6427094614551541,
+     "Car": 0.21310642621285242,
+     "Pedestrian": 0.5457159286946521,
+     "Cyclist": 0.36580882352941174
+    }
+   },
+   "any_disagreement": 0.35797971842079357,
+   "disagree_same": 0.07774596444516738,
+   "disagree_diff": 0.08473397064239586
+  },
+  "any match (score > 0)": {
+   "found_rate": 0.8429428801155197,
+   "cuts": {
+    "0.05-0.95": {
+     "all": 0.22004528896327655,
+     "never": 0.06517672541104656,
+     "always": 0.7147779856256768,
+     "Car": 0.17538735077470155,
+     "Pedestrian": 0.4284071305347901,
+     "Cyclist": 0.20036764705882354
+    },
+    "0.1-0.9": {
+     "all": 0.16943979521512256,
+     "never": 0.07915723146598405,
+     "always": 0.7514029733188934,
+     "Car": 0.1332232664465329,
+     "Pedestrian": 0.3369752731454859,
+     "Cyclist": 0.15808823529411764
+    },
+    "0.2-0.8": {
+     "all": 0.11322240819139509,
+     "never": 0.0974697253125923,
+     "always": 0.7893078664960126,
+     "Car": 0.08801117602235205,
+     "Pedestrian": 0.2259919493962047,
+     "Cyclist": 0.11764705882352941
+    },
+    "0.025-0.975": {
+     "all": 0.24938466082504676,
+     "never": 0.057694201043615244,
+     "always": 0.692921138131338,
+     "Car": 0.20091440182880366,
+     "Pedestrian": 0.46808510638297873,
+     "Cyclist": 0.25183823529411764
+    }
+   },
+   "any_disagreement": 0.3255882642512553,
+   "disagree_same": 0.07062684690932076,
+   "disagree_diff": 0.07695471605059821
+  }
+ },
+ "regression_ok": true
+}

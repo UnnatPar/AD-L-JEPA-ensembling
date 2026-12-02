@@ -1,0 +1,173 @@
+/mnt/sda1/up2093/adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py:10: NumbaDeprecationWarning: The 'nopython' keyword argument was not supplied to the 'numba.jit' decorator. The implicit default value for this argument is currently False, but it will be changed to True in Numba 0.59.0. See https://numba.readthedocs.io/en/stable/reference/deprecation.html#deprecation-of-object-mode-fall-back-behaviour-when-using-jit for details.
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+q48.scratch_te_s1                    ext 65.3363 official 65.3363 err 4.0e-05 OK
+q48.scratch_te_s2                    ext 65.7863 official 65.7863 err 2.3e-05 OK
+q48.scratch_te_s3                    ext 64.9878 official 64.9878 err 3.8e-05 OK
+q48.scratch_te_s4                    ext 65.7903 official 65.7902 err 4.8e-05 OK
+q48.scratch_te_s5                    ext 65.9410 official 65.9410 err 4.6e-05 OK
+q48.scratch_te_s6                    ext 65.2681 official 65.2681 err 2.0e-05 OK
+q48.scratch_te_s7                    ext 65.7182 official 65.7182 err 4.3e-05 OK
+q48.scratch_te_s8                    ext 66.7647 official 66.7647 err 2.0e-05 OK
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/core/typed_passes.py:334: NumbaPerformanceWarning: 
+The keyword argument 'parallel=True' was specified but no transformation for parallel execution was possible.
+
+To find out why, try turning on parallel diagnostics, see https://numba.readthedocs.io/en/stable/user/parallel.html#diagnostics for help.
+
+File "../adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py", line 122:
+@numba.jit(nopython=True, parallel=True)
+def d3_box_overlap_kernel(boxes, qboxes, rinc, criterion=-1):
+^
+
+  warnings.warn(errors.NumbaPerformanceWarning(msg,
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 15 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+q48.scratch_te_s9                    ext 67.1142 official 67.1142 err 4.5e-05 OK
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 15 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+q48.scratch_te_s10                   ext 65.9391 official 65.9391 err 4.5e-05 OK
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 18 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+q48.scratch_te_s11                   ext 66.1165 official 66.1165 err 1.9e-05 OK
+q48.scratch_te_s12                   ext 66.0948 official 66.0948 err 4.8e-05 OK
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 15 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+q48.scratch_te_s13                   ext 66.4712 official 66.4711 err 3.4e-05 OK
+q48.scratch_te_s14                   ext 64.9698 official 64.9698 err 4.8e-05 OK
+q48.scratch_te_s15                   ext 65.8261 official 65.8261 err 2.0e-05 OK
+q48.scratch_te_s16                   ext 65.5917 official 65.5917 err 4.4e-05 OK
+q48.scratch_te_s17                   ext 65.2059 official 65.2059 err 3.0e-05 OK
+q48.scratch_te_s18                   ext 66.9132 official 66.9132 err 4.0e-05 OK
+q48.scratch_te_s19                   ext 65.3554 official 65.3554 err 4.5e-05 OK
+q48.scratch_te_s20                   ext 65.2355 official 65.2355 err 3.6e-05 OK
+q48.scratch_te_s21                   ext 67.2243 official 67.2243 err 3.3e-05 OK
+q48.scratch_te_s22                   ext 65.8851 official 65.8851 err 2.9e-05 OK
+q48.scratch_te_s23                   ext 66.0665 official 66.0665 err 2.2e-05 OK
+q48.scratch_te_s24                   ext 66.7249 official 66.7249 err 2.9e-05 OK
+q48.also_te_s1                       ext 65.6752 official 65.6752 err 4.2e-05 OK
+q48.also_te_s2                       ext 65.9938 official 65.9938 err 4.8e-05 OK
+q48.also_te_s3                       ext 66.6531 official 66.6531 err 4.1e-05 OK
+q48.also_te_s4                       ext 66.8811 official 66.8811 err 1.6e-05 OK
+q48.also_te_s5                       ext 67.3444 official 67.3444 err 4.6e-05 OK
+q48.also_te_s6                       ext 65.9190 official 65.9190 err 3.8e-05 OK
+q48.also_te_s7                       ext 65.7140 official 65.7140 err 2.3e-05 OK
+q48.also_te_s8                       ext 66.5370 official 66.5370 err 4.2e-05 OK
+q48.also_te_s9                       ext 66.9822 official 66.9822 err 4.8e-05 OK
+q48.also_te_s10                      ext 67.1107 official 67.1107 err 4.8e-05 OK
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 126 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/core/typed_passes.py:334: NumbaPerformanceWarning: 
+The keyword argument 'parallel=True' was specified but no transformation for parallel execution was possible.
+
+To find out why, try turning on parallel diagnostics, see https://numba.readthedocs.io/en/stable/user/parallel.html#diagnostics for help.
+
+File "../adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py", line 122:
+@numba.jit(nopython=True, parallel=True)
+def d3_box_overlap_kernel(boxes, qboxes, rinc, criterion=-1):
+^
+
+  warnings.warn(errors.NumbaPerformanceWarning(msg,
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 126 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 112 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 120 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 104 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 117 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 12 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+q48.also_te_s11                      ext 66.2278 official 66.2278 err 4.8e-05 OK
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 15 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+q48.also_te_s12                      ext 66.8784 official 66.8784 err 2.3e-05 OK
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 120 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+q48.also_te_s13                      ext 66.1395 official 66.1395 err 4.1e-05 OK
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 18 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+q48.also_te_s14                      ext 66.4345 official 66.4345 err 4.3e-05 OK
+q48.also_te_s15                      ext 64.5451 official 64.5451 err 3.2e-05 OK
+q48.also_te_s16                      ext 66.0577 official 66.0577 err 4.4e-05 OK
+q48.also_te_s17                      ext 66.4491 official 66.4491 err 4.0e-05 OK
+q48.also_te_s18                      ext 66.0382 official 66.0382 err 3.6e-05 OK
+q48.also_te_s19                      ext 66.6550 official 66.6550 err 4.9e-05 OK
+q48.also_te_s20                      ext 66.9138 official 66.9138 err 3.5e-05 OK
+q48.also_te_s21                      ext 66.5214 official 66.5214 err 4.7e-05 OK
+q48.also_te_s22                      ext 66.1791 official 66.1791 err 1.2e-05 OK
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 112 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+q48.also_te_s23                      ext 65.9488 official 65.9489 err 4.2e-05 OK
+q48.also_te_s24                      ext 66.5114 official 66.5114 err 2.8e-05 OK
+q48.occmae_te_s1                     ext 66.6753 official 66.6753 err 4.1e-05 OK
+q48.occmae_te_s2                     ext 65.4659 official 65.4659 err 3.4e-05 OK
+q48.occmae_te_s3                     ext 65.8769 official 65.8769 err 4.4e-05 OK
+q48.occmae_te_s4                     ext 67.1281 official 67.1280 err 3.2e-05 OK
+q48.occmae_te_s5                     ext 65.3186 official 65.3186 err 3.8e-05 OK
+q48.occmae_te_s6                     ext 67.2113 official 67.2113 err 3.5e-05 OK
+q48.occmae_te_s7                     ext 65.8011 official 65.8011 err 3.2e-05 OK
+q48.occmae_te_s8                     ext 66.4345 official 66.4345 err 4.8e-05 OK
+q48.occmae_te_s9                     ext 66.6605 official 66.6605 err 3.4e-05 OK
+q48.occmae_te_s10                    ext 65.6861 official 65.6861 err 4.8e-05 OK
+q48.occmae_te_s11                    ext 66.0343 official 66.0343 err 2.8e-05 OK
+q48.occmae_te_s12                    ext 66.3835 official 66.3835 err 4.2e-05 OK
+q48.occmae_te_s13                    ext 66.7758 official 66.7758 err 4.5e-05 OK
+q48.occmae_te_s14                    ext 66.0181 official 66.0181 err 4.9e-05 OK
+q48.occmae_te_s15                    ext 67.2569 official 67.2569 err 4.9e-05 OK
+q48.occmae_te_s16                    ext 66.3321 official 66.3321 err 4.9e-05 OK
+q48.occmae_te_s17                    ext 66.5205 official 66.5205 err 1.6e-05 OK
+q48.occmae_te_s18                    ext 65.1314 official 65.1314 err 4.2e-05 OK
+q48.occmae_te_s19                    ext 65.9314 official 65.9314 err 2.6e-05 OK
+q48.occmae_te_s20                    ext 67.1356 official 67.1356 err 3.7e-05 OK
+q48.occmae_te_s21                    ext 66.1221 official 66.1221 err 4.7e-05 OK
+q48.occmae_te_s22                    ext 66.0852 official 66.0852 err 4.3e-05 OK
+q48.occmae_te_s23                    ext 66.2647 official 66.2647 err 3.9e-05 OK
+q48.occmae_te_s24                    ext 66.1914 official 66.1914 err 6.4e-06 OK
+pristine.second.theirenv_ft_s1       ext 67.1148 official 67.1148 err 5.0e-05 OK
+pristine.second.theirenv_ft_s2       ext 66.9174 official 66.9174 err 2.8e-05 OK
+pristine.second.theirenv_ft_s3       ext 67.8522 official 67.8522 err 4.5e-05 OK
+pristine.second.theirenv_ft_s4       ext 65.9954 official 65.9954 err 3.7e-05 OK
+pristine.second.theirenv_ft_s5       ext 66.9511 official 66.9511 err 2.3e-05 OK
+pristine.second.theirenv_ft_s6       ext 67.1203 official 67.1203 err 4.3e-05 OK
+pristine.second.theirenv_ft_s7       ext 66.2078 official 66.2078 err 4.4e-05 OK
+pristine.second.theirenv_ft_s8       ext 66.3292 official 66.3292 err 3.2e-05 OK
+pristine.second.theirenv_ft_s9       ext 66.9425 official 66.9425 err 3.2e-05 OK
+pristine.second.theirenv_ft_s10      ext 65.9223 official 65.9222 err 3.9e-05 OK
+pristine.second.theirenv_ft_s11      ext 66.6358 official 66.6358 err 3.8e-05 OK
+pristine.second.theirenv_ft_s12      ext 67.5834 official 67.5834 err 3.2e-05 OK
+pristine.second.theirenv_ft_s13      ext 66.9990 official 66.9990 err 4.5e-05 OK
+pristine.second.theirenv_ft_s14      ext 66.0699 official 66.0699 err 3.1e-05 OK
+pristine.second.theirenv_ft_s15      ext 66.6109 official 66.6109 err 4.3e-05 OK
+pristine.second.theirenv_ft_s16      ext 65.5498 official 65.5498 err 4.4e-05 OK
+pristine.second.theirenv_ft_s17      ext 66.5972 official 66.5972 err 4.8e-05 OK
+pristine.second.theirenv_ft_s18      ext 66.7873 official 66.7873 err 4.1e-05 OK
+pristine.second.theirenv_ft_s19      ext 66.7681 official 66.7681 err 4.7e-05 OK
+pristine.second.theirenv_ft_s20      ext 66.4270 official 66.4270 err 1.7e-05 OK
+pristine.second.theirenv_ft_s21      ext 65.3971 official 65.3970 err 3.8e-05 OK
+pristine.second.theirenv_ft_s22      ext 66.7963 official 66.7963 err 4.4e-05 OK
+pristine.second.theirenv_ft_s23      ext 67.3870 official 67.3870 err 3.2e-05 OK
+pristine.second.theirenv_ft_s24      ext 67.6155 official 67.6154 err 2.7e-05 OK
+detectors 96, objects 10157 (Car 7874 Ped 1739 Cyc 544)
+C Car        n  7874 always 67.9% contested 21.6% never 10.5% (contested count 1701)
+C Pedestrian n  1739 always 30.8% contested 49.3% never 19.9% (contested count 857)
+C Cyclist    n   544 always 47.8% contested 35.5% never 16.7% (contested count 193)
+C all        n 10157 always 60.5% contested 27.1% never 12.4%
+T1 coin_all         max|obs-pred| 1.43 pp, weighted mean 0.30 pp
+T1 rasch_all        max|obs-pred| 1.07 pp, weighted mean 0.24 pp
+T1 coin_contested   max|obs-pred| 1.46 pp, weighted mean 0.57 pp
+T1 rasch_contested  max|obs-pred| 1.08 pp, weighted mean 0.43 pp
+T1 rasch_brier_con  0.1635
+T1 base_brier_con   0.2481
+T2 same method (seed twins)   pairs 1104 disagreement 8.57% obs/pred 0.906 mean|dmAP| 0.70
+T2 different methods          pairs 3456 disagreement 9.40% obs/pred 0.994 mean|dmAP| 0.78
+T3 permutation (method labels shuffled, one-sided diff>same): disagreement +0.831 pp p 0.0000 | obs/pred +0.0877 p 0.0000 | |dmAP| +0.076 p 0.0009
+ICC all                  n 10157 pbar 0.752 D same 0.0857 diff 0.0940 | rho same 0.770 diff 0.748
+ICC contested            n  2751 pbar 0.545 D same 0.2976 diff 0.3280 | rho same 0.400 diff 0.339
+ICC Car                  n  7874 pbar 0.801 D same 0.0677 diff 0.0747 | rho same 0.787 diff 0.765
+ICC contested_Car        n  1701 pbar 0.571 D same 0.2919 diff 0.3239 | rho same 0.404 diff 0.339
+ICC Pedestrian           n  1739 pbar 0.554 D same 0.1585 diff 0.1715 | rho same 0.679 diff 0.653
+ICC contested_Pedestrian n   857 pbar 0.498 D same 0.3077 diff 0.3338 | rho same 0.385 diff 0.332
+ICC Cyclist              n   544 pbar 0.665 D same 0.1146 diff 0.1272 | rho same 0.743 diff 0.715
+ICC contested_Cyclist    n   193 pbar 0.532 D same 0.3033 diff 0.3386 | rho same 0.391 diff 0.320
+done

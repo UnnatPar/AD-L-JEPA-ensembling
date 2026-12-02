@@ -1,0 +1,2260 @@
+{
+ "R": {
+  "rand8_00": {
+   "grp": [
+    "variant.second.varbaseft_s2",
+    "pristine.second.theirenv_ft_s2",
+    "pristine.second.adljradial_s2_ft_second",
+    "variant.second.varsigft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.psigft_s3",
+    "sigreg.second.scratch_s3",
+    "sigreg.second.nest_c3_f2"
+   ],
+   "mAP": 70.63911105699901,
+   "aps": [
+    83.87332700251709,
+    57.127250906933725,
+    70.91675526154624
+   ]
+  },
+  "rand8_01": {
+   "grp": [
+    "variant.second.varsigft_s2",
+    "pristine.second.psigft_s1",
+    "pristine.second.psigplft_s1",
+    "variant.second.mysigft_s3",
+    "variant.second.cw30_s1_ft_second",
+    "sigreg.second.base_s3",
+    "pristine.second.rmaefull_s2_ft_second",
+    "variant.second.varbaseft_s2"
+   ],
+   "mAP": 71.00653711645838,
+   "aps": [
+    83.93155629573361,
+    58.03260646010309,
+    71.05544859353843
+   ]
+  },
+  "rand8_02": {
+   "grp": [
+    "variant.second.varbaseft_s2",
+    "variant.second.mysigft_s1",
+    "sigreg.second.scratch_s1",
+    "pristine.second.rmaefull_s2_ft_second",
+    "pristine.second.pristine_full_s2",
+    "variant.second.varft_s2",
+    "variant.second.pubssl_varft_s3",
+    "sigreg.second.released_s2"
+   ],
+   "mAP": 71.52536607506822,
+   "aps": [
+    83.89935370684418,
+    58.46008607224269,
+    72.21665844611779
+   ]
+  },
+  "rand8_03": {
+   "grp": [
+    "variant.second.mysigft_s1",
+    "sigreg.second.scratch_s2",
+    "variant.second.varradial_s3_ft_second",
+    "pristine.second.adljradial_s1_ft_second",
+    "sigreg.second.released_s2",
+    "sigreg.second.ftpp005_s5",
+    "variant.second.pubssl_varft_s2",
+    "pristine.second.theirenv_ft_s2"
+   ],
+   "mAP": 71.64641374031804,
+   "aps": [
+    84.10750713100988,
+    57.74088228624114,
+    73.0908518037031
+   ]
+  },
+  "rand8_04": {
+   "grp": [
+    "variant.second.segft_cw30_s3_ft_second",
+    "sigreg.second.nest_c1_f2",
+    "variant.second.varft_s1",
+    "pristine.second.psigft_s2",
+    "variant.second.cw30_s1_ft_second",
+    "sigreg.second.released_s1",
+    "pristine.second.pristine_full_s3",
+    "sigreg.second.g5_s3"
+   ],
+   "mAP": 71.29581422495913,
+   "aps": [
+    83.80030721533085,
+    58.551340090292726,
+    71.5357953692538
+   ]
+  },
+  "rand8_05": {
+   "grp": [
+    "variant.second.varsigft_s3",
+    "variant.second.varradialmy_s1_ft_second",
+    "sigreg.second.nest_c1_f3",
+    "variant.second.mysigft_s1",
+    "variant.second.cw30_s3_ft_second",
+    "pristine.second.psigplft_s2",
+    "variant.second.varradial_s3_ft_second",
+    "sigreg.second.scratch_s3"
+   ],
+   "mAP": 71.12342488972241,
+   "aps": [
+    83.69616108726021,
+    57.65236264430349,
+    72.02175093760357
+   ]
+  },
+  "rand8_06": {
+   "grp": [
+    "variant.second.pubssl_varft_s3",
+    "pristine.second.adljradial_s2_ft_second",
+    "variant.second.mysigft_s3",
+    "sigreg.second.ftpp005_s5",
+    "variant.second.varradial_s3_ft_second",
+    "pristine.second.psigft_s2",
+    "variant.second.segft_cw30_s3_ft_second",
+    "pristine.second.theirenv_ft_s1"
+   ],
+   "mAP": 71.54256578429975,
+   "aps": [
+    84.04800728084561,
+    58.18348753557617,
+    72.39620253647747
+   ]
+  },
+  "rand8_07": {
+   "grp": [
+    "variant.second.varradial_s1_ft_second",
+    "variant.second.varbaseft_s2",
+    "pristine.second.psigljft_s3",
+    "variant.second.mysigft_s1",
+    "sigreg.second.scratch_s1",
+    "sigreg.second.ftpp005_s4",
+    "variant.second.segft_cw30_s3_ft_second",
+    "variant.second.varradialmy_s1_ft_second"
+   ],
+   "mAP": 71.51605412230435,
+   "aps": [
+    83.66781383032922,
+    58.455688831138076,
+    72.42465970544578
+   ]
+  },
+  "rand8_08": {
+   "grp": [
+    "pristine.second.psigplft_s3",
+    "sigreg.second.released_s2",
+    "pristine.second.rmaefull_s2_ft_second",
+    "sigreg.second.ftpp005_s1",
+    "pristine.second.adljradial_s2_ft_second",
+    "variant.second.segft_cw30_s3_ft_second",
+    "sigreg.second.nest_c3_f2",
+    "sigreg.second.scratch_s1"
+   ],
+   "mAP": 70.98489420336489,
+   "aps": [
+    83.82528538387754,
+    57.56840401254071,
+    71.56099321367641
+   ]
+  },
+  "rand8_09": {
+   "grp": [
+    "variant.second.varsigft_s1",
+    "variant.second.cw30_s1_ft_second",
+    "pristine.second.psigljft_s3",
+    "pristine.second.rmaefull_s1_ft_second",
+    "sigreg.second.ftpp005_s5",
+    "sigreg.second.released_s3",
+    "variant.second.varradial_s1_ft_second",
+    "pristine.second.pristine_full_s3"
+   ],
+   "mAP": 70.93197835149655,
+   "aps": [
+    83.91398149303984,
+    57.49107702926588,
+    71.39087653218394
+   ]
+  },
+  "rand8_10": {
+   "grp": [
+    "sigreg.second.released_s3",
+    "sigreg.second.g5_s2",
+    "variant.second.mysigft_s2",
+    "sigreg.second.base_s3",
+    "variant.second.segft_cw30_s2_ft_second",
+    "pristine.second.psigft_s2",
+    "pristine.second.rmaefull_s2_ft_second",
+    "pristine.second.pristine_full_s1"
+   ],
+   "mAP": 71.80472950275173,
+   "aps": [
+    84.038098494246,
+    58.07966810576979,
+    73.29642190823938
+   ]
+  },
+  "rand8_11": {
+   "grp": [
+    "pristine.second.psigplft_s1",
+    "pristine.second.adljradial_s3_ft_second",
+    "variant.second.pubssl_varft_s3",
+    "variant.second.varradial_s3_ft_second",
+    "pristine.second.pristine_full_s3",
+    "pristine.second.theirenv_ft_s2",
+    "pristine.second.rmaefull_s2_ft_second",
+    "pristine.second.psiglj2ft_s3"
+   ],
+   "mAP": 70.79201862627589,
+   "aps": [
+    83.98504946320854,
+    58.00009874841283,
+    70.3909076672063
+   ]
+  },
+  "rand8_12": {
+   "grp": [
+    "pristine.second.rmaefull_s3_ft_second",
+    "variant.second.varsigft_s3",
+    "pristine.second.pristine_full_s1",
+    "sigreg.second.ftpp005_s5",
+    "variant.second.mysigft_s3",
+    "variant.second.varradialmy_s3_ft_second",
+    "sigreg.second.released_s2",
+    "sigreg.second.g5_s3"
+   ],
+   "mAP": 71.56992410475287,
+   "aps": [
+    83.99436217478463,
+    59.023711550603664,
+    71.69169858887034
+   ]
+  },
+  "rand8_13": {
+   "grp": [
+    "pristine.second.pristine_full_s3",
+    "variant.second.varsigft_s2",
+    "sigreg.second.nest_c3_f3",
+    "variant.second.segft_cw30_s1_ft_second",
+    "pristine.second.theirenv_ft_s1",
+    "pristine.second.psigft_s3",
+    "variant.second.mysigft_s2",
+    "pristine.second.rmaefull_s2_ft_second"
+   ],
+   "mAP": 71.5033521172542,
+   "aps": [
+    83.99533488697107,
+    58.25171784837586,
+    72.26300361641566
+   ]
+  },
+  "rand8_14": {
+   "grp": [
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.varsigft_s1",
+    "sigreg.second.released_s3",
+    "sigreg.second.scratch_s3",
+    "variant.second.pubssl_varft_s3",
+    "variant.second.mysigft_s3",
+    "pristine.second.adljradial_s2_ft_second",
+    "variant.second.varft_s3"
+   ],
+   "mAP": 71.02783521650476,
+   "aps": [
+    83.91051001149489,
+    57.87878942570758,
+    71.29420621231178
+   ]
+  },
+  "rand8_15": {
+   "grp": [
+    "variant.second.varradialmy_s2_ft_second",
+    "pristine.second.adljradial_s3_ft_second",
+    "pristine.second.theirenv_ft_s3",
+    "variant.second.varbaseft_s2",
+    "variant.second.mysigft_s3",
+    "pristine.second.rmaefull_s1_ft_second",
+    "sigreg.second.g5_s2",
+    "sigreg.second.ftpp005_s5"
+   ],
+   "mAP": 71.32302680713924,
+   "aps": [
+    83.95066117781866,
+    58.0734897488018,
+    71.94492949479726
+   ]
+  },
+  "rand8_16": {
+   "grp": [
+    "sigreg.second.nest_c2_f2",
+    "variant.second.varradialmy_s2_ft_second",
+    "variant.second.cw30_s2_ft_second",
+    "pristine.second.psigplft_s3",
+    "variant.second.varbaseft_s3",
+    "variant.second.varsigft_s2",
+    "variant.second.varradial_s1_ft_second",
+    "pristine.second.adljradial_s1_ft_second"
+   ],
+   "mAP": 71.03134405277079,
+   "aps": [
+    83.96971100471828,
+    57.92188881134742,
+    71.20243234224665
+   ]
+  },
+  "rand8_17": {
+   "grp": [
+    "sigreg.second.ftpp005_s3",
+    "variant.second.pubssl_varft_s2",
+    "variant.second.segft_cw30_s1_ft_second",
+    "pristine.second.psigft_s3",
+    "pristine.second.rmaefull_s1_ft_second",
+    "variant.second.varbaseft_s3",
+    "sigreg.second.base_s1",
+    "pristine.second.theirenv_ft_s2"
+   ],
+   "mAP": 71.61801604434488,
+   "aps": [
+    83.9179164870117,
+    57.83505048920201,
+    73.10108115682097
+   ]
+  },
+  "rand8_18": {
+   "grp": [
+    "pristine.second.psigljft_s2",
+    "pristine.second.psiglj2ft_s3",
+    "variant.second.mysigft_s2",
+    "variant.second.pubssl_varft_s2",
+    "variant.second.varradial_s1_ft_second",
+    "pristine.second.psigplft_s3",
+    "sigreg.second.released_s1",
+    "pristine.second.pristine_full_s2"
+   ],
+   "mAP": 70.6208447634836,
+   "aps": [
+    83.88355222145117,
+    56.628401961293584,
+    71.35058010770605
+   ]
+  },
+  "rand8_19": {
+   "grp": [
+    "variant.second.varradial_s3_ft_second",
+    "variant.second.varsigft_s1",
+    "sigreg.second.ftpp005_s3",
+    "sigreg.second.g5_s1",
+    "pristine.second.adljradial_s1_ft_second",
+    "variant.second.varbaseft_s1",
+    "pristine.second.psiglj2ft_s2",
+    "pristine.second.theirenv_ft_s1"
+   ],
+   "mAP": 70.89311225459642,
+   "aps": [
+    83.86770137198656,
+    57.17793209642483,
+    71.63370329537786
+   ]
+  },
+  "rand8_20": {
+   "grp": [
+    "sigreg.second.released_s3",
+    "pristine.second.rmaefull_s2_ft_second",
+    "variant.second.varsigft_s3",
+    "variant.second.varradial_s3_ft_second",
+    "sigreg.second.ftpp005_s1",
+    "pristine.second.psiglj2ft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "sigreg.second.g5_s2"
+   ],
+   "mAP": 71.15082261245475,
+   "aps": [
+    83.85372994961332,
+    58.58416901047019,
+    71.0145688772807
+   ]
+  },
+  "rand8_21": {
+   "grp": [
+    "sigreg.second.released_s2",
+    "variant.second.varradialmy_s2_ft_second",
+    "variant.second.mysigft_s1",
+    "pristine.second.psigplft_s2",
+    "variant.second.segft_cw30_s2_ft_second",
+    "pristine.second.psigft_s1",
+    "pristine.second.adljradial_s1_ft_second",
+    "pristine.second.pristine_full_s2"
+   ],
+   "mAP": 71.12743834730053,
+   "aps": [
+    84.11918436634055,
+    57.52939017803753,
+    71.7337404975235
+   ]
+  },
+  "rand8_22": {
+   "grp": [
+    "pristine.second.adljradial_s2_ft_second",
+    "variant.second.varradialmy_s3_ft_second",
+    "variant.second.varbaseft_s3",
+    "pristine.second.psigljft_s1",
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.pubssl_varft_s2",
+    "sigreg.second.g5_s1",
+    "pristine.second.psigft_s2"
+   ],
+   "mAP": 71.25230315099044,
+   "aps": [
+    83.73188419920018,
+    58.04154429796783,
+    71.98348095580333
+   ]
+  },
+  "rand8_23": {
+   "grp": [
+    "variant.second.pubssl_varft_s2",
+    "variant.second.varbaseft_s2",
+    "pristine.second.psigljft_s2",
+    "sigreg.second.scratch_s3",
+    "variant.second.varft_s2",
+    "pristine.second.pristine_full_s2",
+    "sigreg.second.g5_s2",
+    "variant.second.varradialmy_s1_ft_second"
+   ],
+   "mAP": 70.81749546976363,
+   "aps": [
+    83.69074036777444,
+    57.94009415243998,
+    70.82165188907645
+   ]
+  },
+  "rand8_24": {
+   "grp": [
+    "variant.second.varft_s2",
+    "pristine.second.psiglj2ft_s1",
+    "variant.second.mysigft_s1",
+    "pristine.second.adljradial_s2_ft_second",
+    "variant.second.cw30_s3_ft_second",
+    "pristine.second.psigft_s3",
+    "sigreg.second.released_s3",
+    "variant.second.varsigft_s2"
+   ],
+   "mAP": 71.62142418969586,
+   "aps": [
+    84.0750204717754,
+    59.19478839942026,
+    71.5944636978919
+   ]
+  },
+  "rand8_25": {
+   "grp": [
+    "variant.second.varbaseft_s3",
+    "sigreg.second.released_s3",
+    "variant.second.varft_s1",
+    "pristine.second.psiglj2ft_s2",
+    "pristine.second.adljradial_s3_ft_second",
+    "variant.second.varsigft_s3",
+    "sigreg.second.ftpp005_s3",
+    "variant.second.cw30_s1_ft_second"
+   ],
+   "mAP": 71.34233617624646,
+   "aps": [
+    83.79661077856277,
+    58.724040409682765,
+    71.50635734049386
+   ]
+  },
+  "rand8_26": {
+   "grp": [
+    "sigreg.second.nest_c3_f3",
+    "sigreg.second.ftpp005_s2",
+    "pristine.second.psigft_s2",
+    "sigreg.second.scratch_s3",
+    "sigreg.second.released_s3",
+    "variant.second.pubssl_varft_s2",
+    "pristine.second.psigljft_s1",
+    "sigreg.second.g5_s2"
+   ],
+   "mAP": 71.31060193729277,
+   "aps": [
+    83.92136113574992,
+    57.9734357713386,
+    72.03700890478981
+   ]
+  },
+  "rand8_27": {
+   "grp": [
+    "variant.second.varsigft_s1",
+    "variant.second.pubssl_varft_s1",
+    "pristine.second.psigplft_s1",
+    "sigreg.second.released_s1",
+    "sigreg.second.ftpp005_s5",
+    "variant.second.varradialmy_s1_ft_second",
+    "sigreg.second.nest_c3_f3",
+    "sigreg.second.g5_s1"
+   ],
+   "mAP": 70.77750402677562,
+   "aps": [
+    84.097626552629,
+    56.471011624939834,
+    71.76387390275805
+   ]
+  },
+  "rand8_28": {
+   "grp": [
+    "pristine.second.adljradial_s1_ft_second",
+    "pristine.second.pristine_full_s2",
+    "variant.second.varradialmy_s1_ft_second",
+    "variant.second.pubssl_varft_s3",
+    "pristine.second.theirenv_ft_s2",
+    "variant.second.varsigft_s1",
+    "pristine.second.psigplft_s3",
+    "sigreg.second.g5_s1"
+   ],
+   "mAP": 70.77309099243554,
+   "aps": [
+    83.68228604495201,
+    56.56775788803261,
+    72.06922904432199
+   ]
+  },
+  "rand8_29": {
+   "grp": [
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.psigljft_s2",
+    "variant.second.segft_cw30_s2_ft_second",
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.varft_s3",
+    "variant.second.pubssl_varft_s1",
+    "variant.second.varradial_s1_ft_second",
+    "pristine.second.psigft_s2"
+   ],
+   "mAP": 71.32738213953922,
+   "aps": [
+    83.92423972191156,
+    57.80603374440015,
+    72.25187295230596
+   ]
+  },
+  "rand8_30": {
+   "grp": [
+    "variant.second.varft_s2",
+    "pristine.second.psigplft_s3",
+    "variant.second.segft_cw30_s1_ft_second",
+    "pristine.second.psigljft_s1",
+    "sigreg.second.base_s2",
+    "variant.second.varradial_s2_ft_second",
+    "sigreg.second.g5_s2",
+    "variant.second.varbaseft_s3"
+   ],
+   "mAP": 71.4116885321025,
+   "aps": [
+    83.85597496636643,
+    58.46698502755358,
+    71.91210560238751
+   ]
+  },
+  "rand8_31": {
+   "grp": [
+    "sigreg.second.g5_s1",
+    "pristine.second.theirenv_ft_s3",
+    "sigreg.second.released_s1",
+    "variant.second.cw30_s2_ft_second",
+    "pristine.second.psiglj2ft_s2",
+    "pristine.second.psigplft_s1",
+    "sigreg.second.ftpp005_s2",
+    "pristine.second.adljradial_s2_ft_second"
+   ],
+   "mAP": 71.11558577414014,
+   "aps": [
+    83.86257774506802,
+    57.18118994503435,
+    72.30298963231806
+   ]
+  },
+  "rand8_32": {
+   "grp": [
+    "pristine.second.psigft_s2",
+    "variant.second.varradial_s3_ft_second",
+    "variant.second.varft_s1",
+    "sigreg.second.released_s1",
+    "sigreg.second.ftpp005_s5",
+    "pristine.second.psiglj2ft_s1",
+    "pristine.second.theirenv_ft_s3",
+    "variant.second.mysigft_s2"
+   ],
+   "mAP": 71.56436389323333,
+   "aps": [
+    83.9347314444499,
+    58.25427720968982,
+    72.50408302556028
+   ]
+  },
+  "rand8_33": {
+   "grp": [
+    "variant.second.varbaseft_s1",
+    "sigreg.second.scratch_s2",
+    "pristine.second.rmaefull_s3_ft_second",
+    "variant.second.varradial_s1_ft_second",
+    "variant.second.varradialmy_s2_ft_second",
+    "variant.second.mysigft_s1",
+    "pristine.second.psigplft_s1",
+    "pristine.second.adljradial_s2_ft_second"
+   ],
+   "mAP": 71.11070783522469,
+   "aps": [
+    83.99929061614036,
+    57.91392822478294,
+    71.4189046647508
+   ]
+  },
+  "rand8_34": {
+   "grp": [
+    "variant.second.varradialmy_s1_ft_second",
+    "variant.second.varradial_s3_ft_second",
+    "pristine.second.rmaefull_s1_ft_second",
+    "sigreg.second.g5_s1",
+    "sigreg.second.nest_c3_f3",
+    "pristine.second.adljradial_s3_ft_second",
+    "sigreg.second.ftpp005_s5",
+    "variant.second.mysigft_s3"
+   ],
+   "mAP": 70.44597677517761,
+   "aps": [
+    83.78340634169982,
+    57.36322682888068,
+    70.19129715495237
+   ]
+  },
+  "rand8_35": {
+   "grp": [
+    "variant.second.varradial_s2_ft_second",
+    "variant.second.varsigft_s3",
+    "variant.second.cw30_s3_ft_second",
+    "variant.second.pubssl_varft_s1",
+    "sigreg.second.ftpp005_s4",
+    "pristine.second.psigft_s2",
+    "variant.second.varradialmy_s2_ft_second",
+    "pristine.second.psigljft_s1"
+   ],
+   "mAP": 71.9258586612558,
+   "aps": [
+    83.63847518453883,
+    59.03948181902102,
+    73.09961898020755
+   ]
+  },
+  "rand8_36": {
+   "grp": [
+    "variant.second.pubssl_varft_s2",
+    "variant.second.varradial_s2_ft_second",
+    "variant.second.cw30_s2_ft_second",
+    "pristine.second.pristine_full_s2",
+    "sigreg.second.nest_c2_f3",
+    "variant.second.mysigft_s1",
+    "sigreg.second.g5_s1",
+    "pristine.second.psiglj2ft_s2"
+   ],
+   "mAP": 71.40987684214325,
+   "aps": [
+    83.87013418690223,
+    58.35819942728462,
+    72.0012969122429
+   ]
+  },
+  "rand8_37": {
+   "grp": [
+    "sigreg.second.scratch_s1",
+    "pristine.second.psigljft_s3",
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.varradial_s2_ft_second",
+    "variant.second.varft_s1",
+    "sigreg.second.released_s2",
+    "variant.second.varbaseft_s3",
+    "variant.second.pubssl_varft_s3"
+   ],
+   "mAP": 71.30631984840369,
+   "aps": [
+    83.76805670121581,
+    58.15432001656467,
+    71.9965828274306
+   ]
+  },
+  "rand8_38": {
+   "grp": [
+    "pristine.second.psiglj2ft_s3",
+    "variant.second.varsigft_s1",
+    "pristine.second.pristine_full_s2",
+    "pristine.second.theirenv_ft_s2",
+    "pristine.second.psigft_s2",
+    "pristine.second.adljradial_s3_ft_second",
+    "variant.second.varbaseft_s3",
+    "sigreg.second.ftpp005_s4"
+   ],
+   "mAP": 70.7586205710132,
+   "aps": [
+    83.7321630057582,
+    57.107968689234255,
+    71.43573001804712
+   ]
+  },
+  "rand8_39": {
+   "grp": [
+    "variant.second.varradial_s2_ft_second",
+    "sigreg.second.scratch_s2",
+    "pristine.second.psigljft_s2",
+    "pristine.second.psigft_s3",
+    "sigreg.second.nest_c2_f3",
+    "variant.second.varft_s1",
+    "pristine.second.psiglj2ft_s3",
+    "variant.second.pubssl_varft_s1"
+   ],
+   "mAP": 71.78627077171974,
+   "aps": [
+    83.5509454354815,
+    58.546258248707616,
+    73.26160863097014
+   ]
+  },
+  "rand8_40": {
+   "grp": [
+    "pristine.second.psigft_s3",
+    "sigreg.second.nest_c2_f2",
+    "variant.second.varbaseft_s3",
+    "pristine.second.psigljft_s2",
+    "variant.second.varsigft_s3",
+    "pristine.second.psigplft_s3",
+    "sigreg.second.released_s3",
+    "pristine.second.theirenv_ft_s2"
+   ],
+   "mAP": 71.56380593124452,
+   "aps": [
+    83.84649543724609,
+    58.091590314341026,
+    72.7533320421464
+   ]
+  },
+  "rand8_41": {
+   "grp": [
+    "pristine.second.theirenv_ft_s3",
+    "sigreg.second.g5_s2",
+    "variant.second.pubssl_varft_s2",
+    "pristine.second.psigljft_s3",
+    "variant.second.varft_s3",
+    "variant.second.mysigft_s2",
+    "pristine.second.rmaefull_s1_ft_second",
+    "variant.second.cw30_s1_ft_second"
+   ],
+   "mAP": 71.62330090326253,
+   "aps": [
+    83.98521141609667,
+    57.41506842882684,
+    73.46962286486406
+   ]
+  },
+  "rand8_42": {
+   "grp": [
+    "pristine.second.psiglj2ft_s2",
+    "sigreg.second.ftpp005_s3",
+    "variant.second.varsigft_s3",
+    "variant.second.pubssl_varft_s2",
+    "pristine.second.rmaefull_s1_ft_second",
+    "pristine.second.psigplft_s1",
+    "pristine.second.adljradial_s2_ft_second",
+    "sigreg.second.released_s3"
+   ],
+   "mAP": 71.11468444657584,
+   "aps": [
+    84.21663262167176,
+    58.05030182184823,
+    71.0771188962075
+   ]
+  },
+  "rand8_43": {
+   "grp": [
+    "sigreg.second.scratch_s1",
+    "sigreg.second.released_s1",
+    "variant.second.pubssl_varft_s1",
+    "pristine.second.adljradial_s3_ft_second",
+    "variant.second.varradial_s1_ft_second",
+    "variant.second.segft_cw30_s1_ft_second",
+    "pristine.second.pristine_full_s3",
+    "pristine.second.psigft_s1"
+   ],
+   "mAP": 70.5665901409186,
+   "aps": [
+    84.07078735685613,
+    57.96053513497937,
+    69.66844793092032
+   ]
+  },
+  "rand8_44": {
+   "grp": [
+    "variant.second.varft_s1",
+    "variant.second.varbaseft_s3",
+    "variant.second.varradialmy_s3_ft_second",
+    "variant.second.cw30_s1_ft_second",
+    "pristine.second.psigljft_s2",
+    "pristine.second.theirenv_ft_s3",
+    "pristine.second.pristine_full_s3",
+    "sigreg.second.released_s3"
+   ],
+   "mAP": 71.13146765120786,
+   "aps": [
+    83.56405610122503,
+    58.27269786108561,
+    71.55764899131294
+   ]
+  },
+  "rand8_45": {
+   "grp": [
+    "pristine.second.rmaefull_s1_ft_second",
+    "pristine.second.psiglj2ft_s2",
+    "sigreg.second.base_s2",
+    "variant.second.varft_s2",
+    "pristine.second.psigljft_s2",
+    "sigreg.second.released_s2",
+    "sigreg.second.ftpp005_s2",
+    "variant.second.varradialmy_s2_ft_second"
+   ],
+   "mAP": 71.28498672921626,
+   "aps": [
+    83.61720791163528,
+    58.460194473882744,
+    71.77755780213077
+   ]
+  },
+  "rand8_46": {
+   "grp": [
+    "variant.second.varradial_s3_ft_second",
+    "variant.second.varradialmy_s2_ft_second",
+    "pristine.second.psigplft_s3",
+    "pristine.second.adljradial_s3_ft_second",
+    "sigreg.second.g5_s1",
+    "sigreg.second.released_s2",
+    "variant.second.segft_cw30_s3_ft_second",
+    "sigreg.second.scratch_s3"
+   ],
+   "mAP": 71.12849312272316,
+   "aps": [
+    83.46727668089612,
+    58.101031154634484,
+    71.81717153263885
+   ]
+  },
+  "rand8_47": {
+   "grp": [
+    "variant.second.varft_s3",
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.mysigft_s3",
+    "variant.second.varbaseft_s1",
+    "variant.second.pubssl_varft_s3",
+    "pristine.second.adljradial_s3_ft_second",
+    "variant.second.varradialmy_s2_ft_second",
+    "pristine.second.psigljft_s3"
+   ],
+   "mAP": 70.90672945253054,
+   "aps": [
+    83.80125186931335,
+    58.21901342282647,
+    70.69992306545178
+   ]
+  },
+  "rand8_48": {
+   "grp": [
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.pubssl_varft_s1",
+    "sigreg.second.base_s1",
+    "pristine.second.rmaefull_s2_ft_second",
+    "pristine.second.psigft_s1",
+    "pristine.second.psigplft_s1",
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.mysigft_s1"
+   ],
+   "mAP": 71.45834587568288,
+   "aps": [
+    84.07783211621836,
+    57.57273398776685,
+    72.72447152306343
+   ]
+  },
+  "rand8_49": {
+   "grp": [
+    "sigreg.second.released_s2",
+    "sigreg.second.g5_s3",
+    "variant.second.varradialmy_s2_ft_second",
+    "variant.second.varsigft_s2",
+    "sigreg.second.scratch_s3",
+    "sigreg.second.nest_c1_f3",
+    "pristine.second.rmaefull_s2_ft_second",
+    "pristine.second.psigft_s3"
+   ],
+   "mAP": 71.25518769012838,
+   "aps": [
+    83.89069441657547,
+    58.67720014970119,
+    71.19766850410846
+   ]
+  },
+  "rand8_50": {
+   "grp": [
+    "variant.second.varradial_s3_ft_second",
+    "sigreg.second.ftpp005_s5",
+    "pristine.second.psiglj2ft_s3",
+    "pristine.second.psigft_s1",
+    "sigreg.second.released_s2",
+    "variant.second.varbaseft_s1",
+    "variant.second.mysigft_s3",
+    "variant.second.cw30_s2_ft_second"
+   ],
+   "mAP": 71.22274487845009,
+   "aps": [
+    84.13597610251526,
+    58.00768222898812,
+    71.52457630384687
+   ]
+  },
+  "rand8_51": {
+   "grp": [
+    "pristine.second.psiglj2ft_s3",
+    "pristine.second.theirenv_ft_s3",
+    "sigreg.second.g5_s3",
+    "pristine.second.psigplft_s2",
+    "variant.second.segft_cw30_s1_ft_second",
+    "variant.second.mysigft_s3",
+    "sigreg.second.ftpp005_s5",
+    "sigreg.second.base_s2"
+   ],
+   "mAP": 70.56978217821386,
+   "aps": [
+    83.85361425338591,
+    57.90956117820306,
+    69.94617110305256
+   ]
+  },
+  "rand8_52": {
+   "grp": [
+    "pristine.second.psigplft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.pristine_full_s2",
+    "pristine.second.rmaefull_s1_ft_second",
+    "pristine.second.theirenv_ft_s1",
+    "pristine.second.psigljft_s2",
+    "pristine.second.adljradial_s2_ft_second",
+    "variant.second.varradial_s3_ft_second"
+   ],
+   "mAP": 70.77096350694401,
+   "aps": [
+    83.79000249477097,
+    56.72048276372049,
+    71.80240526234059
+   ]
+  },
+  "rand8_53": {
+   "grp": [
+    "variant.second.varft_s1",
+    "variant.second.varbaseft_s1",
+    "pristine.second.psigljft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.psigplft_s2",
+    "sigreg.second.g5_s2",
+    "sigreg.second.ftpp005_s3",
+    "pristine.second.pristine_full_s3"
+   ],
+   "mAP": 71.10854435472297,
+   "aps": [
+    83.50773653851446,
+    58.03558480437181,
+    71.78231172128264
+   ]
+  },
+  "rand8_54": {
+   "grp": [
+    "variant.second.segft_cw30_s2_ft_second",
+    "pristine.second.psigljft_s3",
+    "variant.second.varft_s3",
+    "pristine.second.adljradial_s1_ft_second",
+    "pristine.second.psigplft_s1",
+    "variant.second.varbaseft_s3",
+    "pristine.second.rmaefull_s2_ft_second",
+    "pristine.second.psiglj2ft_s1"
+   ],
+   "mAP": 70.85881236694057,
+   "aps": [
+    84.16047637093497,
+    57.27532285352097,
+    71.14063787636577
+   ]
+  },
+  "rand8_55": {
+   "grp": [
+    "variant.second.varradial_s1_ft_second",
+    "variant.second.varsigft_s3",
+    "sigreg.second.released_s2",
+    "pristine.second.theirenv_ft_s3",
+    "variant.second.varbaseft_s1",
+    "variant.second.segft_cw30_s2_ft_second",
+    "pristine.second.adljradial_s3_ft_second",
+    "variant.second.pubssl_varft_s1"
+   ],
+   "mAP": 71.38037828764405,
+   "aps": [
+    83.79635743758183,
+    58.186316814373406,
+    72.1584606109769
+   ]
+  },
+  "rand8_56": {
+   "grp": [
+    "sigreg.second.ftpp005_s2",
+    "pristine.second.rmaefull_s1_ft_second",
+    "sigreg.second.g5_s1",
+    "pristine.second.psiglj2ft_s1",
+    "variant.second.pubssl_varft_s1",
+    "variant.second.mysigft_s1",
+    "pristine.second.psigft_s2",
+    "sigreg.second.released_s1"
+   ],
+   "mAP": 71.64820161771381,
+   "aps": [
+    84.12903049097041,
+    58.10194382290541,
+    72.71363053926557
+   ]
+  },
+  "rand8_57": {
+   "grp": [
+    "sigreg.second.scratch_s1",
+    "sigreg.second.released_s1",
+    "pristine.second.psiglj2ft_s2",
+    "variant.second.mysigft_s3",
+    "variant.second.segft_cw30_s3_ft_second",
+    "variant.second.varbaseft_s3",
+    "variant.second.varradial_s3_ft_second",
+    "pristine.second.adljradial_s1_ft_second"
+   ],
+   "mAP": 71.38082029036688,
+   "aps": [
+    83.76116382755544,
+    58.53286073690591,
+    71.84843630663929
+   ]
+  },
+  "rand8_58": {
+   "grp": [
+    "sigreg.second.g5_s2",
+    "variant.second.varradialmy_s2_ft_second",
+    "variant.second.varbaseft_s2",
+    "pristine.second.psigljft_s1",
+    "sigreg.second.scratch_s2",
+    "pristine.second.adljradial_s2_ft_second",
+    "pristine.second.rmaefull_s2_ft_second",
+    "pristine.second.theirenv_ft_s3"
+   ],
+   "mAP": 71.48924489494833,
+   "aps": [
+    83.90088226089736,
+    58.24935250774199,
+    72.31749991620562
+   ]
+  },
+  "rand8_59": {
+   "grp": [
+    "variant.second.pubssl_varft_s1",
+    "pristine.second.rmaefull_s2_ft_second",
+    "variant.second.mysigft_s3",
+    "pristine.second.psigplft_s3",
+    "variant.second.varsigft_s2",
+    "variant.second.varft_s3",
+    "variant.second.varradial_s3_ft_second",
+    "variant.second.cw30_s1_ft_second"
+   ],
+   "mAP": 71.26906971947054,
+   "aps": [
+    84.22896470908938,
+    58.21709169549095,
+    71.36115275383128
+   ]
+  },
+  "loo_0": {
+   "grp": [
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.varft_s1",
+    "variant.second.varsigft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.rmaefull_s1_ft_second",
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.segft_cw30_s1_ft_second"
+   ],
+   "mAP": 71.25331040136761,
+   "aps": [
+    83.76743188357676,
+    57.19312186467802,
+    72.79937745584809
+   ]
+  },
+  "loo_1": {
+   "grp": [
+    "sigreg.second.scratch_s1",
+    "variant.second.varft_s1",
+    "variant.second.varsigft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.rmaefull_s1_ft_second",
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.segft_cw30_s1_ft_second"
+   ],
+   "mAP": 71.03765709270044,
+   "aps": [
+    83.7771963284372,
+    57.47715597668853,
+    71.85861897297559
+   ]
+  },
+  "loo_2": {
+   "grp": [
+    "sigreg.second.scratch_s1",
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.varsigft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.rmaefull_s1_ft_second",
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.segft_cw30_s1_ft_second"
+   ],
+   "mAP": 71.28289279531396,
+   "aps": [
+    84.15450143461058,
+    57.41685601465013,
+    72.27732093668114
+   ]
+  },
+  "loo_3": {
+   "grp": [
+    "sigreg.second.scratch_s1",
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.varft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.rmaefull_s1_ft_second",
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.segft_cw30_s1_ft_second"
+   ],
+   "mAP": 71.5452230063119,
+   "aps": [
+    83.86622436847246,
+    57.66247039456073,
+    73.10697425590253
+   ]
+  },
+  "loo_4": {
+   "grp": [
+    "sigreg.second.scratch_s1",
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.varft_s1",
+    "variant.second.varsigft_s1",
+    "pristine.second.rmaefull_s1_ft_second",
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.segft_cw30_s1_ft_second"
+   ],
+   "mAP": 71.32120661870373,
+   "aps": [
+    84.2368648324529,
+    57.198413605828,
+    72.52834141783028
+   ]
+  },
+  "loo_5": {
+   "grp": [
+    "sigreg.second.scratch_s1",
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.varft_s1",
+    "variant.second.varsigft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.segft_cw30_s1_ft_second"
+   ],
+   "mAP": 71.30202603566151,
+   "aps": [
+    83.94309599226605,
+    57.82640593410137,
+    72.13657618061711
+   ]
+  },
+  "loo_6": {
+   "grp": [
+    "sigreg.second.scratch_s1",
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.varft_s1",
+    "variant.second.varsigft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.rmaefull_s1_ft_second",
+    "variant.second.segft_cw30_s1_ft_second"
+   ],
+   "mAP": 71.26704106488047,
+   "aps": [
+    83.8213363885355,
+    57.514570431984055,
+    72.46521637412191
+   ]
+  },
+  "loo_7": {
+   "grp": [
+    "sigreg.second.scratch_s1",
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.varft_s1",
+    "variant.second.varsigft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.rmaefull_s1_ft_second",
+    "variant.second.cw30_s1_ft_second"
+   ],
+   "mAP": 71.1279890624479,
+   "aps": [
+    83.68946008069639,
+    57.27629670357904,
+    72.41821040306823
+   ]
+  },
+  "curve_K02_0": {
+   "grp": [
+    "sigreg.second.released_s3",
+    "pristine.second.psigplft_s2"
+   ],
+   "mAP": 68.82802002867886,
+   "aps": [
+    82.17037463810746,
+    54.90856608908855,
+    69.40511935884058
+   ]
+  },
+  "curve_K02_1": {
+   "grp": [
+    "variant.second.segft_cw30_s1_ft_second",
+    "variant.second.cw30_s2_ft_second"
+   ],
+   "mAP": 69.38839717254172,
+   "aps": [
+    83.06607559572997,
+    54.92518894869487,
+    70.17392697320032
+   ]
+  },
+  "curve_K02_2": {
+   "grp": [
+    "variant.second.varft_s2",
+    "variant.second.varradialmy_s1_ft_second"
+   ],
+   "mAP": 69.03723747595124,
+   "aps": [
+    82.15090777708241,
+    55.34794524788331,
+    69.61285940288803
+   ]
+  },
+  "curve_K02_3": {
+   "grp": [
+    "pristine.second.psiglj2ft_s2",
+    "variant.second.varradialmy_s1_ft_second"
+   ],
+   "mAP": 69.21975405192478,
+   "aps": [
+    82.17781744033029,
+    55.54136429579057,
+    69.94008041965351
+   ]
+  },
+  "curve_K02_4": {
+   "grp": [
+    "sigreg.second.g5_s1",
+    "sigreg.second.released_s2"
+   ],
+   "mAP": 68.80629832235307,
+   "aps": [
+    82.04927284243148,
+    55.41074480488204,
+    68.95887731974571
+   ]
+  },
+  "curve_K02_5": {
+   "grp": [
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.rmaefull_s2_ft_second"
+   ],
+   "mAP": 68.71084719910921,
+   "aps": [
+    82.16431168175814,
+    54.70231623652057,
+    69.26591367904891
+   ]
+  },
+  "curve_K03_0": {
+   "grp": [
+    "pristine.second.psigljft_s2",
+    "variant.second.varsigft_s2",
+    "variant.second.varradial_s1_ft_second"
+   ],
+   "mAP": 69.26325170121908,
+   "aps": [
+    82.27254259946719,
+    56.25324867295545,
+    69.2639638312346
+   ]
+  },
+  "curve_K03_1": {
+   "grp": [
+    "pristine.second.psigft_s1",
+    "variant.second.varradial_s3_ft_second",
+    "pristine.second.theirenv_ft_s3"
+   ],
+   "mAP": 70.20740923953151,
+   "aps": [
+    83.51243587766437,
+    55.96191799671444,
+    71.14787384421575
+   ]
+  },
+  "curve_K03_2": {
+   "grp": [
+    "pristine.second.adljradial_s3_ft_second",
+    "variant.second.varsigft_s1",
+    "variant.second.varradialmy_s3_ft_second"
+   ],
+   "mAP": 69.74259963083486,
+   "aps": [
+    83.68675650769774,
+    56.22431665059404,
+    69.31672573421281
+   ]
+  },
+  "curve_K03_3": {
+   "grp": [
+    "pristine.second.psigplft_s2",
+    "pristine.second.pristine_full_s1",
+    "variant.second.varft_s3"
+   ],
+   "mAP": 70.43596440870266,
+   "aps": [
+    83.23514327574128,
+    56.45948685233463,
+    71.61326309803208
+   ]
+  },
+  "curve_K03_4": {
+   "grp": [
+    "variant.second.cw30_s3_ft_second",
+    "pristine.second.theirenv_ft_s3",
+    "variant.second.varradial_s2_ft_second"
+   ],
+   "mAP": 70.73652654775064,
+   "aps": [
+    83.3807427856621,
+    56.29039830433194,
+    72.53843855325789
+   ]
+  },
+  "curve_K03_5": {
+   "grp": [
+    "variant.second.pubssl_varft_s2",
+    "pristine.second.theirenv_ft_s2",
+    "pristine.second.psiglj2ft_s2"
+   ],
+   "mAP": 70.77291313236266,
+   "aps": [
+    83.68367590413746,
+    57.325903246126465,
+    71.30916024682405
+   ]
+  },
+  "curve_K04_0": {
+   "grp": [
+    "pristine.second.theirenv_ft_s1",
+    "sigreg.second.ftpp005_s2",
+    "variant.second.varft_s2",
+    "pristine.second.pristine_full_s1"
+   ],
+   "mAP": 70.8773215855307,
+   "aps": [
+    83.51387890381876,
+    58.049970751389814,
+    71.0681151013835
+   ]
+  },
+  "curve_K04_1": {
+   "grp": [
+    "variant.second.varradialmy_s2_ft_second",
+    "pristine.second.pristine_full_s3",
+    "variant.second.varft_s2",
+    "sigreg.second.nest_c1_f2"
+   ],
+   "mAP": 70.34997365454673,
+   "aps": [
+    83.08509272968027,
+    58.476691204401064,
+    69.48813702955886
+   ]
+  },
+  "curve_K04_2": {
+   "grp": [
+    "variant.second.segft_cw30_s3_ft_second",
+    "variant.second.pubssl_varft_s3",
+    "variant.second.varft_s2",
+    "variant.second.cw30_s3_ft_second"
+   ],
+   "mAP": 70.93375336886957,
+   "aps": [
+    83.80035877260053,
+    57.62682904709753,
+    71.37407228691066
+   ]
+  },
+  "curve_K04_3": {
+   "grp": [
+    "variant.second.pubssl_varft_s3",
+    "variant.second.pubssl_varft_s1",
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.mysigft_s1"
+   ],
+   "mAP": 70.6722608056816,
+   "aps": [
+    83.68982677360395,
+    57.40941139223528,
+    70.91754425120558
+   ]
+  },
+  "curve_K04_4": {
+   "grp": [
+    "sigreg.second.nest_c2_f2",
+    "variant.second.pubssl_varft_s2",
+    "variant.second.mysigft_s3",
+    "variant.second.varradialmy_s2_ft_second"
+   ],
+   "mAP": 70.21378183983377,
+   "aps": [
+    83.84264220446846,
+    56.525856684684605,
+    70.27284663034823
+   ]
+  },
+  "curve_K04_5": {
+   "grp": [
+    "variant.second.varsigft_s2",
+    "variant.second.segft_cw30_s3_ft_second",
+    "sigreg.second.ftpp005_s3",
+    "variant.second.mysigft_s1"
+   ],
+   "mAP": 71.12311042668603,
+   "aps": [
+    84.02695275946087,
+    57.80146557599315,
+    71.54091294460405
+   ]
+  },
+  "curve_K06_0": {
+   "grp": [
+    "sigreg.second.g5_s1",
+    "pristine.second.psigplft_s1",
+    "pristine.second.psigft_s2",
+    "sigreg.second.ftpp005_s3",
+    "variant.second.segft_cw30_s3_ft_second",
+    "pristine.second.psigft_s3"
+   ],
+   "mAP": 70.4945478229517,
+   "aps": [
+    83.73936478479024,
+    56.48181392709244,
+    71.26246475697243
+   ]
+  },
+  "curve_K06_1": {
+   "grp": [
+    "variant.second.pubssl_varft_s1",
+    "variant.second.varft_s3",
+    "pristine.second.pristine_full_s3",
+    "sigreg.second.nest_c3_f3",
+    "sigreg.second.scratch_s2",
+    "variant.second.varsigft_s2"
+   ],
+   "mAP": 71.07592292696366,
+   "aps": [
+    83.84623881574494,
+    57.64452818862824,
+    71.7370017765178
+   ]
+  },
+  "curve_K06_2": {
+   "grp": [
+    "pristine.second.psigljft_s2",
+    "variant.second.varradial_s3_ft_second",
+    "sigreg.second.released_s2",
+    "variant.second.mysigft_s3",
+    "sigreg.second.nest_c1_f3",
+    "variant.second.segft_cw30_s2_ft_second"
+   ],
+   "mAP": 70.97522394573944,
+   "aps": [
+    83.83389254484183,
+    57.0359687062186,
+    72.05581058615789
+   ]
+  },
+  "curve_K06_3": {
+   "grp": [
+    "pristine.second.rmaefull_s2_ft_second",
+    "variant.second.cw30_s2_ft_second",
+    "pristine.second.psigljft_s3",
+    "variant.second.varbaseft_s2",
+    "pristine.second.psigplft_s3",
+    "pristine.second.rmaefull_s3_ft_second"
+   ],
+   "mAP": 70.22049356427347,
+   "aps": [
+    83.95816206650352,
+    56.36388105450833,
+    70.33943757180857
+   ]
+  },
+  "curve_K06_4": {
+   "grp": [
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.segft_cw30_s2_ft_second",
+    "pristine.second.psigplft_s2",
+    "pristine.second.psigljft_s1",
+    "variant.second.cw30_s2_ft_second",
+    "pristine.second.psiglj2ft_s1"
+   ],
+   "mAP": 70.968271047073,
+   "aps": [
+    83.88405428293673,
+    57.80686045205945,
+    71.21389840622285
+   ]
+  },
+  "curve_K06_5": {
+   "grp": [
+    "variant.second.varradial_s1_ft_second",
+    "sigreg.second.ftpp005_s1",
+    "pristine.second.psigplft_s2",
+    "pristine.second.pristine_full_s3",
+    "sigreg.second.nest_c1_f3",
+    "sigreg.second.ftpp005_s5"
+   ],
+   "mAP": 70.1961083521943,
+   "aps": [
+    83.54597439720631,
+    56.09240682426039,
+    70.94994383511623
+   ]
+  },
+  "curve_K08_0": {
+   "grp": [
+    "pristine.second.psiglj2ft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "variant.second.varradial_s1_ft_second",
+    "pristine.second.pristine_full_s1",
+    "variant.second.varradial_s2_ft_second",
+    "variant.second.varft_s1",
+    "pristine.second.psiglj2ft_s3",
+    "pristine.second.rmaefull_s2_ft_second"
+   ],
+   "mAP": 71.16395164944731,
+   "aps": [
+    83.87065987201254,
+    57.92024588481953,
+    71.70094919150986
+   ]
+  },
+  "curve_K08_1": {
+   "grp": [
+    "sigreg.second.base_s2",
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.varft_s3",
+    "variant.second.varsigft_s2",
+    "variant.second.varradial_s1_ft_second",
+    "variant.second.varradial_s2_ft_second",
+    "variant.second.segft_cw30_s1_ft_second",
+    "sigreg.second.ftpp005_s2"
+   ],
+   "mAP": 71.00257667886356,
+   "aps": [
+    83.96924430262717,
+    58.14062265106765,
+    70.89786308289587
+   ]
+  },
+  "curve_K08_2": {
+   "grp": [
+    "variant.second.segft_cw30_s1_ft_second",
+    "sigreg.second.g5_s2",
+    "pristine.second.theirenv_ft_s3",
+    "pristine.second.psigft_s1",
+    "variant.second.varradial_s1_ft_second",
+    "sigreg.second.scratch_s3",
+    "pristine.second.rmaefull_s2_ft_second",
+    "variant.second.varsigft_s2"
+   ],
+   "mAP": 70.99235008099025,
+   "aps": [
+    84.14875712308309,
+    57.737812752507125,
+    71.09048036738054
+   ]
+  },
+  "curve_K08_3": {
+   "grp": [
+    "pristine.second.psigft_s2",
+    "pristine.second.psiglj2ft_s3",
+    "pristine.second.psiglj2ft_s2",
+    "sigreg.second.ftpp005_s2",
+    "sigreg.second.base_s2",
+    "variant.second.pubssl_varft_s2",
+    "variant.second.cw30_s3_ft_second",
+    "variant.second.varradialmy_s1_ft_second"
+   ],
+   "mAP": 70.59375271616794,
+   "aps": [
+    83.68342153919077,
+    57.819257777396786,
+    70.27857883191628
+   ]
+  },
+  "curve_K08_4": {
+   "grp": [
+    "variant.second.varradialmy_s2_ft_second",
+    "variant.second.pubssl_varft_s2",
+    "variant.second.varradial_s2_ft_second",
+    "pristine.second.adljradial_s1_ft_second",
+    "sigreg.second.nest_c1_f2",
+    "variant.second.segft_cw30_s3_ft_second",
+    "sigreg.second.nest_c3_f3",
+    "variant.second.pubssl_varft_s1"
+   ],
+   "mAP": 71.7929165485874,
+   "aps": [
+    83.97186689761632,
+    58.24988074664178,
+    73.15700200150408
+   ]
+  },
+  "curve_K08_5": {
+   "grp": [
+    "sigreg.second.ftpp005_s3",
+    "variant.second.varradial_s3_ft_second",
+    "pristine.second.psigft_s2",
+    "variant.second.varft_s3",
+    "pristine.second.pristine_full_s1",
+    "pristine.second.adljradial_s3_ft_second",
+    "sigreg.second.nest_c1_f2",
+    "pristine.second.pristine_full_s3"
+   ],
+   "mAP": 71.2144872942335,
+   "aps": [
+    83.9796343548034,
+    58.25639689260532,
+    71.40743063529177
+   ]
+  },
+  "curve_K12_0": {
+   "grp": [
+    "pristine.second.rmaefull_s1_ft_second",
+    "pristine.second.psigft_s2",
+    "variant.second.mysigft_s3",
+    "variant.second.pubssl_varft_s2",
+    "sigreg.second.ftpp005_s2",
+    "sigreg.second.nest_c3_f2",
+    "pristine.second.rmaefull_s2_ft_second",
+    "sigreg.second.scratch_s2",
+    "pristine.second.adljradial_s1_ft_second",
+    "sigreg.second.released_s3",
+    "sigreg.second.base_s2",
+    "variant.second.pubssl_varft_s1"
+   ],
+   "mAP": 71.77111538066934,
+   "aps": [
+    83.86457126299072,
+    58.054713900546126,
+    73.3940609784712
+   ]
+  },
+  "curve_K12_1": {
+   "grp": [
+    "sigreg.second.nest_c2_f2",
+    "pristine.second.psigplft_s1",
+    "pristine.second.psigft_s3",
+    "sigreg.second.nest_c1_f2",
+    "variant.second.pubssl_varft_s2",
+    "pristine.second.psiglj2ft_s2",
+    "sigreg.second.released_s3",
+    "sigreg.second.released_s1",
+    "sigreg.second.scratch_s2",
+    "variant.second.varradialmy_s2_ft_second",
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.adljradial_s1_ft_second"
+   ],
+   "mAP": 71.35488524081934,
+   "aps": [
+    84.08342953707194,
+    57.7800103800045,
+    72.20121580538161
+   ]
+  },
+  "curve_K12_2": {
+   "grp": [
+    "variant.second.varft_s2",
+    "sigreg.second.g5_s2",
+    "sigreg.second.nest_c2_f2",
+    "variant.second.varbaseft_s3",
+    "pristine.second.adljradial_s3_ft_second",
+    "pristine.second.adljradial_s2_ft_second",
+    "pristine.second.rmaefull_s3_ft_second",
+    "pristine.second.pristine_full_s1",
+    "sigreg.second.g5_s3",
+    "pristine.second.psigft_s3",
+    "pristine.second.psigljft_s1",
+    "sigreg.second.base_s3"
+   ],
+   "mAP": 71.06058680286695,
+   "aps": [
+    83.94807015149209,
+    57.90141401605153,
+    71.33227624105723
+   ]
+  },
+  "curve_K12_3": {
+   "grp": [
+    "sigreg.second.nest_c3_f3",
+    "pristine.second.psigljft_s3",
+    "variant.second.varradialmy_s3_ft_second",
+    "variant.second.pubssl_varft_s2",
+    "variant.second.cw30_s1_ft_second",
+    "pristine.second.psiglj2ft_s2",
+    "variant.second.segft_cw30_s3_ft_second",
+    "pristine.second.adljradial_s3_ft_second",
+    "variant.second.varft_s2",
+    "sigreg.second.base_s1",
+    "pristine.second.psigft_s2",
+    "sigreg.second.scratch_s2"
+   ],
+   "mAP": 71.04434453075628,
+   "aps": [
+    83.9017302306728,
+    58.24577922107764,
+    70.98552414051838
+   ]
+  },
+  "curve_K12_4": {
+   "grp": [
+    "variant.second.segft_cw30_s1_ft_second",
+    "pristine.second.psiglj2ft_s1",
+    "pristine.second.psigljft_s3",
+    "sigreg.second.base_s1",
+    "sigreg.second.g5_s3",
+    "variant.second.pubssl_varft_s3",
+    "sigreg.second.nest_c3_f2",
+    "pristine.second.theirenv_ft_s2",
+    "pristine.second.psigplft_s2",
+    "pristine.second.pristine_full_s1",
+    "pristine.second.theirenv_ft_s3",
+    "pristine.second.psigljft_s2"
+   ],
+   "mAP": 71.27651876838381,
+   "aps": [
+    83.80096997711739,
+    58.27622404540265,
+    71.7523622826314
+   ]
+  },
+  "curve_K12_5": {
+   "grp": [
+    "variant.second.cw30_s3_ft_second",
+    "sigreg.second.nest_c3_f3",
+    "sigreg.second.released_s1",
+    "pristine.second.adljradial_s3_ft_second",
+    "variant.second.pubssl_varft_s3",
+    "variant.second.varft_s1",
+    "variant.second.varradialmy_s2_ft_second",
+    "pristine.second.rmaefull_s2_ft_second",
+    "pristine.second.theirenv_ft_s2",
+    "pristine.second.psigplft_s2",
+    "variant.second.varsigft_s2",
+    "sigreg.second.nest_c2_f2"
+   ],
+   "mAP": 71.38035516616657,
+   "aps": [
+    84.06277792702308,
+    58.10219714204047,
+    71.97609042943618
+   ]
+  },
+  "curve_K16_0": {
+   "grp": [
+    "sigreg.second.g5_s3",
+    "sigreg.second.g5_s1",
+    "variant.second.cw30_s2_ft_second",
+    "variant.second.varsigft_s3",
+    "sigreg.second.nest_c3_f2",
+    "variant.second.varbaseft_s1",
+    "sigreg.second.nest_c3_f3",
+    "pristine.second.psigft_s3",
+    "variant.second.varft_s2",
+    "variant.second.varradial_s2_ft_second",
+    "sigreg.second.scratch_s2",
+    "variant.second.varradialmy_s2_ft_second",
+    "pristine.second.psigft_s2",
+    "variant.second.varbaseft_s2",
+    "variant.second.varbaseft_s3",
+    "variant.second.segft_cw30_s2_ft_second"
+   ],
+   "mAP": 71.28051150121719,
+   "aps": [
+    83.95408940675217,
+    58.62234205323642,
+    71.26510304366298
+   ]
+  },
+  "curve_K16_1": {
+   "grp": [
+    "pristine.second.psiglj2ft_s1",
+    "sigreg.second.released_s2",
+    "sigreg.second.base_s1",
+    "pristine.second.psiglj2ft_s3",
+    "pristine.second.theirenv_ft_s3",
+    "variant.second.mysigft_s1",
+    "pristine.second.rmaefull_s1_ft_second",
+    "variant.second.varradial_s3_ft_second",
+    "pristine.second.psigljft_s3",
+    "variant.second.pubssl_varft_s3",
+    "sigreg.second.scratch_s1",
+    "pristine.second.adljradial_s1_ft_second",
+    "pristine.second.psigplft_s1",
+    "variant.second.varsigft_s1",
+    "variant.second.varradial_s2_ft_second",
+    "variant.second.varft_s2"
+   ],
+   "mAP": 71.74454320685321,
+   "aps": [
+    83.84867286663749,
+    58.61405744420194,
+    72.77089930972018
+   ]
+  },
+  "curve_K16_2": {
+   "grp": [
+    "sigreg.second.ftpp005_s5",
+    "variant.second.varft_s3",
+    "pristine.second.psigplft_s2",
+    "variant.second.varbaseft_s2",
+    "sigreg.second.scratch_s1",
+    "variant.second.pubssl_varft_s3",
+    "pristine.second.pristine_full_s1",
+    "variant.second.mysigft_s3",
+    "variant.second.varsigft_s1",
+    "pristine.second.theirenv_ft_s2",
+    "sigreg.second.ftpp005_s3",
+    "variant.second.segft_cw30_s1_ft_second",
+    "sigreg.second.g5_s3",
+    "pristine.second.rmaefull_s3_ft_second",
+    "variant.second.varbaseft_s1",
+    "sigreg.second.ftpp005_s2"
+   ],
+   "mAP": 71.3510760370778,
+   "aps": [
+    83.90070586155494,
+    58.30520515171056,
+    71.84731709796792
+   ]
+  },
+  "curve_K16_3": {
+   "grp": [
+    "variant.second.varsigft_s3",
+    "variant.second.segft_cw30_s2_ft_second",
+    "pristine.second.psigljft_s1",
+    "variant.second.varradial_s2_ft_second",
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.varbaseft_s3",
+    "variant.second.varbaseft_s2",
+    "sigreg.second.g5_s3",
+    "sigreg.second.ftpp005_s2",
+    "variant.second.varbaseft_s1",
+    "sigreg.second.nest_c1_f2",
+    "variant.second.pubssl_varft_s1",
+    "variant.second.varsigft_s1",
+    "variant.second.varft_s1",
+    "pristine.second.theirenv_ft_s2",
+    "variant.second.varradial_s1_ft_second"
+   ],
+   "mAP": 71.39557074264388,
+   "aps": [
+    83.85081823878119,
+    58.27568046268748,
+    72.06021352646296
+   ]
+  },
+  "curve_K16_4": {
+   "grp": [
+    "pristine.second.pristine_full_s3",
+    "sigreg.second.scratch_s2",
+    "variant.second.segft_cw30_s3_ft_second",
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.varradialmy_s1_ft_second",
+    "sigreg.second.nest_c1_f3",
+    "variant.second.varsigft_s2",
+    "sigreg.second.released_s3",
+    "sigreg.second.base_s1",
+    "variant.second.varbaseft_s3",
+    "variant.second.pubssl_varft_s1",
+    "sigreg.second.released_s2",
+    "pristine.second.psigplft_s3",
+    "variant.second.varsigft_s1",
+    "variant.second.pubssl_varft_s3",
+    "pristine.second.theirenv_ft_s3"
+   ],
+   "mAP": 71.69091671967855,
+   "aps": [
+    83.98458803260141,
+    58.63494798485548,
+    72.45321414157878
+   ]
+  },
+  "curve_K16_5": {
+   "grp": [
+    "variant.second.varft_s2",
+    "pristine.second.psigljft_s3",
+    "variant.second.varradialmy_s2_ft_second",
+    "pristine.second.rmaefull_s1_ft_second",
+    "pristine.second.adljradial_s1_ft_second",
+    "pristine.second.pristine_full_s1",
+    "sigreg.second.scratch_s3",
+    "sigreg.second.base_s1",
+    "variant.second.varradial_s1_ft_second",
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.cw30_s3_ft_second",
+    "sigreg.second.scratch_s2",
+    "pristine.second.theirenv_ft_s2",
+    "pristine.second.pristine_full_s3",
+    "pristine.second.theirenv_ft_s3",
+    "sigreg.second.g5_s3"
+   ],
+   "mAP": 71.18255936051094,
+   "aps": [
+    84.13343571527896,
+    58.218194847097934,
+    71.19604751915591
+   ]
+  },
+  "curve_K24_0": {
+   "grp": [
+    "sigreg.second.g5_s2",
+    "variant.second.varbaseft_s2",
+    "pristine.second.rmaefull_s1_ft_second",
+    "pristine.second.pristine_full_s1",
+    "variant.second.segft_cw30_s2_ft_second",
+    "pristine.second.adljradial_s2_ft_second",
+    "pristine.second.theirenv_ft_s2",
+    "pristine.second.rmaefull_s3_ft_second",
+    "pristine.second.psigljft_s2",
+    "pristine.second.theirenv_ft_s3",
+    "pristine.second.adljradial_s1_ft_second",
+    "variant.second.varradialmy_s1_ft_second",
+    "sigreg.second.nest_c2_f3",
+    "variant.second.cw30_s2_ft_second",
+    "variant.second.varradialmy_s3_ft_second",
+    "sigreg.second.base_s3",
+    "variant.second.pubssl_varft_s1",
+    "pristine.second.psiglj2ft_s3",
+    "variant.second.mysigft_s3",
+    "sigreg.second.nest_c1_f2",
+    "sigreg.second.released_s3",
+    "pristine.second.psiglj2ft_s1",
+    "sigreg.second.ftpp005_s5",
+    "sigreg.second.nest_c3_f3"
+   ],
+   "mAP": 72.01743346913851,
+   "aps": [
+    83.79161041545731,
+    58.78635287855853,
+    73.47433711339968
+   ]
+  },
+  "curve_K24_1": {
+   "grp": [
+    "variant.second.mysigft_s2",
+    "sigreg.second.base_s3",
+    "pristine.second.psigplft_s2",
+    "sigreg.second.g5_s3",
+    "pristine.second.psigljft_s3",
+    "variant.second.varbaseft_s2",
+    "variant.second.mysigft_s1",
+    "variant.second.varbaseft_s3",
+    "pristine.second.rmaefull_s3_ft_second",
+    "variant.second.varft_s1",
+    "sigreg.second.g5_s2",
+    "sigreg.second.ftpp005_s4",
+    "variant.second.pubssl_varft_s3",
+    "sigreg.second.scratch_s1",
+    "variant.second.varradial_s3_ft_second",
+    "pristine.second.rmaefull_s1_ft_second",
+    "sigreg.second.nest_c1_f2",
+    "sigreg.second.nest_c1_f3",
+    "sigreg.second.released_s2",
+    "sigreg.second.ftpp005_s3",
+    "sigreg.second.released_s1",
+    "variant.second.varradialmy_s3_ft_second",
+    "sigreg.second.nest_c3_f3",
+    "sigreg.second.scratch_s2"
+   ],
+   "mAP": 71.84619414092455,
+   "aps": [
+    84.01926026272693,
+    58.68426349455793,
+    72.83505866548879
+   ]
+  },
+  "curve_K24_2": {
+   "grp": [
+    "sigreg.second.released_s3",
+    "pristine.second.rmaefull_s3_ft_second",
+    "sigreg.second.ftpp005_s5",
+    "variant.second.varradial_s1_ft_second",
+    "variant.second.segft_cw30_s2_ft_second",
+    "pristine.second.theirenv_ft_s2",
+    "pristine.second.adljradial_s2_ft_second",
+    "pristine.second.adljradial_s1_ft_second",
+    "variant.second.varbaseft_s2",
+    "sigreg.second.ftpp005_s2",
+    "sigreg.second.scratch_s2",
+    "pristine.second.psiglj2ft_s1",
+    "sigreg.second.released_s2",
+    "variant.second.varradialmy_s2_ft_second",
+    "variant.second.mysigft_s3",
+    "pristine.second.theirenv_ft_s3",
+    "variant.second.varbaseft_s3",
+    "pristine.second.pristine_full_s3",
+    "pristine.second.theirenv_ft_s1",
+    "pristine.second.psigplft_s2",
+    "pristine.second.psigljft_s3",
+    "variant.second.varradial_s2_ft_second",
+    "sigreg.second.nest_c2_f3",
+    "variant.second.pubssl_varft_s3"
+   ],
+   "mAP": 71.75986408634148,
+   "aps": [
+    83.92915771561465,
+    58.76490815263533,
+    72.58552639077445
+   ]
+  },
+  "curve_K24_3": {
+   "grp": [
+    "pristine.second.psigft_s1",
+    "variant.second.varsigft_s3",
+    "sigreg.second.ftpp005_s2",
+    "pristine.second.psigljft_s3",
+    "variant.second.varbaseft_s2",
+    "sigreg.second.g5_s2",
+    "variant.second.varradialmy_s3_ft_second",
+    "variant.second.cw30_s2_ft_second",
+    "variant.second.mysigft_s1",
+    "sigreg.second.ftpp005_s4",
+    "variant.second.varradialmy_s2_ft_second",
+    "sigreg.second.nest_c2_f2",
+    "variant.second.varradial_s3_ft_second",
+    "variant.second.varbaseft_s3",
+    "variant.second.varbaseft_s1",
+    "pristine.second.theirenv_ft_s1",
+    "pristine.second.theirenv_ft_s3",
+    "sigreg.second.scratch_s2",
+    "variant.second.mysigft_s2",
+    "variant.second.pubssl_varft_s1",
+    "pristine.second.adljradial_s2_ft_second",
+    "sigreg.second.nest_c1_f2",
+    "variant.second.segft_cw30_s2_ft_second",
+    "pristine.second.rmaefull_s2_ft_second"
+   ],
+   "mAP": 71.75624549778236,
+   "aps": [
+    84.00823852423788,
+    58.231976278867116,
+    73.0285216902421
+   ]
+  },
+  "curve_K24_4": {
+   "grp": [
+    "sigreg.second.released_s3",
+    "pristine.second.rmaefull_s1_ft_second",
+    "sigreg.second.nest_c1_f2",
+    "pristine.second.adljradial_s1_ft_second",
+    "pristine.second.psigljft_s1",
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "sigreg.second.ftpp005_s5",
+    "pristine.second.psigljft_s2",
+    "pristine.second.adljradial_s3_ft_second",
+    "variant.second.varft_s2",
+    "pristine.second.pristine_full_s3",
+    "sigreg.second.ftpp005_s4",
+    "pristine.second.psiglj2ft_s3",
+    "variant.second.mysigft_s3",
+    "variant.second.varsigft_s1",
+    "sigreg.second.ftpp005_s1",
+    "pristine.second.theirenv_ft_s3",
+    "variant.second.mysigft_s2",
+    "sigreg.second.g5_s2",
+    "sigreg.second.ftpp005_s2",
+    "pristine.second.adljradial_s2_ft_second",
+    "pristine.second.psiglj2ft_s2",
+    "pristine.second.psigplft_s2"
+   ],
+   "mAP": 71.6770283392389,
+   "aps": [
+    84.11478543733641,
+    58.42894742334415,
+    72.48735215703614
+   ]
+  },
+  "curve_K24_5": {
+   "grp": [
+    "sigreg.second.base_s1",
+    "variant.second.cw30_s1_ft_second",
+    "pristine.second.psigft_s2",
+    "sigreg.second.g5_s1",
+    "variant.second.varsigft_s2",
+    "sigreg.second.released_s1",
+    "variant.second.varradial_s1_ft_second",
+    "variant.second.varbaseft_s2",
+    "sigreg.second.ftpp005_s2",
+    "pristine.second.psigljft_s3",
+    "sigreg.second.ftpp005_s1",
+    "pristine.second.psiglj2ft_s2",
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.theirenv_ft_s1",
+    "sigreg.second.nest_c2_f2",
+    "sigreg.second.base_s3",
+    "sigreg.second.ftpp005_s5",
+    "sigreg.second.scratch_s1",
+    "pristine.second.psigplft_s2",
+    "variant.second.varft_s2",
+    "variant.second.varradial_s3_ft_second",
+    "pristine.second.psigljft_s2",
+    "variant.second.pubssl_varft_s2",
+    "pristine.second.rmaefull_s2_ft_second"
+   ],
+   "mAP": 71.64532572551384,
+   "aps": [
+    83.97238494437713,
+    58.85145546663561,
+    72.11213676552883
+   ]
+  }
+ },
+ "curve": {
+  "1": {
+   "obs": 0.749833026883337,
+   "pred": 0.749833026883337,
+   "mAP": 66.21135589916646
+  },
+  "2": {
+   "obs": 0.766876702438384,
+   "pred": 0.7936562513461949,
+   "mAP": 68.99842570842648
+  },
+  "3": {
+   "obs": 0.7725706409372847,
+   "pred": 0.7527827889025602,
+   "mAP": 70.19311077673356
+  },
+  "4": {
+   "obs": 0.774966361458436,
+   "pred": 0.7763585261295455,
+   "mAP": 70.69503361352473
+  },
+  "6": {
+   "obs": 0.7755242689770602,
+   "pred": 0.7697366332933586,
+   "mAP": 70.65509460986593
+  },
+  "8": {
+   "obs": 0.7781168980341965,
+   "pred": 0.7662589351487047,
+   "mAP": 71.126672494715
+  },
+  "12": {
+   "obs": 0.7774277181582488,
+   "pred": 0.7790505738106835,
+   "mAP": 71.31463431494372
+  },
+  "16": {
+   "obs": 0.7822355682452169,
+   "pred": 0.7732186524415706,
+   "mAP": 71.44086292799693
+  },
+  "24": {
+   "obs": 0.7808407994486561,
+   "pred": 0.7756099701411365,
+   "mAP": 71.78368187648995
+  }
+ },
+ "tau": 0.37999999999999995,
+ "rand8": [
+  70.63911105699901,
+  71.00653711645838,
+  71.52536607506822,
+  71.64641374031804,
+  71.29581422495913,
+  71.12342488972241,
+  71.54256578429975,
+  71.51605412230435,
+  70.98489420336489,
+  70.93197835149655,
+  71.80472950275173,
+  70.79201862627589,
+  71.56992410475287,
+  71.5033521172542,
+  71.02783521650476,
+  71.32302680713924,
+  71.03134405277079,
+  71.61801604434488,
+  70.6208447634836,
+  70.89311225459642,
+  71.15082261245475,
+  71.12743834730053,
+  71.25230315099044,
+  70.81749546976363,
+  71.62142418969586,
+  71.34233617624646,
+  71.31060193729277,
+  70.77750402677562,
+  70.77309099243554,
+  71.32738213953922,
+  71.4116885321025,
+  71.11558577414014,
+  71.56436389323333,
+  71.11070783522469,
+  70.44597677517761,
+  71.9258586612558,
+  71.40987684214325,
+  71.30631984840369,
+  70.7586205710132,
+  71.78627077171974,
+  71.56380593124452,
+  71.62330090326253,
+  71.11468444657584,
+  70.5665901409186,
+  71.13146765120786,
+  71.28498672921626,
+  71.12849312272316,
+  70.90672945253054,
+  71.45834587568288,
+  71.25518769012838,
+  71.22274487845009,
+  70.56978217821386,
+  70.77096350694401,
+  71.10854435472297,
+  70.85881236694057,
+  71.38037828764405,
+  71.64820161771381,
+  71.38082029036688,
+  71.48924489494833,
+  71.26906971947054
+ ]
+}

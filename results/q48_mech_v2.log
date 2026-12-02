@@ -1,0 +1,145 @@
+/mnt/sda1/up2093/adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py:10: NumbaDeprecationWarning: The 'nopython' keyword argument was not supplied to the 'numba.jit' decorator. The implicit default value for this argument is currently False, but it will be changed to True in Numba 0.59.0. See https://numba.readthedocs.io/en/stable/reference/deprecation.html#deprecation-of-object-mode-fall-back-behaviour-when-using-jit for details.
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/core/typed_passes.py:334: NumbaPerformanceWarning: 
+The keyword argument 'parallel=True' was specified but no transformation for parallel execution was possible.
+
+To find out why, try turning on parallel diagnostics, see https://numba.readthedocs.io/en/stable/user/parallel.html#diagnostics for help.
+
+File "../adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py", line 122:
+@numba.jit(nopython=True, parallel=True)
+def d3_box_overlap_kernel(boxes, qboxes, rinc, criterion=-1):
+^
+
+  warnings.warn(errors.NumbaPerformanceWarning(msg,
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 39 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 39 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+scratch_s1-8     AP mAP members 65.70 -> rescore 68.76 -> avg 69.95 | Car 81.61/81.86/83.94 Ped 50.14/54.12/56.36 Cyc 65.35/70.29/69.56
+   Car        prec@R(0.3,0.5,0.7) members [0.987 0.966 0.917] rescore [0.992 0.969 0.923] avg [0.993 0.974 0.932] | maxR 0.870/0.876/0.888
+   Car        FP lone 0.00 (mean support 6.99) vs TP lone 0.00 (mean support 7.00) | box@thr 0.871/0.877/0.888 near-miss 0.107/0.109/0.097 IoU(found) 0.836/0.836/0.842
+   Car        at-threshold support: FP lone 0.04 (mean 5.72) vs TP lone 0.00 (mean 6.71)
+   Pedestrian prec@R(0.3,0.5,0.7) members [0.787 0.608 0.302] rescore [0.821 0.65  0.379] avg [0.841 0.681 0.446] | maxR 0.725/0.786/0.807
+   Pedestrian FP lone 0.00 (mean support 6.69) vs TP lone 0.00 (mean support 6.90) | box@thr 0.725/0.786/0.807 near-miss 0.451/0.484/0.491 IoU(found) 0.651/0.650/0.655
+   Pedestrian at-threshold support: FP lone 0.10 (mean 4.37) vs TP lone 0.02 (mean 6.19)
+   Cyclist    prec@R(0.3,0.5,0.7) members [0.899 0.828 0.649] rescore [0.918 0.862 0.75 ] avg [0.909 0.852 0.746] | maxR 0.825/0.861/0.865
+   Cyclist    FP lone 0.01 (mean support 6.41) vs TP lone 0.00 (mean support 6.95) | box@thr 0.825/0.862/0.866 near-miss 0.375/0.403/0.355 IoU(found) 0.695/0.693/0.702
+   Cyclist    at-threshold support: FP lone 0.16 (mean 4.29) vs TP lone 0.01 (mean 6.43)
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 39 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+scratch_s9-16    AP mAP members 66.02 -> rescore 69.14 -> avg 70.89 | Car 81.58/81.83/83.85 Ped 50.35/55.28/56.38 Cyc 66.12/70.29/72.43
+   Car        prec@R(0.3,0.5,0.7) members [0.989 0.968 0.915] rescore [0.993 0.97  0.923] avg [0.994 0.973 0.934] | maxR 0.868/0.876/0.889
+   Car        FP lone 0.00 (mean support 6.99) vs TP lone 0.00 (mean support 7.00) | box@thr 0.869/0.877/0.890 near-miss 0.109/0.109/0.096 IoU(found) 0.836/0.836/0.841
+   Car        at-threshold support: FP lone 0.03 (mean 5.75) vs TP lone 0.00 (mean 6.70)
+   Pedestrian prec@R(0.3,0.5,0.7) members [0.809 0.619 0.284] rescore [0.839 0.686 0.405] avg [0.843 0.701 0.453] | maxR 0.721/0.783/0.799
+   Pedestrian FP lone 0.01 (mean support 6.64) vs TP lone 0.00 (mean support 6.88) | box@thr 0.721/0.783/0.799 near-miss 0.447/0.492/0.499 IoU(found) 0.650/0.652/0.656
+   Pedestrian at-threshold support: FP lone 0.10 (mean 4.39) vs TP lone 0.01 (mean 6.21)
+   Cyclist    prec@R(0.3,0.5,0.7) members [0.904 0.829 0.661] rescore [0.932 0.866 0.776] avg [0.944 0.872 0.787] | maxR 0.825/0.850/0.867
+   Cyclist    FP lone 0.01 (mean support 6.31) vs TP lone 0.00 (mean support 6.95) | box@thr 0.826/0.851/0.868 near-miss 0.375/0.377/0.335 IoU(found) 0.697/0.694/0.701
+   Cyclist    at-threshold support: FP lone 0.15 (mean 4.25) vs TP lone 0.01 (mean 6.43)
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 42 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+scratch_s17-24   AP mAP members 66.08 -> rescore 69.22 -> avg 70.49 | Car 81.55/81.64/83.48 Ped 50.61/55.15/56.72 Cyc 66.07/70.88/71.28
+   Car        prec@R(0.3,0.5,0.7) members [0.988 0.967 0.913] rescore [0.992 0.97  0.918] avg [0.992 0.972 0.929] | maxR 0.868/0.874/0.885
+   Car        FP lone 0.00 (mean support 6.98) vs TP lone 0.00 (mean support 7.00) | box@thr 0.869/0.875/0.886 near-miss 0.108/0.108/0.099 IoU(found) 0.835/0.836/0.842
+   Car        at-threshold support: FP lone 0.04 (mean 5.67) vs TP lone 0.00 (mean 6.70)
+   Pedestrian prec@R(0.3,0.5,0.7) members [0.796 0.613 0.3  ] rescore [0.856 0.68  0.397] avg [0.852 0.694 0.456] | maxR 0.726/0.793/0.808
+   Pedestrian FP lone 0.00 (mean support 6.63) vs TP lone 0.00 (mean support 6.89) | box@thr 0.726/0.793/0.808 near-miss 0.447/0.477/0.476 IoU(found) 0.649/0.651/0.655
+   Pedestrian at-threshold support: FP lone 0.11 (mean 4.40) vs TP lone 0.01 (mean 6.18)
+   Cyclist    prec@R(0.3,0.5,0.7) members [0.917 0.835 0.642] rescore [0.937 0.883 0.769] avg [0.932 0.883 0.77 ] | maxR 0.822/0.865/0.862
+   Cyclist    FP lone 0.02 (mean support 6.28) vs TP lone 0.00 (mean support 6.95) | box@thr 0.823/0.866/0.862 near-miss 0.377/0.399/0.333 IoU(found) 0.695/0.695/0.704
+   Cyclist    at-threshold support: FP lone 0.17 (mean 3.99) vs TP lone 0.01 (mean 6.44)
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 36 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+also_s1-8        AP mAP members 66.34 -> rescore 69.07 -> avg 70.18 | Car 81.60/81.87/83.09 Ped 49.92/54.18/55.95 Cyc 67.50/71.16/71.51
+   Car        prec@R(0.3,0.5,0.7) members [0.985 0.965 0.916] rescore [0.991 0.97  0.924] avg [0.992 0.972 0.93 ] | maxR 0.868/0.875/0.883
+   Car        FP lone 0.00 (mean support 6.99) vs TP lone 0.00 (mean support 7.00) | box@thr 0.869/0.876/0.884 near-miss 0.107/0.106/0.100 IoU(found) 0.838/0.838/0.844
+   Car        at-threshold support: FP lone 0.03 (mean 5.70) vs TP lone 0.00 (mean 6.70)
+   Pedestrian prec@R(0.3,0.5,0.7) members [0.781 0.623 0.303] rescore [0.812 0.677 0.397] avg [0.823 0.697 0.437] | maxR 0.724/0.789/0.807
+   Pedestrian FP lone 0.00 (mean support 6.58) vs TP lone 0.00 (mean support 6.85) | box@thr 0.724/0.789/0.807 near-miss 0.438/0.484/0.489 IoU(found) 0.651/0.652/0.656
+   Pedestrian at-threshold support: FP lone 0.10 (mean 4.39) vs TP lone 0.01 (mean 6.21)
+   Cyclist    prec@R(0.3,0.5,0.7) members [0.905 0.848 0.677] rescore [0.917 0.859 0.739] avg [0.922 0.866 0.753] | maxR 0.833/0.878/0.868
+   Cyclist    FP lone 0.01 (mean support 6.47) vs TP lone 0.00 (mean support 6.96) | box@thr 0.833/0.879/0.868 near-miss 0.376/0.403/0.353 IoU(found) 0.690/0.687/0.698
+   Cyclist    at-threshold support: FP lone 0.12 (mean 4.39) vs TP lone 0.01 (mean 6.51)
+also_s9-16       AP mAP members 66.30 -> rescore 69.05 -> avg 70.59 | Car 81.44/81.63/83.01 Ped 50.41/54.11/56.85 Cyc 67.05/71.39/71.92
+   Car        prec@R(0.3,0.5,0.7) members [0.986 0.966 0.913] rescore [0.99 0.97 0.92] avg [0.991 0.972 0.93 ] | maxR 0.867/0.874/0.884
+   Car        FP lone 0.00 (mean support 6.99) vs TP lone 0.00 (mean support 7.00) | box@thr 0.868/0.875/0.885 near-miss 0.108/0.107/0.099 IoU(found) 0.838/0.837/0.844
+   Car        at-threshold support: FP lone 0.04 (mean 5.69) vs TP lone 0.00 (mean 6.70)
+   Pedestrian prec@R(0.3,0.5,0.7) members [0.798 0.627 0.334] rescore [0.813 0.683 0.391] avg [0.848 0.703 0.459] | maxR 0.726/0.790/0.813
+   Pedestrian FP lone 0.00 (mean support 6.62) vs TP lone 0.00 (mean support 6.84) | box@thr 0.726/0.790/0.813 near-miss 0.442/0.488/0.489 IoU(found) 0.650/0.654/0.656
+   Pedestrian at-threshold support: FP lone 0.10 (mean 4.48) vs TP lone 0.01 (mean 6.22)
+   Cyclist    prec@R(0.3,0.5,0.7) members [0.903 0.844 0.666] rescore [0.908 0.87  0.753] avg [0.91  0.88  0.757] | maxR 0.831/0.865/0.865
+   Cyclist    FP lone 0.01 (mean support 6.49) vs TP lone 0.00 (mean support 6.96) | box@thr 0.832/0.866/0.866 near-miss 0.386/0.366/0.351 IoU(found) 0.689/0.691/0.698
+   Cyclist    at-threshold support: FP lone 0.12 (mean 4.31) vs TP lone 0.01 (mean 6.48)
+also_s17-24      AP mAP members 66.40 -> rescore 68.75 -> avg 70.61 | Car 81.43/81.37/82.64 Ped 50.60/54.18/56.41 Cyc 67.17/70.71/72.79
+   Car        prec@R(0.3,0.5,0.7) members [0.983 0.964 0.915] rescore [0.987 0.967 0.919] avg [0.991 0.971 0.929] | maxR 0.868/0.870/0.883
+   Car        FP lone 0.00 (mean support 6.99) vs TP lone 0.00 (mean support 7.00) | box@thr 0.869/0.871/0.883 near-miss 0.108/0.109/0.101 IoU(found) 0.837/0.837/0.843
+   Car        at-threshold support: FP lone 0.03 (mean 5.78) vs TP lone 0.00 (mean 6.71)
+   Pedestrian prec@R(0.3,0.5,0.7) members [0.791 0.616 0.337] rescore [0.815 0.669 0.42 ] avg [0.834 0.703 0.46 ] | maxR 0.731/0.791/0.812
+   Pedestrian FP lone 0.00 (mean support 6.62) vs TP lone 0.00 (mean support 6.86) | box@thr 0.731/0.791/0.812 near-miss 0.448/0.496/0.497 IoU(found) 0.650/0.655/0.657
+   Pedestrian at-threshold support: FP lone 0.08 (mean 4.50) vs TP lone 0.01 (mean 6.22)
+   Cyclist    prec@R(0.3,0.5,0.7) members [0.912 0.838 0.664] rescore [0.906 0.862 0.75 ] avg [0.92  0.886 0.776] | maxR 0.834/0.858/0.869
+   Cyclist    FP lone 0.01 (mean support 6.51) vs TP lone 0.00 (mean support 6.96) | box@thr 0.834/0.858/0.869 near-miss 0.372/0.384/0.355 IoU(found) 0.691/0.690/0.698
+   Cyclist    at-threshold support: FP lone 0.14 (mean 4.36) vs TP lone 0.01 (mean 6.51)
+occmae_s1-8      AP mAP members 66.24 -> rescore 68.36 -> avg 71.05 | Car 81.52/81.79/83.77 Ped 50.33/53.63/56.25 Cyc 66.87/69.66/73.13
+   Car        prec@R(0.3,0.5,0.7) members [0.987 0.966 0.912] rescore [0.992 0.972 0.92 ] avg [0.993 0.974 0.929] | maxR 0.870/0.876/0.888
+   Car        FP lone 0.00 (mean support 6.99) vs TP lone 0.00 (mean support 7.00) | box@thr 0.871/0.877/0.889 near-miss 0.107/0.107/0.096 IoU(found) 0.836/0.836/0.843
+   Car        at-threshold support: FP lone 0.03 (mean 5.67) vs TP lone 0.00 (mean 6.70)
+   Pedestrian prec@R(0.3,0.5,0.7) members [0.794 0.626 0.287] rescore [0.845 0.674 0.367] avg [0.854 0.704 0.461] | maxR 0.718/0.770/0.795
+   Pedestrian FP lone 0.01 (mean support 6.62) vs TP lone 0.00 (mean support 6.88) | box@thr 0.718/0.770/0.795 near-miss 0.444/0.474/0.486 IoU(found) 0.649/0.652/0.653
+   Pedestrian at-threshold support: FP lone 0.10 (mean 4.53) vs TP lone 0.01 (mean 6.22)
+   Cyclist    prec@R(0.3,0.5,0.7) members [0.915 0.842 0.672] rescore [0.918 0.858 0.736] avg [0.945 0.887 0.77 ] | maxR 0.829/0.849/0.871
+   Cyclist    FP lone 0.01 (mean support 6.37) vs TP lone 0.00 (mean support 6.95) | box@thr 0.829/0.849/0.871 near-miss 0.367/0.388/0.327 IoU(found) 0.696/0.695/0.705
+   Cyclist    at-threshold support: FP lone 0.14 (mean 4.15) vs TP lone 0.01 (mean 6.47)
+occmae_s9-16     AP mAP members 66.39 -> rescore 69.07 -> avg 70.64 | Car 81.58/81.71/83.74 Ped 50.39/54.15/56.28 Cyc 67.21/71.35/71.90
+   Car        prec@R(0.3,0.5,0.7) members [0.986 0.965 0.914] rescore [0.991 0.969 0.92 ] avg [0.992 0.972 0.929] | maxR 0.872/0.875/0.888
+   Car        FP lone 0.00 (mean support 6.99) vs TP lone 0.00 (mean support 7.00) | box@thr 0.873/0.876/0.889 near-miss 0.108/0.108/0.097 IoU(found) 0.836/0.836/0.842
+   Car        at-threshold support: FP lone 0.04 (mean 5.71) vs TP lone 0.00 (mean 6.71)
+   Pedestrian prec@R(0.3,0.5,0.7) members [0.796 0.625 0.274] rescore [0.823 0.669 0.361] avg [0.848 0.693 0.465] | maxR 0.718/0.777/0.799
+   Pedestrian FP lone 0.01 (mean support 6.60) vs TP lone 0.00 (mean support 6.87) | box@thr 0.718/0.777/0.799 near-miss 0.449/0.495/0.477 IoU(found) 0.647/0.649/0.652
+   Pedestrian at-threshold support: FP lone 0.09 (mean 4.56) vs TP lone 0.01 (mean 6.24)
+   Cyclist    prec@R(0.3,0.5,0.7) members [0.922 0.84  0.657] rescore [0.938 0.887 0.747] avg [0.932 0.878 0.749] | maxR 0.831/0.864/0.864
+   Cyclist    FP lone 0.01 (mean support 6.46) vs TP lone 0.00 (mean support 6.96) | box@thr 0.831/0.864/0.864 near-miss 0.354/0.381/0.329 IoU(found) 0.697/0.696/0.707
+   Cyclist    at-threshold support: FP lone 0.12 (mean 4.34) vs TP lone 0.01 (mean 6.45)
+occmae_s17-24    AP mAP members 66.17 -> rescore 68.49 -> avg 71.13 | Car 81.53/81.86/83.76 Ped 50.81/54.48/57.12 Cyc 66.18/69.13/72.51
+   Car        prec@R(0.3,0.5,0.7) members [0.988 0.964 0.911] rescore [0.994 0.968 0.919] avg [0.995 0.97  0.927] | maxR 0.869/0.874/0.885
+   Car        FP lone 0.00 (mean support 6.99) vs TP lone 0.00 (mean support 7.00) | box@thr 0.870/0.875/0.886 near-miss 0.108/0.108/0.100 IoU(found) 0.836/0.835/0.842
+   Car        at-threshold support: FP lone 0.04 (mean 5.71) vs TP lone 0.00 (mean 6.70)
+   Pedestrian prec@R(0.3,0.5,0.7) members [0.798 0.632 0.328] rescore [0.838 0.677 0.401] avg [0.858 0.704 0.472] | maxR 0.725/0.783/0.801
+   Pedestrian FP lone 0.01 (mean support 6.56) vs TP lone 0.00 (mean support 6.88) | box@thr 0.725/0.783/0.801 near-miss 0.448/0.501/0.480 IoU(found) 0.648/0.649/0.653
+   Pedestrian at-threshold support: FP lone 0.11 (mean 4.46) vs TP lone 0.01 (mean 6.22)
+   Cyclist    prec@R(0.3,0.5,0.7) members [0.903 0.834 0.658] rescore [0.902 0.85  0.738] avg [0.927 0.88  0.776] | maxR 0.829/0.852/0.871
+   Cyclist    FP lone 0.01 (mean support 6.38) vs TP lone 0.00 (mean support 6.97) | box@thr 0.830/0.853/0.871 near-miss 0.357/0.329/0.324 IoU(found) 0.697/0.700/0.706
+   Cyclist    at-threshold support: FP lone 0.14 (mean 4.28) vs TP lone 0.01 (mean 6.52)
+adljepa_s1-8     AP mAP members 66.81 -> rescore 69.23 -> avg 70.97 | Car 81.66/81.76/83.99 Ped 51.42/54.86/57.20 Cyc 67.34/71.08/71.72
+   Car        prec@R(0.3,0.5,0.7) members [0.987 0.965 0.917] rescore [0.99  0.968 0.92 ] avg [0.993 0.973 0.932] | maxR 0.871/0.876/0.888
+   Car        FP lone 0.00 (mean support 6.99) vs TP lone 0.00 (mean support 7.00) | box@thr 0.872/0.877/0.889 near-miss 0.107/0.107/0.098 IoU(found) 0.836/0.836/0.842
+   Car        at-threshold support: FP lone 0.04 (mean 5.67) vs TP lone 0.00 (mean 6.69)
+   Pedestrian prec@R(0.3,0.5,0.7) members [0.809 0.641 0.337] rescore [0.83  0.686 0.413] avg [0.849 0.708 0.473] | maxR 0.727/0.791/0.806
+   Pedestrian FP lone 0.00 (mean support 6.65) vs TP lone 0.00 (mean support 6.88) | box@thr 0.727/0.791/0.806 near-miss 0.444/0.486/0.486 IoU(found) 0.650/0.652/0.657
+   Pedestrian at-threshold support: FP lone 0.10 (mean 4.46) vs TP lone 0.01 (mean 6.21)
+   Cyclist    prec@R(0.3,0.5,0.7) members [0.922 0.84  0.666] rescore [0.956 0.889 0.749] avg [0.946 0.892 0.759] | maxR 0.824/0.856/0.858
+   Cyclist    FP lone 0.01 (mean support 6.48) vs TP lone 0.00 (mean support 6.96) | box@thr 0.824/0.857/0.858 near-miss 0.356/0.403/0.344 IoU(found) 0.697/0.694/0.708
+   Cyclist    at-threshold support: FP lone 0.13 (mean 4.32) vs TP lone 0.01 (mean 6.49)
+adljepa_s9-16    AP mAP members 66.54 -> rescore 69.43 -> avg 70.88 | Car 81.68/81.70/83.72 Ped 51.04/55.21/57.59 Cyc 66.89/71.39/71.32
+   Car        prec@R(0.3,0.5,0.7) members [0.987 0.967 0.916] rescore [0.993 0.971 0.92 ] avg [0.992 0.974 0.932] | maxR 0.870/0.872/0.886
+   Car        FP lone 0.00 (mean support 6.99) vs TP lone 0.00 (mean support 7.00) | box@thr 0.871/0.873/0.887 near-miss 0.108/0.111/0.099 IoU(found) 0.836/0.836/0.842
+   Car        at-threshold support: FP lone 0.04 (mean 5.71) vs TP lone 0.00 (mean 6.70)
+   Pedestrian prec@R(0.3,0.5,0.7) members [0.805 0.637 0.308] rescore [0.852 0.688 0.406] avg [0.863 0.717 0.484] | maxR 0.720/0.787/0.806
+   Pedestrian FP lone 0.01 (mean support 6.60) vs TP lone 0.00 (mean support 6.88) | box@thr 0.720/0.787/0.806 near-miss 0.443/0.486/0.485 IoU(found) 0.650/0.649/0.653
+   Pedestrian at-threshold support: FP lone 0.10 (mean 4.47) vs TP lone 0.01 (mean 6.20)
+   Cyclist    prec@R(0.3,0.5,0.7) members [0.909 0.845 0.681] rescore [0.944 0.883 0.764] avg [0.933 0.881 0.77 ] | maxR 0.823/0.863/0.867
+   Cyclist    FP lone 0.01 (mean support 6.52) vs TP lone 0.00 (mean support 6.94) | box@thr 0.824/0.864/0.868 near-miss 0.355/0.351/0.338 IoU(found) 0.698/0.697/0.706
+   Cyclist    at-threshold support: FP lone 0.14 (mean 4.36) vs TP lone 0.01 (mean 6.47)
+adljepa_s17-24   AP mAP members 66.72 -> rescore 69.34 -> avg 71.25 | Car 81.65/81.81/83.99 Ped 51.73/57.41/57.67 Cyc 66.78/68.81/72.08
+   Car        prec@R(0.3,0.5,0.7) members [0.986 0.966 0.917] rescore [0.991 0.97  0.925] avg [0.992 0.973 0.933] | maxR 0.870/0.873/0.888
+   Car        FP lone 0.00 (mean support 6.99) vs TP lone 0.00 (mean support 7.00) | box@thr 0.871/0.874/0.889 near-miss 0.107/0.110/0.097 IoU(found) 0.836/0.836/0.842
+   Car        at-threshold support: FP lone 0.04 (mean 5.73) vs TP lone 0.00 (mean 6.71)
+   Pedestrian prec@R(0.3,0.5,0.7) members [0.814 0.644 0.332] rescore [0.86  0.711 0.452] avg [0.86  0.712 0.459] | maxR 0.729/0.805/0.807
+   Pedestrian FP lone 0.01 (mean support 6.60) vs TP lone 0.00 (mean support 6.87) | box@thr 0.729/0.805/0.807 near-miss 0.443/0.498/0.496 IoU(found) 0.650/0.646/0.655
+   Pedestrian at-threshold support: FP lone 0.10 (mean 4.41) vs TP lone 0.01 (mean 6.22)
+   Cyclist    prec@R(0.3,0.5,0.7) members [0.911 0.848 0.68 ] rescore [0.911 0.877 0.755] avg [0.927 0.899 0.785] | maxR 0.828/0.854/0.876
+   Cyclist    FP lone 0.01 (mean support 6.49) vs TP lone 0.00 (mean support 6.95) | box@thr 0.828/0.855/0.877 near-miss 0.358/0.377/0.320 IoU(found) 0.696/0.696/0.703
+   Cyclist    at-threshold support: FP lone 0.14 (mean 4.25) vs TP lone 0.01 (mean 6.46)
+wrote /mnt/sda1/up2093/deep/q48_mech.json
+EXIT 0

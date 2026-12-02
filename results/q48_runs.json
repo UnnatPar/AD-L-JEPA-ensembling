@@ -1,0 +1,176 @@
+{
+ "note": "q48/q48b established-methods fine-tunes, KITTI val moderate 3D AP R40, mAP = mean(Car@0.7, Ped@0.5, Cyc@0.5). Fixed val set, no resampling. Updated as runs finish.",
+ "runs": {
+  "also_te_s1": {
+   "car": 81.7219,
+   "ped": 48.546,
+   "cyc": 66.7578,
+   "mAP": 65.6752,
+   "load": "156/163"
+  },
+  "also_te_s2": {
+   "car": 81.5455,
+   "ped": 49.4212,
+   "cyc": 67.0147,
+   "mAP": 65.9938,
+   "load": "156/163"
+  },
+  "scratch_te_s1": {
+   "car": 81.8054,
+   "ped": 48.521,
+   "cyc": 65.6826,
+   "mAP": 65.3363,
+   "load": "none"
+  },
+  "scratch_te_s2": {
+   "car": 81.6798,
+   "ped": 50.8192,
+   "cyc": 64.86,
+   "mAP": 65.7863,
+   "load": "none"
+  },
+  "scratch_te_s3": {
+   "car": 81.4829,
+   "ped": 49.0779,
+   "cyc": 64.4027,
+   "mAP": 64.9878,
+   "load": "none"
+  },
+  "scratch_te_s4": {
+   "car": 81.6862,
+   "ped": 50.461,
+   "cyc": 65.2235,
+   "mAP": 65.7902,
+   "load": "none"
+  },
+  "scratch_te_s5": {
+   "car": 81.8509,
+   "ped": 51.4483,
+   "cyc": 64.5238,
+   "mAP": 65.941,
+   "load": "none"
+  },
+  "scratch_te_s6": {
+   "car": 80.8862,
+   "ped": 50.0004,
+   "cyc": 64.9178,
+   "mAP": 65.2681,
+   "load": "none"
+  },
+  "also_te_s3": {
+   "car": 81.468,
+   "ped": 51.1565,
+   "cyc": 67.3348,
+   "mAP": 66.6531,
+   "load": "156/163"
+  },
+  "also_te_s4": {
+   "car": 81.5867,
+   "ped": 50.0717,
+   "cyc": 68.985,
+   "mAP": 66.8811,
+   "load": "156/163"
+  },
+  "also_te_s5": {
+   "car": 81.517,
+   "ped": 50.0365,
+   "cyc": 70.4798,
+   "mAP": 67.3444,
+   "load": "156/163"
+  },
+  "scratch_te_s7": {
+   "car": 81.9363,
+   "ped": 50.3922,
+   "cyc": 64.826,
+   "mAP": 65.7182,
+   "load": "none"
+  },
+  "scratch_te_s8": {
+   "car": 81.5508,
+   "ped": 50.3982,
+   "cyc": 68.3452,
+   "mAP": 66.7647,
+   "load": "none"
+  },
+  "also_te_s6": {
+   "car": 81.738,
+   "ped": 51.4139,
+   "cyc": 64.6052,
+   "mAP": 65.919,
+   "load": "156/163"
+  },
+  "also_te_s7": {
+   "car": 81.7189,
+   "ped": 48.5409,
+   "cyc": 66.8822,
+   "mAP": 65.714,
+   "load": "156/163"
+  },
+  "also_te_s8": {
+   "car": 81.4672,
+   "ped": 50.1835,
+   "cyc": 67.9603,
+   "mAP": 66.537,
+   "load": "156/163"
+  },
+  "occmae_te_s1": {
+   "car": 81.3557,
+   "ped": 50.4913,
+   "cyc": 68.1789,
+   "mAP": 66.6753,
+   "load": "73/163"
+  },
+  "occmae_te_s2": {
+   "car": 81.6793,
+   "ped": 48.8351,
+   "cyc": 65.8833,
+   "mAP": 65.4659,
+   "load": "73/163"
+  },
+  "occmae_te_s3": {
+   "car": 81.4544,
+   "ped": 50.2374,
+   "cyc": 65.939,
+   "mAP": 65.8769,
+   "load": "73/163"
+  },
+  "occmae_te_s4": {
+   "car": 81.465,
+   "ped": 51.6161,
+   "cyc": 68.303,
+   "mAP": 67.128,
+   "load": "73/163"
+  },
+  "occmae_te_s5": {
+   "car": 81.5553,
+   "ped": 49.8631,
+   "cyc": 64.5375,
+   "mAP": 65.3186,
+   "load": "73/163"
+  },
+  "occmae_te_s6": {
+   "car": 81.6864,
+   "ped": 52.4918,
+   "cyc": 67.4558,
+   "mAP": 67.2113,
+   "load": "73/163"
+  },
+  "occmae_te_s7": {
+   "car": 81.4843,
+   "ped": 48.9578,
+   "cyc": 66.9612,
+   "mAP": 65.8011,
+   "load": "73/163"
+  },
+  "occmae_te_s8": {
+   "car": 81.4507,
+   "ped": 50.129,
+   "cyc": 67.7239,
+   "mAP": 66.4345,
+   "load": "73/163"
+  }
+ },
+ "pending_test": [],
+ "updated": "2026-11-21",
+ "note_q48c": "q48c resumed Occ-MAE pretrain ep27-30 (exit 0, 2026-11-19 17:15); occmae_te_s1-8."
+}

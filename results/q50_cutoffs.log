@@ -1,0 +1,39 @@
+detectors 96 objects 10157 | median F1 thr Car 0.738 Ped 0.540 Cyc 0.562
+
+F1-optimal (paper)     found 75.2% | pairwise disagreement same-method 8.57% diff-method 9.40% | found by some but not all 39.5%
+   contested 0.05-0.95   all  27.1%  Car  21.6%  Ped  49.3%  Cyc  35.5%   never  12.4%  always  60.5%
+   contested 0.1-0.9     all  20.8%  Car  16.3%  Ped  38.9%  Cyc  27.8%   never  14.7%  always  64.5%
+   contested 0.2-0.8     all  13.7%  Car  10.5%  Ped  26.4%  Cyc  19.5%   never  17.8%  always  68.5%
+   contested 0.025-0.975 all  31.0%  Car  25.1%  Ped  54.9%  Cyc  40.4%   never  11.0%  always  58.0%
+
+F1-optimal - 0.1       found 79.5% | pairwise disagreement same-method 8.06% diff-method 8.79% | found by some but not all 36.8%
+   contested 0.05-0.95   all  25.2%  Car  19.6%  Ped  48.5%  Cyc  31.6%   never   9.5%  always  65.3%
+   contested 0.1-0.9     all  19.6%  Car  14.8%  Ped  39.6%  Cyc  26.1%   never  11.2%  always  69.2%
+   contested 0.2-0.8     all  12.9%  Car   9.7%  Ped  25.9%  Cyc  17.5%   never  13.9%  always  73.3%
+   contested 0.025-0.975 all  28.8%  Car  22.8%  Ped  53.7%  Cyc  36.6%   never   8.3%  always  62.9%
+
+F1-optimal + 0.1       found 66.1% | pairwise disagreement same-method 9.31% diff-method 10.28% | found by some but not all 43.3%
+   contested 0.05-0.95   all  29.7%  Car  25.9%  Ped  43.1%  Cyc  40.4%   never  19.6%  always  50.7%
+   contested 0.1-0.9     all  22.9%  Car  19.9%  Ped  33.6%  Cyc  31.2%   never  22.7%  always  54.4%
+   contested 0.2-0.8     all  14.9%  Car  12.9%  Ped  22.7%  Cyc  19.9%   never  26.3%  always  58.8%
+   contested 0.025-0.975 all  34.0%  Car  30.0%  Ped  48.9%  Cyc  44.1%   never  17.7%  always  48.3%
+
+fixed score 0.3        found 83.5% | pairwise disagreement same-method 7.15% diff-method 7.80% | found by some but not all 33.3%
+   contested 0.05-0.95   all  22.6%  Car  17.8%  Ped  43.6%  Cyc  24.4%   never   6.9%  always  70.5%
+   contested 0.1-0.9     all  17.1%  Car  13.4%  Ped  33.9%  Cyc  17.5%   never   8.6%  always  74.2%
+   contested 0.2-0.8     all  11.4%  Car   8.6%  Ped  23.2%  Cyc  13.1%   never  10.6%  always  78.0%
+   contested 0.025-0.975 all  25.5%  Car  20.4%  Ped  47.6%  Cyc  28.7%   never   6.1%  always  68.4%
+
+fixed score 0.5        found 80.1% | pairwise disagreement same-method 7.77% diff-method 8.47% | found by some but not all 35.8%
+   contested 0.05-0.95   all  24.4%  Car  18.4%  Ped  49.2%  Cyc  32.2%   never   9.1%  always  66.6%
+   contested 0.1-0.9     all  18.8%  Car  13.8%  Ped  39.2%  Cyc  26.7%   never  11.0%  always  70.2%
+   contested 0.2-0.8     all  12.5%  Car   9.0%  Ped  26.2%  Cyc  19.5%   never  13.4%  always  74.1%
+   contested 0.025-0.975 all  27.8%  Car  21.3%  Ped  54.6%  Cyc  36.6%   never   7.9%  always  64.3%
+
+any match (score > 0)  found 84.3% | pairwise disagreement same-method 7.06% diff-method 7.70% | found by some but not all 32.6%
+   contested 0.05-0.95   all  22.0%  Car  17.5%  Ped  42.8%  Cyc  20.0%   never   6.5%  always  71.5%
+   contested 0.1-0.9     all  16.9%  Car  13.3%  Ped  33.7%  Cyc  15.8%   never   7.9%  always  75.1%
+   contested 0.2-0.8     all  11.3%  Car   8.8%  Ped  22.6%  Cyc  11.8%   never   9.7%  always  78.9%
+   contested 0.025-0.975 all  24.9%  Car  20.1%  Ped  46.8%  Cyc  25.2%   never   5.8%  always  69.3%
+
+REGRESSION vs q48_coin_n24 (27.1% contested, 12.4% never): 27.08% / 12.43% -> OK

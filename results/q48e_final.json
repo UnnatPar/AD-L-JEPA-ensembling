@@ -1,0 +1,149 @@
+{
+ "note": "Queue 48e final (2026-11-28 22:01 EST): scratch/ALSO/Occupancy-MAE seeds 17-24, SECOND, KITTI val moderate 3D AP R40, epoch 80, from each run's official log_eval (scratchpad pull_pc.sh). mAP = mean(Car,Ped,Cyc).",
+ "runs": {
+  "scratch_s17": {
+   "Car": 81.6873,
+   "Pedestrian": 48.9662,
+   "Cyclist": 64.9641,
+   "mAP": 65.20586666666667
+  },
+  "scratch_s18": {
+   "Car": 81.6527,
+   "Pedestrian": 52.3739,
+   "Cyclist": 66.713,
+   "mAP": 66.9132
+  },
+  "scratch_s19": {
+   "Car": 81.6378,
+   "Pedestrian": 48.9232,
+   "Cyclist": 65.5052,
+   "mAP": 65.3554
+  },
+  "scratch_s20": {
+   "Car": 81.3884,
+   "Pedestrian": 49.7283,
+   "Cyclist": 64.5897,
+   "mAP": 65.23546666666667
+  },
+  "scratch_s21": {
+   "Car": 81.8559,
+   "Pedestrian": 52.5673,
+   "Cyclist": 67.2498,
+   "mAP": 67.22433333333333
+  },
+  "scratch_s22": {
+   "Car": 81.4471,
+   "Pedestrian": 49.7622,
+   "Cyclist": 66.4461,
+   "mAP": 65.88513333333334
+  },
+  "scratch_s23": {
+   "Car": 81.3277,
+   "Pedestrian": 50.9053,
+   "Cyclist": 65.9666,
+   "mAP": 66.06653333333334
+  },
+  "scratch_s24": {
+   "Car": 81.3856,
+   "Pedestrian": 51.6793,
+   "Cyclist": 67.1098,
+   "mAP": 66.7249
+  },
+  "also_s17": {
+   "Car": 81.8193,
+   "Pedestrian": 52.4633,
+   "Cyclist": 65.0648,
+   "mAP": 66.44913333333334
+  },
+  "also_s18": {
+   "Car": 81.3935,
+   "Pedestrian": 50.6898,
+   "Cyclist": 66.0314,
+   "mAP": 66.03823333333334
+  },
+  "also_s19": {
+   "Car": 81.0375,
+   "Pedestrian": 50.9755,
+   "Cyclist": 67.9521,
+   "mAP": 66.65503333333332
+  },
+  "also_s20": {
+   "Car": 81.4177,
+   "Pedestrian": 50.6585,
+   "Cyclist": 68.6651,
+   "mAP": 66.91376666666666
+  },
+  "also_s21": {
+   "Car": 81.6701,
+   "Pedestrian": 50.2329,
+   "Cyclist": 67.6613,
+   "mAP": 66.52143333333333
+  },
+  "also_s22": {
+   "Car": 81.2447,
+   "Pedestrian": 50.3251,
+   "Cyclist": 66.9674,
+   "mAP": 66.17906666666666
+  },
+  "also_s23": {
+   "Car": 81.3723,
+   "Pedestrian": 48.9244,
+   "Cyclist": 67.5499,
+   "mAP": 65.94886666666666
+  },
+  "also_s24": {
+   "Car": 81.5006,
+   "Pedestrian": 50.5526,
+   "Cyclist": 67.481,
+   "mAP": 66.5114
+  },
+  "occmae_s17": {
+   "Car": 81.6133,
+   "Pedestrian": 50.8604,
+   "Cyclist": 67.0878,
+   "mAP": 66.52050000000001
+  },
+  "occmae_s18": {
+   "Car": 81.3241,
+   "Pedestrian": 51.4034,
+   "Cyclist": 62.6668,
+   "mAP": 65.13143333333333
+  },
+  "occmae_s19": {
+   "Car": 81.5675,
+   "Pedestrian": 51.7376,
+   "Cyclist": 64.4892,
+   "mAP": 65.93143333333332
+  },
+  "occmae_s20": {
+   "Car": 81.6914,
+   "Pedestrian": 51.3541,
+   "Cyclist": 68.3613,
+   "mAP": 67.1356
+  },
+  "occmae_s21": {
+   "Car": 81.4124,
+   "Pedestrian": 48.9311,
+   "Cyclist": 68.0227,
+   "mAP": 66.12206666666667
+  },
+  "occmae_s22": {
+   "Car": 81.5659,
+   "Pedestrian": 50.457,
+   "Cyclist": 66.2327,
+   "mAP": 66.0852
+  },
+  "occmae_s23": {
+   "Car": 81.2832,
+   "Pedestrian": 50.8787,
+   "Cyclist": 66.6323,
+   "mAP": 66.26473333333333
+  },
+  "occmae_s24": {
+   "Car": 81.8123,
+   "Pedestrian": 50.8301,
+   "Cyclist": 65.9317,
+   "mAP": 66.19136666666667
+  }
+ }
+}

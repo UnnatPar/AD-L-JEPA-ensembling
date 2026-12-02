@@ -1,0 +1,35 @@
+healthy detectors 89, contested objects (2-98%) 3330
+
+(1) residual variance share of top components: observed vs null (Bernoulli draws from the fitted model, refit), 20 sims
+   PC1  observed 0.0214  null mean 0.0152 max 0.0155  SIGNIFICANT
+   PC2  observed 0.0183  null mean 0.0150 max 0.0152  SIGNIFICANT
+   PC3  observed 0.0170  null mean 0.0148 max 0.0149  SIGNIFICANT
+   PC4  observed 0.0163  null mean 0.0147 max 0.0148  SIGNIFICANT
+   PC5  observed 0.0155  null mean 0.0145 max 0.0147  SIGNIFICANT
+   PC6  observed 0.0148  null mean 0.0144 max 0.0146  SIGNIFICANT
+   PC7  observed 0.0144  null mean 0.0142 max 0.0144  SIGNIFICANT
+   PC8  observed 0.0144  null mean 0.0141 max 0.0142  SIGNIFICANT
+   significant components: 8; structured share of residual variance above null: 1.5%
+
+(2) what the significant components are
+   PC1 (2.14% of residual var): object loadings correlate with occluded -0.04, 2D height +0.01, is Ped +0.01, log points -0.00
+        detector scores: recipe F 3.60, permutation p 0.000 | high: ['sigreg.second.theirs_resume80', 'pristine.second.theirenv_ft_s1', 'sigreg.second.released_s1'] | low: ['sigreg.s_ftctlf_null7138.ftctlf_null7138', 'sigreg.s_ftctl_null5922.ftctl_null5922', 'sigreg.second.ftpp005_s5']
+   PC2 (1.83% of residual var): object loadings correlate with box IoU near threshold -0.04, log points -0.04, distance +0.03, 2D height -0.02
+        detector scores: recipe F 4.58, permutation p 0.000 | high: ['variant.second.segft_cw30_s2_ft_second', 'sigreg.second.g5_s3', 'variant.second.pubssl_varft_s1'] | low: ['sigreg.s_ftctlf_null7138.ftctlf_null7138', 'sigreg.second.nest_c3_f2', 'sigreg.second.ftpp005_s3']
+   PC3 (1.70% of residual var): object loadings correlate with log points -0.06, distance +0.05, occluded -0.04, 2D height -0.02
+        detector scores: recipe F 5.29, permutation p 0.000 | high: ['sigreg.s_ftctlf_null7138.ftctlf_null7138', 'variant.second.segft_cw30_s1_ft_second', 'pristine.second.theirenv_ft_s8'] | low: ['sigreg.second.base_s1', 'sigreg.second.base_s3', 'sigreg.second.nest_c3_f3']
+   PC4 (1.63% of residual var): object loadings correlate with truncated +0.05, occluded +0.04, log points +0.02, distance -0.01
+        detector scores: recipe F 1.65, permutation p 0.066 | high: ['sigreg.s_ftctlf_null7138.ftctlf_null7138', 'sigreg.second.theirs_resume80', 'pristine.second.newckpt_adjepa'] | low: ['variant.second.segft_cw30_s1_ft_second', 'pristine.second.psiglj2ft_s3', 'variant.second.segft_cw30_s3_ft_second']
+   PC5 (1.55% of residual var): object loadings correlate with log points -0.04, distance +0.03, occluded -0.03, truncated -0.03
+        detector scores: recipe F 3.36, permutation p 0.001 | high: ['pristine.second.newckpt_adjepa', 'sigreg.second.theirs_resume80', 'variant.second.segft_cw30_s1_ft_second'] | low: ['sigreg.s_ftctlf_null7138.ftctlf_null7138', 'variant.second.segft_cw30_s3_ft_second', 'variant.second.mysigft_s3']
+   PC6 (1.48% of residual var): object loadings correlate with distance -0.07, log points +0.06, 2D height +0.03, occluded -0.02
+        detector scores: recipe F 2.84, permutation p 0.000 | high: ['variant.second.segft_cw30_s2_ft_second', 'variant.second.segft_cw30_s3_ft_second', 'sigreg.second.nest_c3_f3'] | low: ['sigreg.second.g5_s3', 'sigreg.s_ftctl_null5922.ftctl_null5922', 'sigreg.second.scratch_s3']
+   PC7 (1.44% of residual var): object loadings correlate with log points +0.10, distance -0.07, box IoU near threshold +0.06, 2D height +0.04
+        detector scores: recipe F 1.87, permutation p 0.032 | high: ['variant.second.cw30_s3_ft_second', 'variant.second.varsigft_s3', 'sigreg.s_ftctl_null5922.ftctl_null5922'] | low: ['variant.second.varradialmy_s2_ft_second', 'pristine.second.adljradial_s1_ft_second', 'variant.second.mysigft_s3']
+   PC8 (1.44% of residual var): object loadings correlate with occluded +0.03, truncated -0.01, log points -0.01, is Ped +0.01
+        detector scores: recipe F 1.99, permutation p 0.018 | high: ['pristine.second.theirenv_ft_s8', 'sigreg.s_ftctl_null5922.ftctl_null5922', 'variant.second.segft_cw30_s2_ft_second'] | low: ['variant.second.varsigft_s2', 'sigreg.second.nest_c3_f3', 'sigreg.second.ftpp005_s4']
+
+(3) what sets an object's coin b_o (linear regression, all objects, b clipped to [-6, 6])
+   Car        R^2 all features 0.44 | alone: log points 0.32, distance 0.28, occlusion 0.02, truncated 0.00, log 2D height 0.18
+   Pedestrian R^2 all features 0.21 | alone: log points 0.17, distance 0.14, occlusion 0.07, truncated 0.00, log 2D height 0.13
+   Cyclist    R^2 all features 0.53 | alone: log points 0.33, distance 0.19, occlusion 0.19, truncated 0.01, log 2D height 0.15

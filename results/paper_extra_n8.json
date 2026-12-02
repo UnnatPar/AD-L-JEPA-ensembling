@@ -1,0 +1,568 @@
+{
+ "R": {
+  "n": 8,
+  "seeds": [
+   67.1148,
+   66.9174,
+   67.8522,
+   65.9954,
+   66.9511,
+   67.1203,
+   66.2078,
+   66.3292
+  ],
+  "mean": 66.81101157794808,
+  "sd": 0.6052342452488676,
+  "range": [
+   65.99535244963737,
+   67.85219465049364
+  ],
+  "best_of_3": {
+   "own_sd": {
+    "sd": 0.6052342452488676,
+    "expected": 67.3232213197022,
+    "p_ge_67_92": 0.09703405352036087
+   },
+   "pooled_sd": {
+    "sd": 0.6755131887056848,
+    "expected": 67.3826983895497,
+    "p_ge_67_92": 0.14350825745514761
+   },
+   "empirical": {
+    "n_triples": 56,
+    "mean": 67.35063598256568,
+    "share_ge_67_92": 0.0,
+    "max": 67.85219465049364
+   }
+  },
+  "ens8_blocks": {
+   "s1-8": {
+    "members": [
+     "pristine.second.theirenv_ft_s1",
+     "pristine.second.theirenv_ft_s2",
+     "pristine.second.theirenv_ft_s3",
+     "pristine.second.theirenv_ft_s4",
+     "pristine.second.theirenv_ft_s5",
+     "pristine.second.theirenv_ft_s6",
+     "pristine.second.theirenv_ft_s7",
+     "pristine.second.theirenv_ft_s8"
+    ],
+    "member_mean": 66.81101157794808,
+    "avg": {
+     "mAP": 70.96726526873731,
+     "Car": 83.98968429182226,
+     "Pedestrian": 57.19672145791402,
+     "Cyclist": 71.71539005647564
+    },
+    "rescore": {
+     "mAP": 69.23460222403355,
+     "Car": 81.76170262498518,
+     "Pedestrian": 54.85797839567137,
+     "Cyclist": 71.08412565144413
+    }
+   }
+  }
+ },
+ "P": {
+  "n_detectors": 89,
+  "classes": {
+   "Car": {
+    "n": 7874,
+    "always": 0.6852933705867412,
+    "contested": 0.20383540767081534,
+    "never": 0.11087122174244349,
+    "contested_miss_box_iou_055_070": 0.521446961478051,
+    "contested_miss_no_box_iou_lt_01": 0.0018297520928801593
+   },
+   "Pedestrian": {
+    "n": 1739,
+    "always": 0.3174238067855089,
+    "contested": 0.46233467510063253,
+    "never": 0.22024151811385853
+   },
+   "Cyclist": {
+    "n": 544,
+    "always": 0.4797794117647059,
+    "contested": 0.3474264705882353,
+    "never": 0.17279411764705882
+   }
+  },
+  "expected_disagreement_share_01_09": 0.8630588999618203,
+  "objects_share_01_09": 0.2062616914443241
+ },
+ "D": {
+  "pretrained vs scratch": {
+   "pairs": 219,
+   "mean": 8.865110010281503,
+   "sd": 0.2947039487846014
+  },
+  "pretrained vs collapsed encoder (g5)": {
+   "pairs": 219,
+   "mean": 8.913707756263197,
+   "sd": 0.31683058470968106
+  },
+  "SIGReg vs non-SIGReg (pretrained)": {
+   "pairs": 1150,
+   "mean": 8.913193299973031,
+   "sd": 0.29781077786237187
+  },
+  "different configuration, pretrained only (baseline)": {
+   "pairs": 2503,
+   "mean": 8.896871258673897,
+   "sd": 0.31186714810763594
+  },
+  "n": {
+   "pretrained": 73,
+   "scratch": 3,
+   "collapsed": 3,
+   "sigreg": 23,
+   "non_sigreg": 50
+  }
+ },
+ "V": {
+  "n_pv": 12,
+  "classes": {
+   "Car": {
+    "n_never": 873,
+    "pv_mean_find_rate": 0.08896525391370752,
+    "share_found_by_majority_pv": 0.06529209621993128
+   },
+   "Pedestrian": {
+    "n_never": 383,
+    "pv_mean_find_rate": 0.10879025239338555,
+    "share_found_by_majority_pv": 0.08093994778067885
+   },
+   "Cyclist": {
+    "n_never": 94,
+    "pv_mean_find_rate": 0.0726950354609929,
+    "share_found_by_majority_pv": 0.05319148936170213
+   }
+  }
+ },
+ "K": {
+  "2": 6,
+  "3": 6,
+  "4": 6,
+  "6": 6,
+  "8": 6,
+  "12": 6,
+  "16": 6,
+  "24": 6,
+  "1": 79
+ },
+ "S": {
+  "n_detectors": 86,
+  "n_dropped": 3,
+  "levels": {
+   "code_base": [
+    "pristine",
+    "sigreg",
+    "variant",
+    "work"
+   ],
+   "objective": [
+    "BEV segmentation",
+    "JEPA (AD-L-JEPA)",
+    "JEPA + SIGReg",
+    "JEPA + radial masking",
+    "JEPA variant + reweighting",
+    "JEPA zero-token variant",
+    "R-MAE",
+    "collapsed SSL",
+    "none (scratch)"
+   ]
+  },
+  "crosstab": {
+   "pristine": {
+    "BEV segmentation": 0,
+    "JEPA (AD-L-JEPA)": 12,
+    "JEPA + SIGReg": 12,
+    "JEPA + radial masking": 3,
+    "JEPA variant + reweighting": 0,
+    "JEPA zero-token variant": 0,
+    "R-MAE": 3,
+    "collapsed SSL": 0,
+    "none (scratch)": 0
+   },
+   "sigreg": {
+    "BEV segmentation": 0,
+    "JEPA (AD-L-JEPA)": 14,
+    "JEPA + SIGReg": 7,
+    "JEPA + radial masking": 0,
+    "JEPA variant + reweighting": 0,
+    "JEPA zero-token variant": 0,
+    "R-MAE": 0,
+    "collapsed SSL": 3,
+    "none (scratch)": 3
+   },
+   "variant": {
+    "BEV segmentation": 3,
+    "JEPA (AD-L-JEPA)": 0,
+    "JEPA + SIGReg": 6,
+    "JEPA + radial masking": 6,
+    "JEPA variant + reweighting": 3,
+    "JEPA zero-token variant": 9,
+    "R-MAE": 0,
+    "collapsed SSL": 0,
+    "none (scratch)": 0
+   },
+   "work": {
+    "BEV segmentation": 0,
+    "JEPA (AD-L-JEPA)": 0,
+    "JEPA + SIGReg": 2,
+    "JEPA + radial masking": 0,
+    "JEPA variant + reweighting": 0,
+    "JEPA zero-token variant": 0,
+    "R-MAE": 0,
+    "collapsed SSL": 0,
+    "none (scratch)": 0
+   }
+  },
+  "comps": [
+   {
+    "pc": 1,
+    "significant": true,
+    "code_base": {
+     "F": 1.0910196754583998,
+     "df": 3,
+     "p": 0.3695260947810438
+    },
+    "objective": {
+     "F": 3.9330711191815455,
+     "df": 8,
+     "p": 0.0009998000399920016
+    }
+   },
+   {
+    "pc": 2,
+    "significant": true,
+    "code_base": {
+     "F": 7.456038196591374,
+     "df": 3,
+     "p": 0.0001999600079984003
+    },
+    "objective": {
+     "F": 4.054424932660702,
+     "df": 8,
+     "p": 0.001799640071985603
+    }
+   },
+   {
+    "pc": 3,
+    "significant": true,
+    "code_base": {
+     "F": 5.65238482941555,
+     "df": 3,
+     "p": 0.0013997200559888023
+    },
+    "objective": {
+     "F": 3.1196770977851074,
+     "df": 8,
+     "p": 0.0033993201359728054
+    }
+   },
+   {
+    "pc": 4,
+    "significant": true,
+    "code_base": {
+     "F": 0.10498140737469258,
+     "df": 3,
+     "p": 0.9436112777444511
+    },
+    "objective": {
+     "F": 1.1406858408686382,
+     "df": 8,
+     "p": 0.3005398920215957
+    }
+   },
+   {
+    "pc": 5,
+    "significant": true,
+    "code_base": {
+     "F": 1.806732866428797,
+     "df": 3,
+     "p": 0.0651869626074785
+    },
+    "objective": {
+     "F": 0.9186852639581419,
+     "df": 8,
+     "p": 0.5296940611877624
+    }
+   },
+   {
+    "pc": 6,
+    "significant": true,
+    "code_base": {
+     "F": 2.246062894633553,
+     "df": 3,
+     "p": 0.0595880823835233
+    },
+    "objective": {
+     "F": 4.2044645180289075,
+     "df": 8,
+     "p": 0.0007998400319936012
+    }
+   },
+   {
+    "pc": 7,
+    "significant": true,
+    "code_base": {
+     "F": 1.7524085337110755,
+     "df": 3,
+     "p": 0.27134573085382924
+    },
+    "objective": {
+     "F": 3.4458759663918626,
+     "df": 8,
+     "p": 0.004199160167966407
+    }
+   },
+   {
+    "pc": 8,
+    "significant": true,
+    "code_base": {
+     "F": 3.5069990545054592,
+     "df": 3,
+     "p": 0.055188962207558485
+    },
+    "objective": {
+     "F": 1.654467489828574,
+     "df": 8,
+     "p": 0.1281743651269746
+    }
+   }
+  ]
+ },
+ "A": {
+  "full": {
+   "F": 1.4232014902953012,
+   "p": 0.14658279002364383,
+   "seed_sd": 0.6755131887056848,
+   "config_sd": 0.2330261253492409,
+   "icc": 0.10634376948634483,
+   "df": [
+    21,
+    57
+   ]
+  },
+  "n_per_config": {
+   "pristine.second.adljradial_ft_second": 3,
+   "variant.second.varft": 3,
+   "sigreg.second.ftpp005": 5,
+   "sigreg.second.scratch": 3,
+   "variant.second.cw30_ft_second": 3,
+   "variant.second.segft_cw30_ft_second": 3,
+   "pristine.second.theirenv_ft": 8,
+   "variant.second.varsigft": 3,
+   "pristine.second.rmaefull_ft_second": 3,
+   "variant.second.varradial_ft_second": 3,
+   "variant.second.mysigft": 3,
+   "variant.second.pubssl_varft": 3,
+   "sigreg.second.g5": 3,
+   "pristine.second.psigplft": 3,
+   "sigreg.second.base": 9,
+   "variant.second.varradialmy_ft_second": 3,
+   "sigreg.second.released": 3,
+   "variant.second.varbaseft": 3,
+   "pristine.second.pristine_full": 3,
+   "pristine.second.psiglj2ft": 3,
+   "pristine.second.psigft": 3,
+   "pristine.second.psigljft": 3
+  },
+  "theirenv_n3": {
+   "n_subsets": 56,
+   "F": {
+    "median": 1.2090203027448134,
+    "p5": 1.1143204039888208,
+    "p95": 1.4842748950077052
+   },
+   "p": {
+    "median": 0.2830251419801362,
+    "p5": 0.12475245475729088,
+    "p95": 0.3639155755327028
+   },
+   "seed_sd": {
+    "median": 0.6785634565941173,
+    "p5": 0.6718504627317519,
+    "p95": 0.6960682837965412
+   },
+   "config_sd": {
+    "median": 0.17145367138258183,
+    "p5": 0.12581340789832018,
+    "p95": 0.25828486719322874
+   },
+   "icc": {
+    "median": 0.05889905552977716,
+    "p5": 0.03309709245830632,
+    "p95": 0.1266388160458936
+   }
+  },
+  "balanced_n3": {
+   "n_draws": 2000,
+   "F": {
+    "median": 0.9913236318622791,
+    "p5": 0.8167366888514254,
+    "p95": 1.2889221296902187
+   },
+   "p": {
+    "median": 0.4914542724474991,
+    "p5": 0.23424398043496428,
+    "p95": 0.6858741085869694
+   },
+   "seed_sd": {
+    "median": 0.7007074235231919,
+    "p5": 0.6849763551439182,
+    "p95": 0.7248113911599448
+   },
+   "config_sd": {
+    "median": 0.0,
+    "p5": 0.0,
+    "p95": 0.2154287477736659
+   },
+   "icc": {
+    "median": 0.0,
+    "p5": 0.0,
+    "p95": 0.08784702674853066
+   }
+  }
+ },
+ "E": {
+  "selected": {
+   "set1": {
+    "members": [
+     "sigreg.second.scratch_s1",
+     "pristine.second.theirenv_ft_s1",
+     "variant.second.varft_s1",
+     "variant.second.varsigft_s1",
+     "variant.second.varradialmy_s1_ft_second",
+     "pristine.second.rmaefull_s1_ft_second",
+     "variant.second.cw30_s1_ft_second",
+     "variant.second.segft_cw30_s1_ft_second"
+    ],
+    "member_mean": 66.4099440034591,
+    "fused": {
+     "mAP": 71.39237827028995,
+     "Car": 84.06664075077693,
+     "Pedestrian": 57.51525839104722,
+     "Cyclist": 72.59523566904572
+    }
+   },
+   "set2": {
+    "members": [
+     "sigreg.second.scratch_s2",
+     "pristine.second.theirenv_ft_s2",
+     "variant.second.varft_s2",
+     "variant.second.varsigft_s2",
+     "variant.second.varradialmy_s2_ft_second",
+     "pristine.second.rmaefull_s2_ft_second",
+     "variant.second.cw30_s2_ft_second",
+     "variant.second.segft_cw30_s2_ft_second"
+    ],
+    "member_mean": 66.67283381702589,
+    "fused": {
+     "mAP": 71.47868091645704,
+     "Car": 83.87167957822312,
+     "Pedestrian": 58.58205984061738,
+     "Cyclist": 71.9823033305306
+    }
+   },
+   "set3": {
+    "members": [
+     "sigreg.second.scratch_s3",
+     "pristine.second.theirenv_ft_s3",
+     "variant.second.varft_s3",
+     "variant.second.varsigft_s3",
+     "variant.second.varradialmy_s3_ft_second",
+     "pristine.second.rmaefull_s3_ft_second",
+     "variant.second.cw30_s3_ft_second",
+     "variant.second.segft_cw30_s3_ft_second"
+    ],
+    "member_mean": 66.52581063142702,
+    "fused": {
+     "mAP": 71.71619049861154,
+     "Car": 84.0107113654169,
+     "Pedestrian": 58.07213680585769,
+     "Cyclist": 73.06572332456004
+    }
+   }
+  },
+  "non_selected": {
+   "set1": {
+    "members": [
+     "sigreg.second.scratch_s1",
+     "pristine.second.pristine_full_s1",
+     "variant.second.pubssl_varft_s1",
+     "pristine.second.psigft_s1",
+     "pristine.second.adljradial_s1_ft_second",
+     "pristine.second.rmaefull_s1_ft_second",
+     "variant.second.cw30_s1_ft_second",
+     "variant.second.segft_cw30_s1_ft_second"
+    ],
+    "member_mean": 66.49258405660656,
+    "fused": {
+     "mAP": 71.63088627093423,
+     "Car": 84.17341257597556,
+     "Pedestrian": 57.60681852926746,
+     "Cyclist": 73.11242770755968
+    }
+   },
+   "set2": {
+    "members": [
+     "sigreg.second.scratch_s2",
+     "pristine.second.pristine_full_s2",
+     "variant.second.pubssl_varft_s2",
+     "pristine.second.psigft_s2",
+     "pristine.second.adljradial_s2_ft_second",
+     "pristine.second.rmaefull_s2_ft_second",
+     "variant.second.cw30_s2_ft_second",
+     "variant.second.segft_cw30_s2_ft_second"
+    ],
+    "member_mean": 65.95492080012316,
+    "fused": {
+     "mAP": 71.09611679508188,
+     "Car": 84.08077375910126,
+     "Pedestrian": 57.34454944041839,
+     "Cyclist": 71.863027185726
+    }
+   },
+   "set3": {
+    "members": [
+     "sigreg.second.scratch_s3",
+     "pristine.second.pristine_full_s3",
+     "variant.second.pubssl_varft_s3",
+     "pristine.second.psigft_s3",
+     "pristine.second.adljradial_s3_ft_second",
+     "pristine.second.rmaefull_s3_ft_second",
+     "variant.second.cw30_s3_ft_second",
+     "variant.second.segft_cw30_s3_ft_second"
+    ],
+    "member_mean": 66.14802871596008,
+    "fused": {
+     "mAP": 70.76231684593789,
+     "Car": 84.13156298168305,
+     "Pedestrian": 57.10903711345752,
+     "Cyclist": 71.04635044267309
+    }
+   }
+  }
+ },
+ "E2": {
+  "adljepa_blocks": [
+   70.96726526873731
+  ],
+  "fam8_sets": [
+   71.39237827028995,
+   71.47868091645704,
+   71.71619049861154
+  ],
+  "pred_sd_mean_of_8": 0.2388299782573688,
+  "adljepa_member_means": [
+   66.81101157794808
+  ],
+  "fam8_member_means": [
+   66.4099440034591,
+   66.67283381702589,
+   66.52581063142702
+  ]
+ }
+}

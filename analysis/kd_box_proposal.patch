@@ -1,0 +1,45 @@
+# PROPOSAL ONLY (2026-11-28, not applied/run). Box-regression distillation for adljepa-variant
+# pcdet/models/dense_heads/anchor_head_single_kd.py. Teacher must be rebuilt in fusion mode 'avg'
+# (tools/build_teacher.py ... --mode avg) so teacher_boxes carry the score-weighted average box.
+# New cfg keys: KD_BOX_WEIGHT (default 0 = current behaviour), KD_BOX_ON_GT (default False: skip anchors already GT-positive).
+--- a/pcdet/models/dense_heads/anchor_head_single_kd.py
++++ b/pcdet/models/dense_heads/anchor_head_single_kd.py
+@@ class AnchorHeadSingleKD(AnchorHeadSingle):
+         self.kd_weight = cfg.get('KD_WEIGHT', 1.0)
++        self.kd_box_weight = cfg.get('KD_BOX_WEIGHT', 0.0)
++        self.kd_box_on_gt = cfg.get('KD_BOX_ON_GT', False)
+@@     def kd_targets(self, teacher, sampled):
+-        tgt = torch.zeros(NA, self.num_class, device=A.device); w = torch.ones(NA, device=A.device)
++        tgt = torch.zeros(NA, self.num_class, device=A.device); w = torch.ones(NA, device=A.device)
++        box_t = torch.zeros(NA, 7, device=A.device); box_pos = torch.zeros(NA, dtype=torch.bool, device=A.device)
+@@
+             pos = best >= mt
+             tgt[pos, ac[pos]] = tb[j[pos], 8]
++            box_t[pos] = tb[j[pos], :7]; box_pos = pos
+             w[(best >= ut) & ~pos] = 0
+@@
+-        return tgt, w
++        return tgt, w, box_t, box_pos & (w > 0)
+@@     def get_loss(self):
+-        kd = 0.0; npos = 0.0
++        kd = 0.0; npos = 0.0; kdb = 0.0
++        box_preds = self.forward_ret_dict['box_preds'].view(B, -1, self.box_coder.code_size)
++        gt_pos = self.forward_ret_dict['box_cls_labels'].view(B, -1) > 0
+         for b in range(B):
+-            tgt, w = self.kd_targets(T[b], S[b])
++            tgt, w, box_t, bpos = self.kd_targets(T[b], S[b])
+@@
+             npos = npos + float(((tgt > 0).any(1) & (w > 0)).sum())
++            if self.kd_box_weight > 0:
++                m = bpos if self.kd_box_on_gt else bpos & ~gt_pos[b]
++                if m.any():
++                    enc = self.box_coder.encode_torch(box_t[m], self.anchor_flat[m])          # same encoding as GT targets
++                    p, t = self.add_sin_difference(box_preds[b][m][None], enc[None])        # same yaw handling as loc loss
++                    sw = tgt[m].max(1)[0]                                                    # weight by teacher score
++                    kdb = kdb + (self.reg_loss_func(p, t, weights=sw[None]).sum())         # WeightedSmoothL1, code_weights
+         kd = kd / max(npos, 1.0) * self.kd_weight
++        if self.kd_box_weight > 0:
++            kdb = kdb / max(npos, 1.0) * self.kd_box_weight
++            tb_dict['rpn_loss_kd_box'] = float(kdb); kd = kd + kdb
+         tb_dict['rpn_loss_kd'] = float(kd)
+         return rpn_loss + kd, tb_dict

@@ -1,0 +1,25 @@
+{
+ "members": {
+  "pristine.second.theirenv_ft_s9": 66.94246472736563,
+  "pristine.second.theirenv_ft_s10": 65.92225012035941,
+  "pristine.second.theirenv_ft_s11": 66.63584486048148,
+  "pristine.second.theirenv_ft_s12": 67.58341216711074,
+  "pristine.second.theirenv_ft_s13": 66.9990346787535,
+  "pristine.second.theirenv_ft_s14": 66.06989607915973,
+  "pristine.second.theirenv_ft_s15": 66.61090076955439,
+  "pristine.second.theirenv_ft_s16": 65.54977019309645
+ },
+ "member_mean": 66.53919669948516,
+ "avg": {
+  "mAP": 70.87509316984365,
+  "Car": 83.71628779465271,
+  "Pedestrian": 57.59289127023337,
+  "Cyclist": 71.31610044464486
+ },
+ "rescore": {
+  "mAP": 69.43158317918362,
+  "Car": 81.70251029837827,
+  "Pedestrian": 55.2060067926216,
+  "Cyclist": 71.38623244655099
+ }
+}

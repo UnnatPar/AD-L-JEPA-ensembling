@@ -1,0 +1,1503 @@
+{
+ "note": "Three disjoint 8-seed ensembles per method (2026-11-28). Same fusion and scoring as q48_ens.py (kitti_ensemble.fuse",
+ "runs": {
+  "scratch|s1-8|K8": {
+   "grp": [
+    "q48.scratch_te_s1",
+    "q48.scratch_te_s2",
+    "q48.scratch_te_s3",
+    "q48.scratch_te_s4",
+    "q48.scratch_te_s5",
+    "q48.scratch_te_s6",
+    "q48.scratch_te_s7",
+    "q48.scratch_te_s8"
+   ],
+   "mAP": 69.95193308728177,
+   "aps": {
+    "Car": 83.94033276623925,
+    "Pedestrian": 56.35581212094463,
+    "Cyclist": 69.55965437466143
+   }
+  },
+  "scratch|s9-16|K8": {
+   "grp": [
+    "q48.scratch_te_s9",
+    "q48.scratch_te_s10",
+    "q48.scratch_te_s11",
+    "q48.scratch_te_s12",
+    "q48.scratch_te_s13",
+    "q48.scratch_te_s14",
+    "q48.scratch_te_s15",
+    "q48.scratch_te_s16"
+   ],
+   "mAP": 70.88708638165734,
+   "aps": {
+    "Car": 83.85067409190222,
+    "Pedestrian": 56.382840467843764,
+    "Cyclist": 72.42774458522605
+   }
+  },
+  "scratch|s17-24|K8": {
+   "grp": [
+    "q48.scratch_te_s17",
+    "q48.scratch_te_s18",
+    "q48.scratch_te_s19",
+    "q48.scratch_te_s20",
+    "q48.scratch_te_s21",
+    "q48.scratch_te_s22",
+    "q48.scratch_te_s23",
+    "q48.scratch_te_s24"
+   ],
+   "mAP": 70.49273386255102,
+   "aps": {
+    "Car": 83.4840056133464,
+    "Pedestrian": 56.71815732930785,
+    "Cyclist": 71.2760386449988
+   }
+  },
+  "also|s1-8|K8": {
+   "grp": [
+    "q48.also_te_s1",
+    "q48.also_te_s2",
+    "q48.also_te_s3",
+    "q48.also_te_s4",
+    "q48.also_te_s5",
+    "q48.also_te_s6",
+    "q48.also_te_s7",
+    "q48.also_te_s8"
+   ],
+   "mAP": 70.18349859886807,
+   "aps": {
+    "Car": 83.09211769635827,
+    "Pedestrian": 55.95150110594188,
+    "Cyclist": 71.50687699430402
+   }
+  },
+  "also|s9-16|K8": {
+   "grp": [
+    "q48.also_te_s9",
+    "q48.also_te_s10",
+    "q48.also_te_s11",
+    "q48.also_te_s12",
+    "q48.also_te_s13",
+    "q48.also_te_s14",
+    "q48.also_te_s15",
+    "q48.also_te_s16"
+   ],
+   "mAP": 70.59478287096624,
+   "aps": {
+    "Car": 83.01200106584925,
+    "Pedestrian": 56.85407945200678,
+    "Cyclist": 71.91826809504268
+   }
+  },
+  "also|s17-24|K8": {
+   "grp": [
+    "q48.also_te_s17",
+    "q48.also_te_s18",
+    "q48.also_te_s19",
+    "q48.also_te_s20",
+    "q48.also_te_s21",
+    "q48.also_te_s22",
+    "q48.also_te_s23",
+    "q48.also_te_s24"
+   ],
+   "mAP": 70.61212306229487,
+   "aps": {
+    "Car": 82.63808333291148,
+    "Pedestrian": 56.409271395530716,
+    "Cyclist": 72.78901445844242
+   }
+  },
+  "occmae|s1-8|K8": {
+   "grp": [
+    "q48.occmae_te_s1",
+    "q48.occmae_te_s2",
+    "q48.occmae_te_s3",
+    "q48.occmae_te_s4",
+    "q48.occmae_te_s5",
+    "q48.occmae_te_s6",
+    "q48.occmae_te_s7",
+    "q48.occmae_te_s8"
+   ],
+   "mAP": 71.04995728442805,
+   "aps": {
+    "Car": 83.77275704784732,
+    "Pedestrian": 56.247503731212,
+    "Cyclist": 73.12961107422483
+   }
+  },
+  "occmae|s9-16|K8": {
+   "grp": [
+    "q48.occmae_te_s9",
+    "q48.occmae_te_s10",
+    "q48.occmae_te_s11",
+    "q48.occmae_te_s12",
+    "q48.occmae_te_s13",
+    "q48.occmae_te_s14",
+    "q48.occmae_te_s15",
+    "q48.occmae_te_s16"
+   ],
+   "mAP": 70.64059145877754,
+   "aps": {
+    "Car": 83.74146115042397,
+    "Pedestrian": 56.28011416476155,
+    "Cyclist": 71.90019906114709
+   }
+  },
+  "occmae|s17-24|K8": {
+   "grp": [
+    "q48.occmae_te_s17",
+    "q48.occmae_te_s18",
+    "q48.occmae_te_s19",
+    "q48.occmae_te_s20",
+    "q48.occmae_te_s21",
+    "q48.occmae_te_s22",
+    "q48.occmae_te_s23",
+    "q48.occmae_te_s24"
+   ],
+   "mAP": 71.12641340379663,
+   "aps": {
+    "Car": 83.75529294726644,
+    "Pedestrian": 57.115619487771475,
+    "Cyclist": 72.50832777635196
+   }
+  },
+  "adljepa|s1-8|K8": {
+   "grp": [
+    "pristine.second.theirenv_ft_s1",
+    "pristine.second.theirenv_ft_s2",
+    "pristine.second.theirenv_ft_s3",
+    "pristine.second.theirenv_ft_s4",
+    "pristine.second.theirenv_ft_s5",
+    "pristine.second.theirenv_ft_s6",
+    "pristine.second.theirenv_ft_s7",
+    "pristine.second.theirenv_ft_s8"
+   ],
+   "mAP": 70.96726526873731,
+   "aps": {
+    "Car": 83.98968429182227,
+    "Pedestrian": 57.19672145791401,
+    "Cyclist": 71.71539005647564
+   }
+  },
+  "adljepa|s9-16|K8": {
+   "grp": [
+    "pristine.second.theirenv_ft_s9",
+    "pristine.second.theirenv_ft_s10",
+    "pristine.second.theirenv_ft_s11",
+    "pristine.second.theirenv_ft_s12",
+    "pristine.second.theirenv_ft_s13",
+    "pristine.second.theirenv_ft_s14",
+    "pristine.second.theirenv_ft_s15",
+    "pristine.second.theirenv_ft_s16"
+   ],
+   "mAP": 70.87509316984364,
+   "aps": {
+    "Car": 83.71628779465271,
+    "Pedestrian": 57.59289127023335,
+    "Cyclist": 71.31610044464487
+   }
+  },
+  "adljepa|s17-24|K8": {
+   "grp": [
+    "pristine.second.theirenv_ft_s17",
+    "pristine.second.theirenv_ft_s18",
+    "pristine.second.theirenv_ft_s19",
+    "pristine.second.theirenv_ft_s20",
+    "pristine.second.theirenv_ft_s21",
+    "pristine.second.theirenv_ft_s22",
+    "pristine.second.theirenv_ft_s23",
+    "pristine.second.theirenv_ft_s24"
+   ],
+   "mAP": 71.24594784458498,
+   "aps": {
+    "Car": 83.99074036717326,
+    "Pedestrian": 57.66904933454071,
+    "Cyclist": 72.07805383204096
+   }
+  },
+  "scratch|s1-8|K1|q48.scratch_te_s1": {
+   "grp": [
+    "q48.scratch_te_s1"
+   ],
+   "mAP": 65.33634994962927,
+   "aps": {
+    "Car": 81.80539016133264,
+    "Pedestrian": 48.52104031626309,
+    "Cyclist": 65.68261937129208
+   }
+  },
+  "scratch|s1-8|K1|q48.scratch_te_s2": {
+   "grp": [
+    "q48.scratch_te_s2"
+   ],
+   "mAP": 65.78634611975708,
+   "aps": {
+    "Car": 81.67982291242805,
+    "Pedestrian": 50.8191953008033,
+    "Cyclist": 64.86002014603993
+   }
+  },
+  "scratch|s1-8|K1|q48.scratch_te_s3": {
+   "grp": [
+    "q48.scratch_te_s3"
+   ],
+   "mAP": 64.98783792374998,
+   "aps": {
+    "Car": 81.4829169046331,
+    "Pedestrian": 49.07786166440181,
+    "Cyclist": 64.40273520221503
+   }
+  },
+  "scratch|s1-8|K1|q48.scratch_te_s4": {
+   "grp": [
+    "q48.scratch_te_s4"
+   ],
+   "mAP": 65.7902552738093,
+   "aps": {
+    "Car": 81.68619459859737,
+    "Pedestrian": 50.46104777276437,
+    "Cyclist": 65.22352345006617
+   }
+  },
+  "scratch|s1-8|K1|q48.scratch_te_s5": {
+   "grp": [
+    "q48.scratch_te_s5"
+   ],
+   "mAP": 65.94101952364862,
+   "aps": {
+    "Car": 81.85093468162738,
+    "Pedestrian": 51.448278208747354,
+    "Cyclist": 64.52384568057114
+   }
+  },
+  "scratch|s1-8|K1|q48.scratch_te_s6": {
+   "grp": [
+    "q48.scratch_te_s6"
+   ],
+   "mAP": 65.26812816208819,
+   "aps": {
+    "Car": 80.88621903617373,
+    "Pedestrian": 50.00038529349856,
+    "Cyclist": 64.9177801565923
+   }
+  },
+  "scratch|s1-8|K1|q48.scratch_te_s7": {
+   "grp": [
+    "q48.scratch_te_s7"
+   ],
+   "mAP": 65.71817018346239,
+   "aps": {
+    "Car": 81.93633161452946,
+    "Pedestrian": 50.392221820248196,
+    "Cyclist": 64.82595711560948
+   }
+  },
+  "scratch|s1-8|K1|q48.scratch_te_s8": {
+   "grp": [
+    "q48.scratch_te_s8"
+   ],
+   "mAP": 66.76473366508422,
+   "aps": {
+    "Car": 81.55081768643875,
+    "Pedestrian": 50.39818003217944,
+    "Cyclist": 68.34520327663448
+   }
+  },
+  "scratch|s9-16|K1|q48.scratch_te_s9": {
+   "grp": [
+    "q48.scratch_te_s9"
+   ],
+   "mAP": 67.11417528995804,
+   "aps": {
+    "Car": 81.52735521455658,
+    "Pedestrian": 52.18213720724558,
+    "Cyclist": 67.63303344807197
+   }
+  },
+  "scratch|s9-16|K1|q48.scratch_te_s10": {
+   "grp": [
+    "q48.scratch_te_s10"
+   ],
+   "mAP": 65.93911526262438,
+   "aps": {
+    "Car": 81.79215911413075,
+    "Pedestrian": 49.83843162424043,
+    "Cyclist": 66.18675504950198
+   }
+  },
+  "scratch|s9-16|K1|q48.scratch_te_s11": {
+   "grp": [
+    "q48.scratch_te_s11"
+   ],
+   "mAP": 66.11645401389376,
+   "aps": {
+    "Car": 81.40238082853617,
+    "Pedestrian": 51.24189163372819,
+    "Cyclist": 65.7050895794169
+   }
+  },
+  "scratch|s9-16|K1|q48.scratch_te_s12": {
+   "grp": [
+    "q48.scratch_te_s12"
+   ],
+   "mAP": 66.09476459685294,
+   "aps": {
+    "Car": 81.65796774986288,
+    "Pedestrian": 49.224351873680035,
+    "Cyclist": 67.40197416701592
+   }
+  },
+  "scratch|s9-16|K1|q48.scratch_te_s13": {
+   "grp": [
+    "q48.scratch_te_s13"
+   ],
+   "mAP": 66.47115337790034,
+   "aps": {
+    "Car": 81.83681270900911,
+    "Pedestrian": 50.437233947805616,
+    "Cyclist": 67.13941347688626
+   }
+  },
+  "scratch|s9-16|K1|q48.scratch_te_s14": {
+   "grp": [
+    "q48.scratch_te_s14"
+   ],
+   "mAP": 64.96981831969744,
+   "aps": {
+    "Car": 81.15101984169442,
+    "Pedestrian": 50.065547595775826,
+    "Cyclist": 63.69288752162209
+   }
+  },
+  "scratch|s9-16|K1|q48.scratch_te_s15": {
+   "grp": [
+    "q48.scratch_te_s15"
+   ],
+   "mAP": 65.82609117435545,
+   "aps": {
+    "Car": 81.73188004034266,
+    "Pedestrian": 50.683399906567516,
+    "Cyclist": 65.06299357615619
+   }
+  },
+  "scratch|s9-16|K1|q48.scratch_te_s16": {
+   "grp": [
+    "q48.scratch_te_s16"
+   ],
+   "mAP": 65.59165528482953,
+   "aps": {
+    "Car": 81.55934182722102,
+    "Pedestrian": 49.117455846615655,
+    "Cyclist": 66.09816818065191
+   }
+  },
+  "scratch|s17-24|K1|q48.scratch_te_s17": {
+   "grp": [
+    "q48.scratch_te_s17"
+   ],
+   "mAP": 65.20587201097537,
+   "aps": {
+    "Car": 81.68733012448128,
+    "Pedestrian": 48.96619743389202,
+    "Cyclist": 64.9640884745528
+   }
+  },
+  "scratch|s17-24|K1|q48.scratch_te_s18": {
+   "grp": [
+    "q48.scratch_te_s18"
+   ],
+   "mAP": 66.91322531922252,
+   "aps": {
+    "Car": 81.65269582244568,
+    "Pedestrian": 52.373939924189315,
+    "Cyclist": 66.71304021103256
+   }
+  },
+  "scratch|s17-24|K1|q48.scratch_te_s19": {
+   "grp": [
+    "q48.scratch_te_s19"
+   ],
+   "mAP": 65.35541962829456,
+   "aps": {
+    "Car": 81.63779726375543,
+    "Pedestrian": 48.92324464983677,
+    "Cyclist": 65.50521697129149
+   }
+  },
+  "scratch|s17-24|K1|q48.scratch_te_s20": {
+   "grp": [
+    "q48.scratch_te_s20"
+   ],
+   "mAP": 65.23549621844137,
+   "aps": {
+    "Car": 81.38843624252368,
+    "Pedestrian": 49.728325217068395,
+    "Cyclist": 64.58972719573204
+   }
+  },
+  "scratch|s17-24|K1|q48.scratch_te_s21": {
+   "grp": [
+    "q48.scratch_te_s21"
+   ],
+   "mAP": 67.22432872313702,
+   "aps": {
+    "Car": 81.85590123506617,
+    "Pedestrian": 52.56726719125323,
+    "Cyclist": 67.24981774309165
+   }
+  },
+  "scratch|s17-24|K1|q48.scratch_te_s22": {
+   "grp": [
+    "q48.scratch_te_s22"
+   ],
+   "mAP": 65.88512459741082,
+   "aps": {
+    "Car": 81.44712007236112,
+    "Pedestrian": 49.76218234035093,
+    "Cyclist": 66.44607137952043
+   }
+  },
+  "scratch|s17-24|K1|q48.scratch_te_s23": {
+   "grp": [
+    "q48.scratch_te_s23"
+   ],
+   "mAP": 66.06654404158091,
+   "aps": {
+    "Car": 81.32770357936586,
+    "Pedestrian": 50.90530668283627,
+    "Cyclist": 65.9666218625406
+   }
+  },
+  "scratch|s17-24|K1|q48.scratch_te_s24": {
+   "grp": [
+    "q48.scratch_te_s24"
+   ],
+   "mAP": 66.7249196873986,
+   "aps": {
+    "Car": 81.38561352328733,
+    "Pedestrian": 51.67932943382525,
+    "Cyclist": 67.10981610508323
+   }
+  },
+  "also|s1-8|K1|q48.also_te_s1": {
+   "grp": [
+    "q48.also_te_s1"
+   ],
+   "mAP": 65.67524460738412,
+   "aps": {
+    "Car": 81.72194215896138,
+    "Pedestrian": 48.54596049142751,
+    "Cyclist": 66.75783117176346
+   }
+  },
+  "also|s1-8|K1|q48.also_te_s2": {
+   "grp": [
+    "q48.also_te_s2"
+   ],
+   "mAP": 65.99379574659947,
+   "aps": {
+    "Car": 81.54552109883902,
+    "Pedestrian": 49.42115227724504,
+    "Cyclist": 67.01471386371436
+   }
+  },
+  "also|s1-8|K1|q48.also_te_s3": {
+   "grp": [
+    "q48.also_te_s3"
+   ],
+   "mAP": 66.65311075446942,
+   "aps": {
+    "Car": 81.46801102057472,
+    "Pedestrian": 51.15654053552365,
+    "Cyclist": 67.33478070730989
+   }
+  },
+  "also|s1-8|K1|q48.also_te_s4": {
+   "grp": [
+    "q48.also_te_s4"
+   ],
+   "mAP": 66.88112960108424,
+   "aps": {
+    "Car": 81.58668401457874,
+    "Pedestrian": 50.0717029282156,
+    "Cyclist": 68.98500186045838
+   }
+  },
+  "also|s1-8|K1|q48.also_te_s5": {
+   "grp": [
+    "q48.also_te_s5"
+   ],
+   "mAP": 67.34440379936828,
+   "aps": {
+    "Car": 81.51697323975078,
+    "Pedestrian": 50.03648450715432,
+    "Cyclist": 70.47975365119973
+   }
+  },
+  "also|s1-8|K1|q48.also_te_s6": {
+   "grp": [
+    "q48.also_te_s6"
+   ],
+   "mAP": 65.91904849109416,
+   "aps": {
+    "Car": 81.73798635052123,
+    "Pedestrian": 51.41392110407724,
+    "Cyclist": 64.60523801868399
+   }
+  },
+  "also|s1-8|K1|q48.also_te_s7": {
+   "grp": [
+    "q48.also_te_s7"
+   ],
+   "mAP": 65.7140026181986,
+   "aps": {
+    "Car": 81.71889805865888,
+    "Pedestrian": 48.54092274061145,
+    "Cyclist": 66.88218705532549
+   }
+  },
+  "also|s1-8|K1|q48.also_te_s8": {
+   "grp": [
+    "q48.also_te_s8"
+   ],
+   "mAP": 66.53701751828937,
+   "aps": {
+    "Car": 81.46718225627237,
+    "Pedestrian": 50.18352782055159,
+    "Cyclist": 67.96034247804418
+   }
+  },
+  "also|s9-16|K1|q48.also_te_s9": {
+   "grp": [
+    "q48.also_te_s9"
+   ],
+   "mAP": 66.98223481155323,
+   "aps": {
+    "Car": 81.46653882474105,
+    "Pedestrian": 51.395752137735414,
+    "Cyclist": 68.08441347218321
+   }
+  },
+  "also|s9-16|K1|q48.also_te_s10": {
+   "grp": [
+    "q48.also_te_s10"
+   ],
+   "mAP": 67.11071801598503,
+   "aps": {
+    "Car": 81.79565167429888,
+    "Pedestrian": 52.11883349417838,
+    "Cyclist": 67.41766887947784
+   }
+  },
+  "also|s9-16|K1|q48.also_te_s11": {
+   "grp": [
+    "q48.also_te_s11"
+   ],
+   "mAP": 66.22776963554658,
+   "aps": {
+    "Car": 81.02039031438274,
+    "Pedestrian": 50.83056690787051,
+    "Cyclist": 66.83235168438648
+   }
+  },
+  "also|s9-16|K1|q48.also_te_s12": {
+   "grp": [
+    "q48.also_te_s12"
+   ],
+   "mAP": 66.87841000624582,
+   "aps": {
+    "Car": 81.41722287614876,
+    "Pedestrian": 50.676422971511,
+    "Cyclist": 68.54158417107767
+   }
+  },
+  "also|s9-16|K1|q48.also_te_s13": {
+   "grp": [
+    "q48.also_te_s13"
+   ],
+   "mAP": 66.13953101935451,
+   "aps": {
+    "Car": 81.5625669788902,
+    "Pedestrian": 49.06934131073101,
+    "Cyclist": 67.78668476844231
+   }
+  },
+  "also|s9-16|K1|q48.also_te_s14": {
+   "grp": [
+    "q48.also_te_s14"
+   ],
+   "mAP": 66.43448376123227,
+   "aps": {
+    "Car": 81.29081532091199,
+    "Pedestrian": 50.73887898067413,
+    "Cyclist": 67.27375698211071
+   }
+  },
+  "also|s9-16|K1|q48.also_te_s15": {
+   "grp": [
+    "q48.also_te_s15"
+   ],
+   "mAP": 64.54510106030297,
+   "aps": {
+    "Car": 81.74646796526946,
+    "Pedestrian": 48.164829887545594,
+    "Cyclist": 63.724005328093845
+   }
+  },
+  "also|s9-16|K1|q48.also_te_s16": {
+   "grp": [
+    "q48.also_te_s16"
+   ],
+   "mAP": 66.05770847161503,
+   "aps": {
+    "Car": 81.18615636867862,
+    "Pedestrian": 50.28314059450815,
+    "Cyclist": 66.70382845165832
+   }
+  },
+  "also|s17-24|K1|q48.also_te_s17": {
+   "grp": [
+    "q48.also_te_s17"
+   ],
+   "mAP": 66.44912387678811,
+   "aps": {
+    "Car": 81.81925983878241,
+    "Pedestrian": 52.46330671731572,
+    "Cyclist": 65.06480507426622
+   }
+  },
+  "also|s17-24|K1|q48.also_te_s18": {
+   "grp": [
+    "q48.also_te_s18"
+   ],
+   "mAP": 66.03820075280969,
+   "aps": {
+    "Car": 81.39346795161133,
+    "Pedestrian": 50.689770721341155,
+    "Cyclist": 66.03136358547657
+   }
+  },
+  "also|s17-24|K1|q48.also_te_s19": {
+   "grp": [
+    "q48.also_te_s19"
+   ],
+   "mAP": 66.65503509752261,
+   "aps": {
+    "Car": 81.03752627130332,
+    "Pedestrian": 50.975528084134304,
+    "Cyclist": 67.95205093713022
+   }
+  },
+  "also|s17-24|K1|q48.also_te_s20": {
+   "grp": [
+    "q48.also_te_s20"
+   ],
+   "mAP": 66.91377397642042,
+   "aps": {
+    "Car": 81.41769785639387,
+    "Pedestrian": 50.658535358161785,
+    "Cyclist": 68.66508871470559
+   }
+  },
+  "also|s17-24|K1|q48.also_te_s21": {
+   "grp": [
+    "q48.also_te_s21"
+   ],
+   "mAP": 66.52143018546774,
+   "aps": {
+    "Car": 81.67010885903,
+    "Pedestrian": 50.23285296511505,
+    "Cyclist": 67.66132873225817
+   }
+  },
+  "also|s17-24|K1|q48.also_te_s22": {
+   "grp": [
+    "q48.also_te_s22"
+   ],
+   "mAP": 66.1790663396323,
+   "aps": {
+    "Car": 81.2447123326464,
+    "Pedestrian": 50.32509333790929,
+    "Cyclist": 66.96739334834122
+   }
+  },
+  "also|s17-24|K1|q48.also_te_s23": {
+   "grp": [
+    "q48.also_te_s23"
+   ],
+   "mAP": 65.94882678606704,
+   "aps": {
+    "Car": 81.37226246483408,
+    "Pedestrian": 48.92435939487506,
+    "Cyclist": 67.54985849849196
+   }
+  },
+  "also|s17-24|K1|q48.also_te_s24": {
+   "grp": [
+    "q48.also_te_s24"
+   ],
+   "mAP": 66.51141078663944,
+   "aps": {
+    "Car": 81.50059342541344,
+    "Pedestrian": 50.55262848320348,
+    "Cyclist": 67.48101045130139
+   }
+  },
+  "occmae|s1-8|K1|q48.occmae_te_s1": {
+   "grp": [
+    "q48.occmae_te_s1"
+   ],
+   "mAP": 66.67532299232401,
+   "aps": {
+    "Car": 81.35574103264143,
+    "Pedestrian": 50.49129837999793,
+    "Cyclist": 68.17892956433266
+   }
+  },
+  "occmae|s1-8|K1|q48.occmae_te_s2": {
+   "grp": [
+    "q48.occmae_te_s2"
+   ],
+   "mAP": 65.4659236905355,
+   "aps": {
+    "Car": 81.67932685003218,
+    "Pedestrian": 48.8351101556647,
+    "Cyclist": 65.88333406590962
+   }
+  },
+  "occmae|s1-8|K1|q48.occmae_te_s3": {
+   "grp": [
+    "q48.occmae_te_s3"
+   ],
+   "mAP": 65.87693062632093,
+   "aps": {
+    "Car": 81.45439870202635,
+    "Pedestrian": 50.23735599592498,
+    "Cyclist": 65.93903718101146
+   }
+  },
+  "occmae|s1-8|K1|q48.occmae_te_s4": {
+   "grp": [
+    "q48.occmae_te_s4"
+   ],
+   "mAP": 67.12805339056742,
+   "aps": {
+    "Car": 81.46502776059158,
+    "Pedestrian": 51.61610003530362,
+    "Cyclist": 68.30303237580706
+   }
+  },
+  "occmae|s1-8|K1|q48.occmae_te_s5": {
+   "grp": [
+    "q48.occmae_te_s5"
+   ],
+   "mAP": 65.31863560415054,
+   "aps": {
+    "Car": 81.5552678521108,
+    "Pedestrian": 49.86313765418894,
+    "Cyclist": 64.5375013061519
+   }
+  },
+  "occmae|s1-8|K1|q48.occmae_te_s6": {
+   "grp": [
+    "q48.occmae_te_s6"
+   ],
+   "mAP": 67.21133070523474,
+   "aps": {
+    "Car": 81.6863885111046,
+    "Pedestrian": 52.491768430654574,
+    "Cyclist": 67.45583517394509
+   }
+  },
+  "occmae|s1-8|K1|q48.occmae_te_s7": {
+   "grp": [
+    "q48.occmae_te_s7"
+   ],
+   "mAP": 65.80107630816683,
+   "aps": {
+    "Car": 81.48427648152324,
+    "Pedestrian": 48.95778409101469,
+    "Cyclist": 66.96116835196258
+   }
+  },
+  "occmae|s1-8|K1|q48.occmae_te_s8": {
+   "grp": [
+    "q48.occmae_te_s8"
+   ],
+   "mAP": 66.43452100867023,
+   "aps": {
+    "Car": 81.45072299537412,
+    "Pedestrian": 50.12898838585242,
+    "Cyclist": 67.72385164478412
+   }
+  },
+  "occmae|s9-16|K1|q48.occmae_te_s9": {
+   "grp": [
+    "q48.occmae_te_s9"
+   ],
+   "mAP": 66.66053485143408,
+   "aps": {
+    "Car": 81.71903413703548,
+    "Pedestrian": 50.02719784715228,
+    "Cyclist": 68.23537257011448
+   }
+  },
+  "occmae|s9-16|K1|q48.occmae_te_s10": {
+   "grp": [
+    "q48.occmae_te_s10"
+   ],
+   "mAP": 65.68610336867467,
+   "aps": {
+    "Car": 81.55795237372423,
+    "Pedestrian": 50.75045851048934,
+    "Cyclist": 64.74989922181041
+   }
+  },
+  "occmae|s9-16|K1|q48.occmae_te_s11": {
+   "grp": [
+    "q48.occmae_te_s11"
+   ],
+   "mAP": 66.03434201434011,
+   "aps": {
+    "Car": 81.85301039648645,
+    "Pedestrian": 49.31948810405561,
+    "Cyclist": 66.93052754247827
+   }
+  },
+  "occmae|s9-16|K1|q48.occmae_te_s12": {
+   "grp": [
+    "q48.occmae_te_s12"
+   ],
+   "mAP": 66.38351215069757,
+   "aps": {
+    "Car": 81.702323215084,
+    "Pedestrian": 50.6492422234101,
+    "Cyclist": 66.79897101359857
+   }
+  },
+  "occmae|s9-16|K1|q48.occmae_te_s13": {
+   "grp": [
+    "q48.occmae_te_s13"
+   ],
+   "mAP": 66.77582359404019,
+   "aps": {
+    "Car": 81.53699227986492,
+    "Pedestrian": 49.95885456923347,
+    "Cyclist": 68.83162393302217
+   }
+  },
+  "occmae|s9-16|K1|q48.occmae_te_s14": {
+   "grp": [
+    "q48.occmae_te_s14"
+   ],
+   "mAP": 66.01806708662268,
+   "aps": {
+    "Car": 81.75015057351939,
+    "Pedestrian": 49.804574209610976,
+    "Cyclist": 66.49947647673767
+   }
+  },
+  "occmae|s9-16|K1|q48.occmae_te_s15": {
+   "grp": [
+    "q48.occmae_te_s15"
+   ],
+   "mAP": 67.25686668709449,
+   "aps": {
+    "Car": 81.02585080725666,
+    "Pedestrian": 51.92404136554332,
+    "Cyclist": 68.82070788848347
+   }
+  },
+  "occmae|s9-16|K1|q48.occmae_te_s16": {
+   "grp": [
+    "q48.occmae_te_s16"
+   ],
+   "mAP": 66.33211192731424,
+   "aps": {
+    "Car": 81.51996619197958,
+    "Pedestrian": 50.65244891932045,
+    "Cyclist": 66.82392067064268
+   }
+  },
+  "occmae|s17-24|K1|q48.occmae_te_s17": {
+   "grp": [
+    "q48.occmae_te_s17"
+   ],
+   "mAP": 66.52049221916111,
+   "aps": {
+    "Car": 81.61328506169298,
+    "Pedestrian": 50.86040779416396,
+    "Cyclist": 67.08778380162641
+   }
+  },
+  "occmae|s17-24|K1|q48.occmae_te_s18": {
+   "grp": [
+    "q48.occmae_te_s18"
+   ],
+   "mAP": 65.13141657975645,
+   "aps": {
+    "Car": 81.32410368536146,
+    "Pedestrian": 51.40338844566271,
+    "Cyclist": 62.66675760824515
+   }
+  },
+  "occmae|s17-24|K1|q48.occmae_te_s19": {
+   "grp": [
+    "q48.occmae_te_s19"
+   ],
+   "mAP": 65.93144476770796,
+   "aps": {
+    "Car": 81.56752590622094,
+    "Pedestrian": 51.73759426262179,
+    "Cyclist": 64.48921413428114
+   }
+  },
+  "occmae|s17-24|K1|q48.occmae_te_s20": {
+   "grp": [
+    "q48.occmae_te_s20"
+   ],
+   "mAP": 67.13561101839132,
+   "aps": {
+    "Car": 81.69143687892687,
+    "Pedestrian": 51.35408614103266,
+    "Cyclist": 68.3613100352144
+   }
+  },
+  "occmae|s17-24|K1|q48.occmae_te_s21": {
+   "grp": [
+    "q48.occmae_te_s21"
+   ],
+   "mAP": 66.12205159037603,
+   "aps": {
+    "Car": 81.41235303031769,
+    "Pedestrian": 48.93107617545104,
+    "Cyclist": 68.02272556535935
+   }
+  },
+  "occmae|s17-24|K1|q48.occmae_te_s22": {
+   "grp": [
+    "q48.occmae_te_s22"
+   ],
+   "mAP": 66.08517610539762,
+   "aps": {
+    "Car": 81.56585836069527,
+    "Pedestrian": 50.45701267221252,
+    "Cyclist": 66.23265728328504
+   }
+  },
+  "occmae|s17-24|K1|q48.occmae_te_s23": {
+   "grp": [
+    "q48.occmae_te_s23"
+   ],
+   "mAP": 66.26472252452459,
+   "aps": {
+    "Car": 81.28318820797756,
+    "Pedestrian": 50.87866105100819,
+    "Cyclist": 66.63231831458803
+   }
+  },
+  "occmae|s17-24|K1|q48.occmae_te_s24": {
+   "grp": [
+    "q48.occmae_te_s24"
+   ],
+   "mAP": 66.19136541260777,
+   "aps": {
+    "Car": 81.81230200888446,
+    "Pedestrian": 50.83009361692541,
+    "Cyclist": 65.93170061201346
+   }
+  },
+  "adljepa|s1-8|K1|pristine.second.theirenv_ft_s1": {
+   "grp": [
+    "pristine.second.theirenv_ft_s1"
+   ],
+   "mAP": 67.11476080043265,
+   "aps": {
+    "Car": 81.76494987465661,
+    "Pedestrian": 51.19786796872419,
+    "Cyclist": 68.38146455791716
+   }
+  },
+  "adljepa|s1-8|K1|pristine.second.theirenv_ft_s2": {
+   "grp": [
+    "pristine.second.theirenv_ft_s2"
+   ],
+   "mAP": 66.91738050500625,
+   "aps": {
+    "Car": 81.45922792832773,
+    "Pedestrian": 52.22222156293069,
+    "Cyclist": 67.07069202376033
+   }
+  },
+  "adljepa|s1-8|K1|pristine.second.theirenv_ft_s3": {
+   "grp": [
+    "pristine.second.theirenv_ft_s3"
+   ],
+   "mAP": 67.85219465049364,
+   "aps": {
+    "Car": 81.78265502576399,
+    "Pedestrian": 51.83774199641738,
+    "Cyclist": 69.93618692929957
+   }
+  },
+  "adljepa|s1-8|K1|pristine.second.theirenv_ft_s4": {
+   "grp": [
+    "pristine.second.theirenv_ft_s4"
+   ],
+   "mAP": 65.99535244963737,
+   "aps": {
+    "Car": 81.65046289583684,
+    "Pedestrian": 49.145689646062465,
+    "Cyclist": 67.18990480701282
+   }
+  },
+  "adljepa|s1-8|K1|pristine.second.theirenv_ft_s5": {
+   "grp": [
+    "pristine.second.theirenv_ft_s5"
+   ],
+   "mAP": 66.95109480677479,
+   "aps": {
+    "Car": 81.74560287270613,
+    "Pedestrian": 51.42657656556045,
+    "Cyclist": 67.68110498205778
+   }
+  },
+  "adljepa|s1-8|K1|pristine.second.theirenv_ft_s6": {
+   "grp": [
+    "pristine.second.theirenv_ft_s6"
+   ],
+   "mAP": 67.12026652688651,
+   "aps": {
+    "Car": 81.59876844065538,
+    "Pedestrian": 52.66058828479745,
+    "Cyclist": 67.10144285520671
+   }
+  },
+  "adljepa|s1-8|K1|pristine.second.theirenv_ft_s7": {
+   "grp": [
+    "pristine.second.theirenv_ft_s7"
+   ],
+   "mAP": 66.20783178433332,
+   "aps": {
+    "Car": 81.66119819429319,
+    "Pedestrian": 51.31194128631922,
+    "Cyclist": 65.65035587238756
+   }
+  },
+  "adljepa|s1-8|K1|pristine.second.theirenv_ft_s8": {
+   "grp": [
+    "pristine.second.theirenv_ft_s8"
+   ],
+   "mAP": 66.32921110002003,
+   "aps": {
+    "Car": 81.65213221956131,
+    "Pedestrian": 51.58711344799285,
+    "Cyclist": 65.74838763250597
+   }
+  },
+  "adljepa|s9-16|K1|pristine.second.theirenv_ft_s9": {
+   "grp": [
+    "pristine.second.theirenv_ft_s9"
+   ],
+   "mAP": 66.94246472736563,
+   "aps": {
+    "Car": 81.50687441778119,
+    "Pedestrian": 51.55448778187477,
+    "Cyclist": 67.76603198244096
+   }
+  },
+  "adljepa|s9-16|K1|pristine.second.theirenv_ft_s10": {
+   "grp": [
+    "pristine.second.theirenv_ft_s10"
+   ],
+   "mAP": 65.92225012035941,
+   "aps": {
+    "Car": 81.2911726625356,
+    "Pedestrian": 50.71663881093914,
+    "Cyclist": 65.75893888760346
+   }
+  },
+  "adljepa|s9-16|K1|pristine.second.theirenv_ft_s11": {
+   "grp": [
+    "pristine.second.theirenv_ft_s11"
+   ],
+   "mAP": 66.63584486048148,
+   "aps": {
+    "Car": 81.49083603744414,
+    "Pedestrian": 51.728261758988836,
+    "Cyclist": 66.68843678501148
+   }
+  },
+  "adljepa|s9-16|K1|pristine.second.theirenv_ft_s12": {
+   "grp": [
+    "pristine.second.theirenv_ft_s12"
+   ],
+   "mAP": 67.58341216711075,
+   "aps": {
+    "Car": 82.2405787734539,
+    "Pedestrian": 52.05312578129695,
+    "Cyclist": 68.45653194658139
+   }
+  },
+  "adljepa|s9-16|K1|pristine.second.theirenv_ft_s13": {
+   "grp": [
+    "pristine.second.theirenv_ft_s13"
+   ],
+   "mAP": 66.99903467875352,
+   "aps": {
+    "Car": 81.74164527193095,
+    "Pedestrian": 50.55343164223316,
+    "Cyclist": 68.70202712209644
+   }
+  },
+  "adljepa|s9-16|K1|pristine.second.theirenv_ft_s14": {
+   "grp": [
+    "pristine.second.theirenv_ft_s14"
+   ],
+   "mAP": 66.06989607915973,
+   "aps": {
+    "Car": 82.03449529838848,
+    "Pedestrian": 52.07946864984378,
+    "Cyclist": 64.09572428924697
+   }
+  },
+  "adljepa|s9-16|K1|pristine.second.theirenv_ft_s15": {
+   "grp": [
+    "pristine.second.theirenv_ft_s15"
+   ],
+   "mAP": 66.6109007695544,
+   "aps": {
+    "Car": 81.31875740630964,
+    "Pedestrian": 49.5653104090653,
+    "Cyclist": 68.94863449328825
+   }
+  },
+  "adljepa|s9-16|K1|pristine.second.theirenv_ft_s16": {
+   "grp": [
+    "pristine.second.theirenv_ft_s16"
+   ],
+   "mAP": 65.54977019309645,
+   "aps": {
+    "Car": 81.80608612702859,
+    "Pedestrian": 50.103880867140674,
+    "Cyclist": 64.73934358512005
+   }
+  },
+  "adljepa|s17-24|K1|pristine.second.theirenv_ft_s17": {
+   "grp": [
+    "pristine.second.theirenv_ft_s17"
+   ],
+   "mAP": 66.59721492748695,
+   "aps": {
+    "Car": 81.54365214184567,
+    "Pedestrian": 52.10219834462462,
+    "Cyclist": 66.14579429599054
+   }
+  },
+  "adljepa|s17-24|K1|pristine.second.theirenv_ft_s18": {
+   "grp": [
+    "pristine.second.theirenv_ft_s18"
+   ],
+   "mAP": 66.78730940891835,
+   "aps": {
+    "Car": 81.27087079058306,
+    "Pedestrian": 52.06854134301195,
+    "Cyclist": 67.02251609316005
+   }
+  },
+  "adljepa|s17-24|K1|pristine.second.theirenv_ft_s19": {
+   "grp": [
+    "pristine.second.theirenv_ft_s19"
+   ],
+   "mAP": 66.76811323754801,
+   "aps": {
+    "Car": 81.86629636882054,
+    "Pedestrian": 51.72209074651486,
+    "Cyclist": 66.71595259730866
+   }
+  },
+  "adljepa|s17-24|K1|pristine.second.theirenv_ft_s20": {
+   "grp": [
+    "pristine.second.theirenv_ft_s20"
+   ],
+   "mAP": 66.4270035755254,
+   "aps": {
+    "Car": 81.36859005975995,
+    "Pedestrian": 51.22690337431347,
+    "Cyclist": 66.68551729250277
+   }
+  },
+  "adljepa|s17-24|K1|pristine.second.theirenv_ft_s21": {
+   "grp": [
+    "pristine.second.theirenv_ft_s21"
+   ],
+   "mAP": 65.39705322560606,
+   "aps": {
+    "Car": 81.50048903195078,
+    "Pedestrian": 50.26943299850585,
+    "Cyclist": 64.42123764636155
+   }
+  },
+  "adljepa|s17-24|K1|pristine.second.theirenv_ft_s22": {
+   "grp": [
+    "pristine.second.theirenv_ft_s22"
+   ],
+   "mAP": 66.79628212598168,
+   "aps": {
+    "Car": 81.75435636168959,
+    "Pedestrian": 49.97847434519301,
+    "Cyclist": 68.65601567106243
+   }
+  },
+  "adljepa|s17-24|K1|pristine.second.theirenv_ft_s23": {
+   "grp": [
+    "pristine.second.theirenv_ft_s23"
+   ],
+   "mAP": 67.38703219403094,
+   "aps": {
+    "Car": 81.96120521691705,
+    "Pedestrian": 52.97946838156802,
+    "Cyclist": 67.22042298360776
+   }
+  },
+  "adljepa|s17-24|K1|pristine.second.theirenv_ft_s24": {
+   "grp": [
+    "pristine.second.theirenv_ft_s24"
+   ],
+   "mAP": 67.61545998949327,
+   "aps": {
+    "Car": 81.96982612388265,
+    "Pedestrian": 53.47482706237595,
+    "Cyclist": 67.40172678222122
+   }
+  }
+ },
+ "blocks": {
+  "scratch|s1-8": {
+   "ens_mAP": 69.95193308728177,
+   "ens_aps": {
+    "Car": 83.94033276623925,
+    "Pedestrian": 56.35581212094463,
+    "Cyclist": 69.55965437466143
+   },
+   "member_mean": 65.69910510015363,
+   "gain": 4.252827987128143,
+   "member_perclass_mean": {
+    "Car": 81.60982844947006,
+    "Pedestrian": 50.139776301113265,
+    "Cyclist": 65.34771054987758
+   }
+  },
+  "scratch|s9-16": {
+   "ens_mAP": 70.88708638165734,
+   "ens_aps": {
+    "Car": 83.85067409190222,
+    "Pedestrian": 56.382840467843764,
+    "Cyclist": 72.42774458522605
+   },
+   "member_mean": 66.01540341501399,
+   "gain": 4.871682966643348,
+   "member_perclass_mean": {
+    "Car": 81.58236466566919,
+    "Pedestrian": 50.34880620445736,
+    "Cyclist": 66.1150393749154
+   }
+  },
+  "scratch|s17-24": {
+   "ens_mAP": 70.49273386255102,
+   "ens_aps": {
+    "Car": 83.4840056133464,
+    "Pedestrian": 56.71815732930785,
+    "Cyclist": 71.2760386449988
+   },
+   "member_mean": 66.07636627830765,
+   "gain": 4.416367584243375,
+   "member_perclass_mean": {
+    "Car": 81.54782473291083,
+    "Pedestrian": 50.61322410915652,
+    "Cyclist": 66.06804999285559
+   }
+  },
+  "also|s1-8": {
+   "ens_mAP": 70.18349859886807,
+   "ens_aps": {
+    "Car": 83.09211769635827,
+    "Pedestrian": 55.95150110594188,
+    "Cyclist": 71.50687699430402
+   },
+   "member_mean": 66.33971914206096,
+   "gain": 3.8437794568071126,
+   "member_perclass_mean": {
+    "Car": 81.59539977476965,
+    "Pedestrian": 49.9212765506008,
+    "Cyclist": 67.50248110081243
+   }
+  },
+  "also|s9-16": {
+   "ens_mAP": 70.59478287096624,
+   "ens_aps": {
+    "Car": 83.01200106584925,
+    "Pedestrian": 56.85407945200678,
+    "Cyclist": 71.91826809504268
+   },
+   "member_mean": 66.29699459772942,
+   "gain": 4.297788273236819,
+   "member_perclass_mean": {
+    "Car": 81.43572629041522,
+    "Pedestrian": 50.409720785594274,
+    "Cyclist": 67.0455367171788
+   }
+  },
+  "also|s17-24": {
+   "ens_mAP": 70.61212306229487,
+   "ens_aps": {
+    "Car": 82.63808333291148,
+    "Pedestrian": 56.409271395530716,
+    "Cyclist": 72.78901445844242
+   },
+   "member_mean": 66.40210847516842,
+   "gain": 4.210014587126452,
+   "member_perclass_mean": {
+    "Car": 81.43195362500185,
+    "Pedestrian": 50.60275938275698,
+    "Cyclist": 67.17161241774642
+   }
+  },
+  "occmae|s1-8": {
+   "ens_mAP": 71.04995728442805,
+   "ens_aps": {
+    "Car": 83.77275704784732,
+    "Pedestrian": 56.247503731212,
+    "Cyclist": 73.12961107422483
+   },
+   "member_mean": 66.23897429074628,
+   "gain": 4.810982993681762,
+   "member_perclass_mean": {
+    "Car": 81.51639377317554,
+    "Pedestrian": 50.32769289107523,
+    "Cyclist": 66.87283620798806
+   }
+  },
+  "occmae|s9-16": {
+   "ens_mAP": 70.64059145877754,
+   "ens_aps": {
+    "Car": 83.74146115042397,
+    "Pedestrian": 56.28011416476155,
+    "Cyclist": 71.90019906114709
+   },
+   "member_mean": 66.39342021002724,
+   "gain": 4.247171248750291,
+   "member_perclass_mean": {
+    "Car": 81.58315999686884,
+    "Pedestrian": 50.385788218601945,
+    "Cyclist": 67.21131241461097
+   }
+  },
+  "occmae|s17-24": {
+   "ens_mAP": 71.12641340379663,
+   "ens_aps": {
+    "Car": 83.75529294726644,
+    "Pedestrian": 57.115619487771475,
+    "Cyclist": 72.50832777635196
+   },
+   "member_mean": 66.17278502724035,
+   "gain": 4.953628376556281,
+   "member_perclass_mean": {
+    "Car": 81.53375664250964,
+    "Pedestrian": 50.806540019884785,
+    "Cyclist": 66.17805841932662
+   }
+  },
+  "adljepa|s1-8": {
+   "ens_mAP": 70.96726526873731,
+   "ens_aps": {
+    "Car": 83.98968429182227,
+    "Pedestrian": 57.19672145791401,
+    "Cyclist": 71.71539005647564
+   },
+   "member_mean": 66.81101157794808,
+   "gain": 4.156253690789228,
+   "member_perclass_mean": {
+    "Car": 81.66437468147515,
+    "Pedestrian": 51.42371759485059,
+    "Cyclist": 67.34494245751848
+   }
+  },
+  "adljepa|s9-16": {
+   "ens_mAP": 70.87509316984364,
+   "ens_aps": {
+    "Car": 83.71628779465271,
+    "Pedestrian": 57.59289127023335,
+    "Cyclist": 71.31610044464487
+   },
+   "member_mean": 66.53919669948517,
+   "gain": 4.335896470358463,
+   "member_perclass_mean": {
+    "Car": 81.67880574935907,
+    "Pedestrian": 51.04432571267282,
+    "Cyclist": 66.89445863642364
+   }
+  },
+  "adljepa|s17-24": {
+   "ens_mAP": 71.24594784458498,
+   "ens_aps": {
+    "Car": 83.99074036717326,
+    "Pedestrian": 57.66904933454071,
+    "Cyclist": 72.07805383204096
+   },
+   "member_mean": 66.72193358557382,
+   "gain": 4.524014259011153,
+   "member_perclass_mean": {
+    "Car": 81.65441076193116,
+    "Pedestrian": 51.727742074513465,
+    "Cyclist": 66.78364792027688
+   }
+  }
+ },
+ "methods": {
+  "scratch": {
+   "ens": [
+    69.95193308728177,
+    70.88708638165734,
+    70.49273386255102
+   ],
+   "mean": 70.44391777716338,
+   "sd": 0.4694839492887901
+  },
+  "also": {
+   "ens": [
+    70.18349859886807,
+    70.59478287096624,
+    70.61212306229487
+   ],
+   "mean": 70.4634681773764,
+   "sd": 0.2426157336745183
+  },
+  "occmae": {
+   "ens": [
+    71.04995728442805,
+    70.64059145877754,
+    71.12641340379663
+   ],
+   "mean": 70.93898738233406,
+   "sd": 0.26123070252861635
+  },
+  "adljepa": {
+   "ens": [
+    70.96726526873731,
+    70.87509316984364,
+    71.24594784458498
+   ],
+   "mean": 71.02943542772198,
+   "sd": 0.19308584605172355
+  }
+ },
+ "summary": {
+  "pooled_ens_sd": 0.3101617306967965,
+  "pooled_df": 8,
+  "sd_diff_two_ensembles": 0.4386349260805211,
+  "sd_diff_df": 8
+ }
+}

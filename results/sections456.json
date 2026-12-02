@@ -1,0 +1,99 @@
+{
+ "note": "2026-11-22 numbers for sections 4-6. power: seeds per arm for 80% power, sigma=0.6239 (pooled seed sd, n=8 arms); t_exact = noncentral t, two-sided alpha .05 (paper default). Old intro 5/9/20 was one-sided z-approx.",
+ "power": {
+  "1.0": {
+   "two": {
+    "z_approx": 7,
+    "t_exact": 8
+   },
+   "one": {
+    "z_approx": 5,
+    "t_exact": 6
+   }
+  },
+  "0.75": {
+   "two": {
+    "z_approx": 11,
+    "t_exact": 12
+   },
+   "one": {
+    "z_approx": 9,
+    "t_exact": 10
+   }
+  },
+  "0.5": {
+   "two": {
+    "z_approx": 25,
+    "t_exact": 26
+   },
+   "one": {
+    "z_approx": 20,
+    "t_exact": 20
+   }
+  }
+ },
+ "ensemble_K8": {
+  "scratch": {
+   "single": 65.699,
+   "K8": 69.952,
+   "gain": 4.253
+  },
+  "also": {
+   "single": 66.34,
+   "K8": 70.183,
+   "gain": 3.843
+  },
+  "occmae": {
+   "single": 66.239,
+   "K8": 71.05,
+   "gain": 4.811
+  },
+  "adljepa": {
+   "single": 66.811,
+   "K8": 70.967,
+   "gain": 4.156
+  },
+  "mean_gain": 4.266,
+  "adljepa_disjoint_K8": [
+   70.967,
+   70.875,
+   71.246
+  ],
+  "adljepa_disjoint_K8_mean": 71.029,
+  "adljepa_disjoint_K8_sd": 0.193
+ },
+ "ensemble_K8_per_class_gain": {
+  "order": [
+   "car",
+   "ped",
+   "cyc"
+  ],
+  "scratch": [
+   2.33,
+   6.22,
+   4.21
+  ],
+  "also": [
+   1.5,
+   6.03,
+   4.0
+  ],
+  "occmae": [
+   2.26,
+   5.92,
+   6.26
+  ],
+  "adljepa": [
+   2.33,
+   5.77,
+   4.37
+  ],
+  "note": "K8 ensemble AP minus mean single-seed AP, q48_ens.json aps, 2026-11-22"
+ },
+ "ensemble_order_noise": {
+  "occ_minus_adl_K8": 0.083,
+  "ens_sd_adl_disjoint": 0.193,
+  "sd_diff_two_ens": 0.2729432175380074,
+  "note": "sd of difference of two independent 8-seed ensembles ~ 0.193*sqrt2 = 0.27 (sd from only 3 ensembles, 2 df: very uncertain). Gaps: occ/adl vs also ~0.8-0.9 (~3 sd), vs scratch ~1.0-1.1 (~4 sd); also vs scratch 0.23 (<1 sd)."
+ }
+}

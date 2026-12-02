@@ -1,0 +1,59 @@
+/mnt/sda1/up2093/adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py:10: NumbaDeprecationWarning: The 'nopython' keyword argument was not supplied to the 'numba.jit' decorator. The implicit default value for this argument is currently False, but it will be changed to True in Numba 0.59.0. See https://numba.readthedocs.io/en/stable/reference/deprecation.html#deprecation-of-object-mode-fall-back-behaviour-when-using-jit for details.
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+val frames 3769 from 45 drives (frames per drive: median 11, max 577)
+
+A. valid moderate GT: {'Car': 7874, 'Pedestrian': 1739, 'Cyclist': 544}
+   Car: 1 recall point = 78.7 objects; one extra TP at top score moves AP R40 by ~0.01
+   Pedestrian: 1 recall point = 17.4 objects; one extra TP at top score moves AP R40 by ~0.06
+   Cyclist: 1 recall point = 5.4 objects; one extra TP at top score moves AP R40 by ~0.18
+
+B. 3x3 grid (n=9): mAP sd 0.60; per class sd Car 0.31 Ped 0.82 Cyc 2.04
+   drive bootstrap (B=300), single model sd: mAP 4.73 | Car 3.88 Ped 6.75 Cyc 8.78
+   seed pair (same SSL, other FT seed)    observed dmAP +0.93 | paired-bootstrap sd of dmAP 0.80 (Car 0.65 Ped 0.89 Cyc 1.95)
+   seed pair (other SSL seed)             observed dmAP +1.53 | paired-bootstrap sd of dmAP 0.51 (Car 0.65 Ped 1.01 Cyc 1.60)
+   pretrained vs scratch                  observed dmAP +0.38 | paired-bootstrap sd of dmAP 0.61 (Car 0.70 Ped 1.34 Cyc 1.00)
+   pretrained vs collapsed SSL            observed dmAP +0.80 | paired-bootstrap sd of dmAP 0.50 (Car 0.54 Ped 1.05 Cyc 1.10)
+   frame bootstrap (B=300), single model sd: mAP 0.97 | Car 0.48 Ped 1.62 Cyc 2.29
+   seed pair (same SSL, other FT seed)    observed dmAP +0.93 | paired-bootstrap sd of dmAP 0.58 (Car 0.33 Ped 0.97 Cyc 1.42)
+   seed pair (other SSL seed)             observed dmAP +1.53 | paired-bootstrap sd of dmAP 0.60 (Car 0.31 Ped 0.89 Cyc 1.47)
+   pretrained vs scratch                  observed dmAP +0.38 | paired-bootstrap sd of dmAP 0.60 (Car 0.31 Ped 1.11 Cyc 1.24)
+   pretrained vs collapsed SSL            observed dmAP +0.80 | paired-bootstrap sd of dmAP 0.62 (Car 0.41 Ped 1.01 Cyc 1.43)
+
+C. 119 SECOND detectors, per object fraction that find it (F1-optimal threshold per detector and class)
+  Car: n=7874  never 10.8%  contested 25.3%  always 63.9%  | mean single recall 78.2%  union recall 92.8%
+     never (<5%)    n  851 | pts median    28 | dist median 39.8 m | occluded>=1   56% | trunc>0.15    1% | 2D h median   32 px
+     contested      n 1993 | pts median    58 | dist median 35.0 m | occluded>=1   46% | trunc>0.15    1% | 2D h median   35 px
+     always (>95%)  n 5030 | pts median   285 | dist median 19.9 m | occluded>=1   36% | trunc>0.15    3% | 2D h median   64 px
+     contested misses: best IoU in [0.55, 0.70] (box there, localisation just short) 49% | best IoU < 0.1 (nothing there) 5%
+     pts    0-9      n  140: never   83%  contested   17%  always    0%
+     pts   10-49     n 1554: never   30%  contested   53%  always   17%
+     pts   50-199    n 2710: never    7%  contested   29%  always   64%
+     pts  200-inf    n 3470: never    2%  contested   10%  always   87%
+  Pedestrian: n=1739  never 21.3%  contested 52.4%  always 26.3%  | mean single recall 53.6%  union recall 87.5%
+     never (<5%)    n  370 | pts median    66 | dist median 20.3 m | occluded>=1   47% | trunc>0.15    2% | 2D h median   64 px
+     contested      n  912 | pts median   150 | dist median 14.0 m | occluded>=1   30% | trunc>0.15    2% | 2D h median   98 px
+     always (>95%)  n  457 | pts median   276 | dist median 10.2 m | occluded>=1   15% | trunc>0.15    2% | 2D h median  140 px
+     contested misses: best IoU in [0.35, 0.50] (box there, localisation just short) 36% | best IoU < 0.1 (nothing there) 9%
+     pts    0-9      n   10: never  100%  contested    0%  always    0%
+     pts   10-49     n  243: never   52%  contested   41%  always    7%
+     pts   50-199    n  752: never   22%  contested   59%  always   19%
+     pts  200-inf    n  734: never    9%  contested   50%  always   41%
+  Cyclist: n=544  never 17.1%  contested 42.3%  always 40.6%  | mean single recall 64.4%  union recall 86.2%
+     never (<5%)    n   93 | pts median    32 | dist median 21.3 m | occluded>=1   66% | trunc>0.15    0% | 2D h median   69 px
+     contested      n  230 | pts median    43 | dist median 31.2 m | occluded>=1   22% | trunc>0.15    1% | 2D h median   44 px
+     always (>95%)  n  221 | pts median   124 | dist median 17.3 m | occluded>=1    8% | trunc>0.15    3% | 2D h median   80 px
+     contested misses: best IoU in [0.35, 0.50] (box there, localisation just short) 20% | best IoU < 0.1 (nothing there) 10%
+     pts   10-49     n  260: never   35%  contested   54%  always   12%
+     pts   50-199    n  187: never    2%  contested   34%  always   64%
+     pts  200-inf    n   97: never    0%  contested   27%  always   73%
+
+D. object-level disagreement (share of valid GT whose found/missed status differs), all 3 classes pooled
+  same SSL ckpt, other FT seed       n=5  disagree 8.6% of objects (875 objects); net found diff (Car/Ped/Cyc) [[-115, -61, 1], [-25, -49, -8], [90, 12, -9], [-18, -3, -14], [-57, -32, 11]]
+  other SSL seed, same FT seed       n=3  disagree 8.7% of objects (886 objects); net found diff (Car/Ped/Cyc) [[15, -26, -13], [23, 35, -15], [112, 32, -28]]
+  pretrained vs scratch              n=3  disagree 8.9% of objects (904 objects); net found diff (Car/Ped/Cyc) [[-85, -42, 1], [-24, -6, -22], [-149, 6, 7]]
+  scratch vs scratch                 n=2  disagree 8.6% of objects (878 objects); net found diff (Car/Ped/Cyc) [[76, 10, -36], [-102, 47, 14]]
+  pretrained vs collapsed SSL (g5)   n=3  disagree 9.0% of objects (912 objects); net found diff (Car/Ped/Cyc) [[-68, 31, -30], [-88, 44, -17], [-214, -20, -11]]
+  pretrained vs released ckpt        n=3  disagree 8.7% of objects (888 objects); net found diff (Car/Ped/Cyc) [[-53, 29, 8], [-145, -31, 0], [-38, -42, 0]]
+  variant vs variant+SIGReg          n=3  disagree 8.7% of objects (880 objects); net found diff (Car/Ped/Cyc) [[-51, -49, 50], [14, -37, 27], [30, -26, 17]]
+
+saved /mnt/sda1/up2093/deep/analysis.json

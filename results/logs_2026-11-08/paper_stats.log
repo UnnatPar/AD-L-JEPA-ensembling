@@ -1,0 +1,60 @@
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+paper_stats.py:156: RuntimeWarning: Precision loss occurred in moment calculation due to catastrophic cancellation. This occurs when the data are nearly identical. Results may be unreliable.
+  d = boot_diff(ARMS[a], ARMS[b], 1000); pp = perm_p(x, y); w = stats.ttest_ind(x, y, equal_var=False)
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/scipy/stats/_stats_py.py:1214: RuntimeWarning: divide by zero encountered in divide
+  var *= np.divide(n, n-ddof)  # to avoid error on division by zero
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/scipy/stats/_stats_py.py:1214: RuntimeWarning: invalid value encountered in scalar multiply
+  var *= np.divide(n, n-ddof)  # to avoid error on division by zero
+S0. 79 healthy SECOND detectors in 22 recipes (>= 3 seeds each)
+   pristine.second.theirenv_ft                  n=8 mean 66.81 sd 0.61 best 67.85
+   variant.second.varft                         n=3 mean 66.74 sd 0.57 best 67.40
+   sigreg.second.released                       n=3 mean 66.74 sd 0.83 best 67.48
+   variant.second.pubssl_varft                  n=3 mean 66.69 sd 0.89 best 67.68
+   variant.second.varradialmy_ft_second         n=3 mean 66.65 sd 0.21 best 66.88
+   variant.second.cw30_ft_second                n=3 mean 66.63 sd 0.77 best 67.27
+   variant.second.varsigft                      n=3 mean 66.53 sd 0.49 best 66.82
+   variant.second.mysigft                       n=3 mean 66.50 sd 0.33 best 66.88
+   pristine.second.psiglj2ft                    n=3 mean 66.42 sd 0.59 best 66.80
+   sigreg.second.ftpp005                        n=5 mean 66.32 sd 0.38 best 66.90
+   variant.second.varradial_ft_second           n=3 mean 66.31 sd 1.08 best 67.27
+   variant.second.segft_cw30_ft_second          n=3 mean 66.20 sd 1.04 best 67.26
+   sigreg.second.scratch                        n=3 mean 66.13 sd 0.10 best 66.24
+   pristine.second.rmaefull_ft_second           n=3 mean 66.11 sd 0.58 best 66.68
+   pristine.second.adljradial_ft_second         n=3 mean 66.09 sd 0.58 best 66.76
+   variant.second.varbaseft                     n=3 mean 65.96 sd 0.51 best 66.55
+   pristine.second.psigft                       n=3 mean 65.88 sd 0.62 best 66.36
+   pristine.second.pristine_full                n=3 mean 65.86 sd 1.37 best 67.13
+   sigreg.second.g5                             n=3 mean 65.75 sd 0.14 best 65.89
+   pristine.second.psigljft                     n=3 mean 65.66 sd 1.12 best 66.44
+   sigreg.second.base                           n=9 mean 65.65 sd 0.60 best 66.60
+   pristine.second.psigplft                     n=3 mean 65.59 sd 0.34 best 65.85
+
+S1. seed sd 0.68 mAP; recipe sd 0.23 (95% boot CI 0.17-0.59); ICC 0.11; F(21,57)=1.42 p=0.147
+    range of recipe means 1.22; permutation p (shuffled recipe labels) = 0.883
+
+S2. pair deltas by type (|dmAP|, object disagreement %)
+   a same init, other FT seed       pairs   43 | |dmAP| mean 0.70 median 0.74 p90 1.23 | disagree 8.56% (sd 0.33)
+   b same recipe, other SSL seed    pairs   88 | |dmAP| mean 0.76 median 0.63 p90 1.60 | disagree 8.80% (sd 0.35)
+   c different recipe               pairs 2950 | |dmAP| mean 0.81 median 0.68 p90 1.66 | disagree 8.89% (sd 0.31)
+   across - within recipe: |dmAP| +0.070 (perm p 0.133) | disagreement +0.177 pts (perm p 0.000)
+
+S3. arms (mAP per seed; per class Car/Ped/Cyc means)
+   AD-L-JEPA (original recipe)    67.11 66.92 67.85 66.00 66.95 67.12 66.21 66.33 mean 66.81 sd 0.61 | per class 81.66 / 51.42 / 67.34
+   released ckpt, our code        65.85 67.48 66.89 mean 66.74 sd 0.83 | per class 81.57 / 51.98 / 66.66
+   zero-token variant (varft)     66.43 67.40 66.40 mean 66.74 sd 0.57 | per class 81.53 / 51.83 / 66.87
+   KD loss off (control)          67.06 67.02 66.96 mean 67.01 sd 0.05 | per class 81.75 / 52.19 / 67.09
+   KD 8-family teacher            67.52 68.43 67.73 mean 67.89 sd 0.48 | per class 80.35 / 54.38 / 68.95
+   rel: KD PV-RCNN teacher        67.24 mean 67.24 sd 0.00 | per class 79.75 / 53.03 / 68.95
+   KD 8-family teacher        - KD loss off (control)        d +0.88 | boot 95% CI -0.80..+2.87, P(d<=0) 0.152 | exact perm p 0.050 | Welch t 3.16
+   KD 8-family teacher        - AD-L-JEPA (original recipe)  d +1.08 | boot 95% CI -0.67..+2.86, P(d<=0) 0.105 | exact perm p 0.018 | Welch t 3.09
+   KD 8-family teacher        - zero-token variant (varft)   d +1.15 | boot 95% CI -0.33..+2.83, P(d<=0) 0.058 | exact perm p 0.050 | Welch t 2.68
+   AD-L-JEPA (original recipe) - zero-token variant (varft)   d +0.07 | boot 95% CI -1.00..+1.62, P(d<=0) 0.412 | exact perm p 0.418 | Welch t 0.18
+   AD-L-JEPA (original recipe) - released ckpt, our code      d +0.07 | boot 95% CI -1.34..+0.99, P(d<=0) 0.500 | exact perm p 0.436 | Welch t 0.14
+   rel: KD PV-RCNN teacher    - released ckpt, our code      d +0.50 | boot 95% CI -1.75..+2.76, P(d<=0) 0.337 | exact perm p 0.500 | Welch t nan
+   rel: KD PV-RCNN teacher    - AD-L-JEPA (original recipe)  d +0.43 | boot 95% CI -1.38..+2.79, P(d<=0) 0.296 | exact perm p 0.222 | Welch t nan
+
+   power: seed sd 0.68, drive-noise sd of a seed-averaged difference 0.39
+   delta 0.30 mAP -> > 40 (drive noise floor) seeds per arm
+   delta 0.50 mAP -> > 40 (drive noise floor) seeds per arm
+   delta 0.75 mAP -> > 40 (drive noise floor) seeds per arm
+   delta 1.00 mAP -> > 40 (drive noise floor) seeds per arm

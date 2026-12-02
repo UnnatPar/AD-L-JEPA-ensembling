@@ -1,0 +1,249 @@
+{
+ "8 families, seed 1": {
+  "ens": {
+   "mAP": 71.39237827028995,
+   "Car": 84.06664075077693,
+   "Pedestrian": 57.51525839104722,
+   "Cyclist": 72.59523566904572
+  },
+  "mean": 66.4099440034591,
+  "best": 67.11476080043265,
+  "K": 8,
+  "members": [
+   "sigreg.second.scratch_s1",
+   "pristine.second.theirenv_ft_s1",
+   "variant.second.varft_s1",
+   "variant.second.varsigft_s1",
+   "variant.second.varradialmy_s1_ft_second",
+   "pristine.second.rmaefull_s1_ft_second",
+   "variant.second.cw30_s1_ft_second",
+   "variant.second.segft_cw30_s1_ft_second"
+  ]
+ },
+ "8 families, seed 2": {
+  "ens": {
+   "mAP": 71.47868091645704,
+   "Car": 83.87167957822312,
+   "Pedestrian": 58.58205984061738,
+   "Cyclist": 71.9823033305306
+  },
+  "mean": 66.6728338170259,
+  "best": 67.39569754885495,
+  "K": 8,
+  "members": [
+   "sigreg.second.scratch_s2",
+   "pristine.second.theirenv_ft_s2",
+   "variant.second.varft_s2",
+   "variant.second.varsigft_s2",
+   "variant.second.varradialmy_s2_ft_second",
+   "pristine.second.rmaefull_s2_ft_second",
+   "variant.second.cw30_s2_ft_second",
+   "variant.second.segft_cw30_s2_ft_second"
+  ]
+ },
+ "8 families, seed 3": {
+  "ens": {
+   "mAP": 71.71619049861154,
+   "Car": 84.0107113654169,
+   "Pedestrian": 58.07213680585769,
+   "Cyclist": 73.06572332456004
+  },
+  "mean": 66.52581063142702,
+  "best": 67.85219465049363,
+  "K": 8,
+  "members": [
+   "sigreg.second.scratch_s3",
+   "pristine.second.theirenv_ft_s3",
+   "variant.second.varft_s3",
+   "variant.second.varsigft_s3",
+   "variant.second.varradialmy_s3_ft_second",
+   "pristine.second.rmaefull_s3_ft_second",
+   "variant.second.cw30_s3_ft_second",
+   "variant.second.segft_cw30_s3_ft_second"
+  ]
+ },
+ "same recipe (original grid), 8 seeds": {
+  "ens": {
+   "mAP": 70.22417164993868,
+   "Car": 83.61250471365136,
+   "Pedestrian": 55.698422559067296,
+   "Cyclist": 71.36158767709739
+  },
+  "mean": 65.68571621745582,
+  "best": 66.60151249831108,
+  "K": 8,
+  "members": [
+   "sigreg.second.base_s1",
+   "sigreg.second.nest_c1_f2",
+   "sigreg.second.nest_c1_f3",
+   "sigreg.second.base_s2",
+   "sigreg.second.nest_c2_f2",
+   "sigreg.second.nest_c2_f3",
+   "sigreg.second.base_s3",
+   "sigreg.second.nest_c3_f2"
+  ]
+ },
+ "same recipe (original grid), 8 seeds, other subset": {
+  "ens": {
+   "mAP": 70.27045140374173,
+   "Car": 83.75607169064715,
+   "Pedestrian": 55.685474810525434,
+   "Cyclist": 71.3698077100526
+  },
+  "mean": 65.55176461849751,
+  "best": 66.60151249831108,
+  "K": 8,
+  "members": [
+   "sigreg.second.nest_c1_f2",
+   "sigreg.second.nest_c1_f3",
+   "sigreg.second.base_s2",
+   "sigreg.second.nest_c2_f2",
+   "sigreg.second.nest_c2_f3",
+   "sigreg.second.base_s3",
+   "sigreg.second.nest_c3_f2",
+   "sigreg.second.nest_c3_f3"
+  ]
+ },
+ "8 families x 3 seeds": {
+  "ens": {
+   "mAP": 71.85402299989813,
+   "Car": 83.89410662873725,
+   "Pedestrian": 58.96091174439591,
+   "Cyclist": 72.70705062656127
+  },
+  "mean": 66.53619615063734,
+  "best": 67.85219465049363,
+  "K": 24,
+  "members": [
+   "sigreg.second.scratch_s1",
+   "sigreg.second.scratch_s2",
+   "sigreg.second.scratch_s3",
+   "pristine.second.theirenv_ft_s1",
+   "pristine.second.theirenv_ft_s2",
+   "pristine.second.theirenv_ft_s3",
+   "variant.second.varft_s1",
+   "variant.second.varft_s2",
+   "variant.second.varft_s3",
+   "variant.second.varsigft_s1",
+   "variant.second.varsigft_s2",
+   "variant.second.varsigft_s3",
+   "variant.second.varradialmy_s1_ft_second",
+   "variant.second.varradialmy_s2_ft_second",
+   "variant.second.varradialmy_s3_ft_second",
+   "pristine.second.rmaefull_s1_ft_second",
+   "pristine.second.rmaefull_s2_ft_second",
+   "pristine.second.rmaefull_s3_ft_second",
+   "variant.second.cw30_s1_ft_second",
+   "variant.second.cw30_s2_ft_second",
+   "variant.second.cw30_s3_ft_second",
+   "variant.second.segft_cw30_s1_ft_second",
+   "variant.second.segft_cw30_s2_ft_second",
+   "variant.second.segft_cw30_s3_ft_second"
+  ]
+ },
+ "original (best family) x 3 seeds": {
+  "ens": {
+   "mAP": 70.49420561779006,
+   "Car": 83.66354980735098,
+   "Pedestrian": 55.12044817930892,
+   "Cyclist": 72.69861886671029
+  },
+  "mean": 67.29477865197751,
+  "best": 67.85219465049363,
+  "K": 3,
+  "members": [
+   "pristine.second.theirenv_ft_s1",
+   "pristine.second.theirenv_ft_s2",
+   "pristine.second.theirenv_ft_s3"
+  ]
+ },
+ "PV-RCNN, 2 families x 3 seeds": {
+  "ens": {
+   "mAP": 74.9261234119158,
+   "Car": 85.05499864489985,
+   "Pedestrian": 63.60306691544375,
+   "Cyclist": 76.12030467540379
+  },
+  "mean": 71.40495087756257,
+  "best": 72.68395312108247,
+  "K": 6,
+  "members": [
+   "variant.pv_rcnn.varradial_s1_ft_pv_rcnn",
+   "variant.pv_rcnn.varradial_s2_ft_pv_rcnn",
+   "variant.pv_rcnn.varradial_s3_ft_pv_rcnn",
+   "pristine.pv_rcnn.rmaefull_s1_ft_pv_rcnn",
+   "pristine.pv_rcnn.rmaefull_s2_ft_pv_rcnn",
+   "pristine.pv_rcnn.rmaefull_s3_ft_pv_rcnn"
+  ]
+ },
+ "PV-RCNN 6 + SECOND 8 families seed 1": {
+  "ens": {
+   "mAP": 74.55611489171626,
+   "Car": 84.89741487674183,
+   "Pedestrian": 62.87144886801331,
+   "Cyclist": 75.89948093039361
+  },
+  "mean": 68.55066123521775,
+  "best": 72.68395312108247,
+  "K": 14,
+  "members": [
+   "variant.pv_rcnn.varradial_s1_ft_pv_rcnn",
+   "variant.pv_rcnn.varradial_s2_ft_pv_rcnn",
+   "variant.pv_rcnn.varradial_s3_ft_pv_rcnn",
+   "pristine.pv_rcnn.rmaefull_s1_ft_pv_rcnn",
+   "pristine.pv_rcnn.rmaefull_s2_ft_pv_rcnn",
+   "pristine.pv_rcnn.rmaefull_s3_ft_pv_rcnn",
+   "sigreg.second.scratch_s1",
+   "pristine.second.theirenv_ft_s1",
+   "variant.second.varft_s1",
+   "variant.second.varsigft_s1",
+   "variant.second.varradialmy_s1_ft_second",
+   "pristine.second.rmaefull_s1_ft_second",
+   "variant.second.cw30_s1_ft_second",
+   "variant.second.segft_cw30_s1_ft_second"
+  ]
+ },
+ "PV-RCNN 6 + SECOND 24": {
+  "ens": {
+   "mAP": 73.6369972385667,
+   "Car": 84.49273448677324,
+   "Pedestrian": 61.46337636054613,
+   "Cyclist": 74.95488086838074
+  },
+  "mean": 67.50994709602237,
+  "best": 72.68395312108247,
+  "K": 30,
+  "members": [
+   "variant.pv_rcnn.varradial_s1_ft_pv_rcnn",
+   "variant.pv_rcnn.varradial_s2_ft_pv_rcnn",
+   "variant.pv_rcnn.varradial_s3_ft_pv_rcnn",
+   "pristine.pv_rcnn.rmaefull_s1_ft_pv_rcnn",
+   "pristine.pv_rcnn.rmaefull_s2_ft_pv_rcnn",
+   "pristine.pv_rcnn.rmaefull_s3_ft_pv_rcnn",
+   "sigreg.second.scratch_s1",
+   "sigreg.second.scratch_s2",
+   "sigreg.second.scratch_s3",
+   "pristine.second.theirenv_ft_s1",
+   "pristine.second.theirenv_ft_s2",
+   "pristine.second.theirenv_ft_s3",
+   "variant.second.varft_s1",
+   "variant.second.varft_s2",
+   "variant.second.varft_s3",
+   "variant.second.varsigft_s1",
+   "variant.second.varsigft_s2",
+   "variant.second.varsigft_s3",
+   "variant.second.varradialmy_s1_ft_second",
+   "variant.second.varradialmy_s2_ft_second",
+   "variant.second.varradialmy_s3_ft_second",
+   "pristine.second.rmaefull_s1_ft_second",
+   "pristine.second.rmaefull_s2_ft_second",
+   "pristine.second.rmaefull_s3_ft_second",
+   "variant.second.cw30_s1_ft_second",
+   "variant.second.cw30_s2_ft_second",
+   "variant.second.cw30_s3_ft_second",
+   "variant.second.segft_cw30_s1_ft_second",
+   "variant.second.segft_cw30_s2_ft_second",
+   "variant.second.segft_cw30_s3_ft_second"
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+2026-11-28T14:43:59-05:00
+/mnt/sda1/up2093/adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py:10: NumbaDeprecationWarning: The 'nopython' keyword argument was not supplied to the 'numba.jit' decorator. The implicit default value for this argument is currently False, but it will be changed to True in Numba 0.59.0. See https://numba.readthedocs.io/en/stable/reference/deprecation.html#deprecation-of-object-mode-fall-back-behaviour-when-using-jit for details.
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/core/typed_passes.py:334: NumbaPerformanceWarning: 
+The keyword argument 'parallel=True' was specified but no transformation for parallel execution was possible.
+
+To find out why, try turning on parallel diagnostics, see https://numba.readthedocs.io/en/stable/user/parallel.html#diagnostics for help.
+
+File "../adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py", line 122:
+@numba.jit(nopython=True, parallel=True)
+def d3_box_overlap_kernel(boxes, qboxes, rinc, criterion=-1):
+^
+
+  warnings.warn(errors.NumbaPerformanceWarning(msg,
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 39 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+scratch          all       single 0.748  union 0.848  fused 0.782  realized 0.34 [0.31, 0.36]  fused-not-union 3  union-not-fused 678
+scratch          contested single 0.537  union 0.892  fused 0.661  realized 0.35 [0.32, 0.38]  fused-not-union 2  union-not-fused 621
+scratch          fused mAP 69.95 (should match q48_ens.json K8 for this group)
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 36 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+also             all       single 0.750  union 0.848  fused 0.769  realized 0.20 [0.17, 0.22]  fused-not-union 9  union-not-fused 809
+also             contested single 0.544  union 0.893  fused 0.614  realized 0.20 [0.17, 0.23]  fused-not-union 7  union-not-fused 753
+also             fused mAP 70.18 (should match q48_ens.json K8 for this group)
+occmae           all       single 0.751  union 0.851  fused 0.779  realized 0.28 [0.25, 0.30]  fused-not-union 5  union-not-fused 736
+occmae           contested single 0.550  union 0.902  fused 0.651  realized 0.29 [0.26, 0.31]  fused-not-union 4  union-not-fused 678
+occmae           fused mAP 71.05 (should match q48_ens.json K8 for this group)
+adljepa          all       single 0.753  union 0.849  fused 0.775  realized 0.23 [0.21, 0.26]  fused-not-union 2  union-not-fused 753
+adljepa          contested single 0.555  union 0.900  fused 0.639  realized 0.24 [0.22, 0.27]  fused-not-union 2  union-not-fused 704
+adljepa          fused mAP 70.97 (should match q48_ens.json K8 for this group)
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 39 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+adljepa_s9-16    all       single 0.751  union 0.850  fused 0.783  realized 0.33 [0.30, 0.35]  fused-not-union 7  union-not-fused 686
+adljepa_s9-16    contested single 0.549  union 0.887  fused 0.667  realized 0.35 [0.32, 0.38]  fused-not-union 6  union-not-fused 596
+adljepa_s9-16    fused mAP 70.88 (should match q48_ens.json K8 for this group)
+adljepa_s17-24   all       single 0.752  union 0.850  fused 0.783  realized 0.32 [0.30, 0.35]  fused-not-union 7  union-not-fused 680
+adljepa_s17-24   contested single 0.554  union 0.887  fused 0.669  realized 0.35 [0.32, 0.37]  fused-not-union 7  union-not-fused 591
+adljepa_s17-24   fused mAP 71.25 (should match q48_ens.json K8 for this group)
+wrote /mnt/sda1/up2093/deep/q48_union.json
+EXIT 0
+2026-11-28T14:48:58-05:00

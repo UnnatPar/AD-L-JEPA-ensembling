@@ -1,0 +1,250 @@
+{
+ "ev": [
+  0.021902257660884543,
+  0.019271273881815237,
+  0.01749310606585523,
+  0.017052863500563262,
+  0.016452956189512438,
+  0.015561968336555888,
+  0.015196396925869491,
+  0.015093534238835925
+ ],
+ "null_mean": [
+  0.01598633681555979,
+  0.015770748085999004,
+  0.015582492046000818,
+  0.015435813223763894,
+  0.015272909452103491,
+  0.015155377062839263,
+  0.015024871214112176,
+  0.014907314878450562
+ ],
+ "null_max": [
+  0.01624607388991448,
+  0.01600800929220628,
+  0.015723454628411716,
+  0.015609142244146224,
+  0.015372729328057668,
+  0.015303669207869281,
+  0.015184333024581045,
+  0.01511635315082588
+ ],
+ "nsig": 7,
+ "comps": [
+  {
+   "ev": 0.021902257660884543,
+   "cors": {
+    "log points": -0.004377725702352804,
+    "distance": 0.004253136852042071,
+    "occluded": 0.04007206976203961,
+    "truncated": -0.003980141410630328,
+    "2D height": -0.01549017093365069,
+    "is Car": 0.0013715504840917726,
+    "is Ped": -0.0023905392707611038,
+    "is Cyc": 0.0016579182433691336,
+    "box IoU near threshold": 0.002385865744502759
+   },
+   "recipe_F": 2.5568936192754905,
+   "recipe_p": 0.00399800099950025,
+   "high": [
+    "sigreg.s_ftctlf_null7138.ftctlf_null7138",
+    "sigreg.s_ftctl_null5922.ftctl_null5922",
+    "sigreg.second.ftpp005_s5"
+   ],
+   "low": [
+    "sigreg.second.theirs_resume80",
+    "pristine.second.theirenv_ft_s1",
+    "pristine.second.newckpt_adjepa"
+   ]
+  },
+  {
+   "ev": 0.019271273881815237,
+   "cors": {
+    "log points": 0.05214166829101217,
+    "distance": -0.0451471275556605,
+    "occluded": 0.027258313532828052,
+    "truncated": 0.0036028259333992225,
+    "2D height": 0.029774167642206528,
+    "is Car": 0.0017184876479317784,
+    "is Ped": 0.001149892070946654,
+    "is Cyc": -0.005223765749801839,
+    "box IoU near threshold": 0.031866487531267695
+   },
+   "recipe_F": 5.592742919800941,
+   "recipe_p": 0.0004997501249375312,
+   "high": [
+    "sigreg.second.nest_c3_f2",
+    "sigreg.second.ftpp005_s3",
+    "sigreg.second.ftpp005_s4"
+   ],
+   "low": [
+    "variant.second.segft_cw30_s2_ft_second",
+    "variant.second.pubssl_varft_s1",
+    "sigreg.second.g5_s3"
+   ]
+  },
+  {
+   "ev": 0.01749310606585523,
+   "cors": {
+    "log points": 0.03505774115960319,
+    "distance": -0.034445394710130035,
+    "occluded": 0.04858431119239582,
+    "truncated": 0.009165404808946221,
+    "2D height": 0.010958483301120096,
+    "is Car": 0.011723802905284747,
+    "is Ped": -0.006652448766119387,
+    "is Cyc": -0.010102584841332597,
+    "box IoU near threshold": -0.008907868148283052
+   },
+   "recipe_F": 2.5183082536861074,
+   "recipe_p": 0.001999000499750125,
+   "high": [
+    "pristine.second.psigplft_s3",
+    "sigreg.second.base_s1",
+    "sigreg.second.nest_c3_f3"
+   ],
+   "low": [
+    "variant.second.segft_cw30_s1_ft_second",
+    "sigreg.s_ftctlf_null7138.ftctlf_null7138",
+    "variant.second.segft_cw30_s3_ft_second"
+   ]
+  },
+  {
+   "ev": 0.017052863500563262,
+   "cors": {
+    "log points": -0.0041318423463884545,
+    "distance": -0.002220638335580422,
+    "occluded": -0.017841826124889656,
+    "truncated": -0.046722963725034275,
+    "2D height": 0.0022528769912215376,
+    "is Car": -0.004757071105617011,
+    "is Ped": 0.004771535611561179,
+    "is Cyc": 0.0004493052480559614,
+    "box IoU near threshold": -0.02584988900966117
+   },
+   "recipe_F": 2.2117691051710113,
+   "recipe_p": 0.012993503248375811,
+   "high": [
+    "variant.second.segft_cw30_s3_ft_second",
+    "sigreg.second.nest_c3_f2",
+    "pristine.second.psiglj2ft_s3"
+   ],
+   "low": [
+    "sigreg.s_ftctlf_null7138.ftctlf_null7138",
+    "sigreg.second.theirs_resume80",
+    "pristine.second.newckpt_adjepa"
+   ]
+  },
+  {
+   "ev": 0.016452956189512438,
+   "cors": {
+    "log points": -0.03713953127907399,
+    "distance": 0.02834209344708761,
+    "occluded": -0.03215595535910062,
+    "truncated": -0.03554562635810659,
+    "2D height": -0.017302746679374145,
+    "is Car": -0.0072401392195906656,
+    "is Ped": 0.006558744665109818,
+    "is Cyc": 0.00192278814541211,
+    "box IoU near threshold": 0.018842601439306796
+   },
+   "recipe_F": 3.0018082998286997,
+   "recipe_p": 0.0009995002498750624,
+   "high": [
+    "pristine.second.newckpt_adjepa",
+    "sigreg.second.theirs_resume80",
+    "variant.second.segft_cw30_s1_ft_second"
+   ],
+   "low": [
+    "sigreg.s_ftctlf_null7138.ftctlf_null7138",
+    "variant.second.segft_cw30_s3_ft_second",
+    "pristine.second.adljradial_s3_ft_second"
+   ]
+  },
+  {
+   "ev": 0.015561968336555888,
+   "cors": {
+    "log points": -0.07449663661872523,
+    "distance": 0.07302808356436678,
+    "occluded": 0.02430589719028953,
+    "truncated": -0.009048164419523032,
+    "2D height": -0.03832924259939918,
+    "is Car": 0.012882533493902885,
+    "is Ped": -0.004510169723117033,
+    "is Cyc": -0.01603250096897563,
+    "box IoU near threshold": -0.033838161272480495
+   },
+   "recipe_F": 2.1488560411691733,
+   "recipe_p": 0.01999000499750125,
+   "high": [
+    "sigreg.second.g5_s3",
+    "sigreg.s_ftctl_null5922.ftctl_null5922",
+    "variant.second.varradialmy_s2_ft_second"
+   ],
+   "low": [
+    "variant.second.segft_cw30_s2_ft_second",
+    "sigreg.second.nest_c3_f3",
+    "variant.second.segft_cw30_s3_ft_second"
+   ]
+  },
+  {
+   "ev": 0.015196396925869491,
+   "cors": {
+    "log points": 0.059629470402639224,
+    "distance": -0.03686095818176574,
+    "occluded": -0.04417942895569449,
+    "truncated": -0.004845256916668803,
+    "2D height": 0.023998534445702793,
+    "is Car": -0.004499256148088113,
+    "is Ped": 0.0045963426393963195,
+    "is Cyc": 0.00027804675538637834,
+    "box IoU near threshold": 0.04579045618953141
+   },
+   "recipe_F": 1.7205457271994034,
+   "recipe_p": 0.04597701149425287,
+   "high": [
+    "sigreg.second.nest_c3_f3",
+    "variant.second.varsigft_s2",
+    "variant.second.mysigft_s1"
+   ],
+   "low": [
+    "pristine.second.psigplft_s1",
+    "variant.second.segft_cw30_s2_ft_second",
+    "sigreg.second.ftpp005_s5"
+   ]
+  }
+ ],
+ "note": "per-class detector permissiveness",
+ "coinR2": {
+  "Car": {
+   "all": 0.43718350584626464,
+   "alone": {
+    "log points": 0.32388647961014394,
+    "distance": 0.2847832603239113,
+    "occlusion": 0.020311188541354497,
+    "truncated": 0.003774309017215982,
+    "log 2D height": 0.1767002213820683
+   }
+  },
+  "Pedestrian": {
+   "all": 0.21215274259910932,
+   "alone": {
+    "log points": 0.1673958896684581,
+    "distance": 0.14044218831464683,
+    "occlusion": 0.06688017474493912,
+    "truncated": 6.415245586754992e-05,
+    "log 2D height": 0.12934455695794467
+   }
+  },
+  "Cyclist": {
+   "all": 0.531801097013769,
+   "alone": {
+    "log points": 0.3271106586202205,
+    "distance": 0.184674464351681,
+    "occlusion": 0.1886608963037697,
+    "truncated": 0.006540799230606242,
+    "log 2D height": 0.15115481648997675
+   }
+  }
+ }
+}

@@ -1,0 +1,2258 @@
+{
+ "rule": "found = matched det score >= F1-optimal threshold (paper_stats_lib.f1_found), per class, fit on the same split",
+ "n_objects": {
+  "val": {
+   "Car": 7874,
+   "Pedestrian": 1739,
+   "Cyclist": 544
+  },
+  "train": {
+   "Car": 7832,
+   "Pedestrian": 1830,
+   "Cyclist": 554
+  }
+ },
+ "sets": {
+  "set1": {
+   "members": [
+    "sigreg.second.scratch_s1",
+    "pristine.second.theirenv_ft_s1",
+    "variant.second.varft_s1",
+    "variant.second.varsigft_s1",
+    "variant.second.varradialmy_s1_ft_second",
+    "pristine.second.rmaefull_s1_ft_second",
+    "variant.second.cw30_s1_ft_second",
+    "variant.second.segft_cw30_s1_ft_second"
+   ],
+   "members_ap": {
+    "sigreg.second.scratch_s1": {
+     "val": {
+      "Car": 81.65915233180725,
+      "Pedestrian": 50.74639877160134,
+      "Cyclist": 65.72321587862012,
+      "mAP": 66.04292232734291
+     },
+     "train": {
+      "Car": 92.28340142892127,
+      "Pedestrian": 70.2931223413075,
+      "Cyclist": 85.57251471484633,
+      "mAP": 82.7163461616917
+     }
+    },
+    "pristine.second.theirenv_ft_s1": {
+     "val": {
+      "Car": 81.76494987465661,
+      "Pedestrian": 51.19786796872419,
+      "Cyclist": 68.38146455791716,
+      "mAP": 67.11476080043265
+     },
+     "train": {
+      "Car": 92.75243710072779,
+      "Pedestrian": 72.06191719934837,
+      "Cyclist": 87.77064063097899,
+      "mAP": 84.19499831035172
+     }
+    },
+    "variant.second.varft_s1": {
+     "val": {
+      "Car": 81.31236821706166,
+      "Pedestrian": 50.69900013203391,
+      "Cyclist": 67.26451049187878,
+      "mAP": 66.42529294699145
+     },
+     "train": {
+      "Car": 92.37034544957474,
+      "Pedestrian": 71.02144247405775,
+      "Cyclist": 87.79658847838274,
+      "mAP": 83.72945880067174
+     }
+    },
+    "variant.second.varsigft_s1": {
+     "val": {
+      "Car": 81.60746457769386,
+      "Pedestrian": 50.33005840375885,
+      "Cyclist": 65.9704425991755,
+      "mAP": 65.9693218602094
+     },
+     "train": {
+      "Car": 92.8130623986474,
+      "Pedestrian": 74.10617526046954,
+      "Cyclist": 87.61616246335728,
+      "mAP": 84.84513337415808
+     }
+    },
+    "variant.second.varradialmy_s1_ft_second": {
+     "val": {
+      "Car": 81.32306645788529,
+      "Pedestrian": 51.80858571153439,
+      "Cyclist": 66.61574188074833,
+      "mAP": 66.58246468338933
+     },
+     "train": {
+      "Car": 92.53946545197446,
+      "Pedestrian": 72.09620650093453,
+      "Cyclist": 85.64933828561603,
+      "mAP": 83.42833674617499
+     }
+    },
+    "pristine.second.rmaefull_s1_ft_second": {
+     "val": {
+      "Car": 81.67123729175427,
+      "Pedestrian": 49.24904307045515,
+      "Cyclist": 67.4729845007837,
+      "mAP": 66.13108828766437
+     },
+     "train": {
+      "Car": 92.38582663675405,
+      "Pedestrian": 70.4628058239878,
+      "Cyclist": 86.25192539236657,
+      "mAP": 83.03351928436946
+     }
+    },
+    "variant.second.cw30_s1_ft_second": {
+     "val": {
+      "Car": 81.59490982949895,
+      "Pedestrian": 51.76030714913728,
+      "Cyclist": 67.20407316881764,
+      "mAP": 66.85309671581795
+     },
+     "train": {
+      "Car": 92.12960016413729,
+      "Pedestrian": 69.7900828242351,
+      "Cyclist": 85.53085642747061,
+      "mAP": 82.48351313861433
+     }
+    },
+    "variant.second.segft_cw30_s1_ft_second": {
+     "val": {
+      "Car": 81.4901346668399,
+      "Pedestrian": 49.68205591526602,
+      "Cyclist": 67.30962263536824,
+      "mAP": 66.16060440582471
+     },
+     "train": {
+      "Car": 92.46583862687551,
+      "Pedestrian": 71.57526594195483,
+      "Cyclist": 85.13124747120122,
+      "mAP": 83.05745068001052
+     }
+    }
+   },
+   "val": {
+    "status": "done",
+    "summary": {
+     "all": {
+      "mean": 8.739926018650051,
+      "sd": 0.36690621076231994,
+      "min": 7.876341439401398,
+      "max": 9.648518263266713
+     },
+     "Car": {
+      "mean": 6.897474509234733,
+      "sd": 0.2891993084036221,
+      "min": 6.248412496824994,
+      "max": 7.543815087630175
+     },
+     "Pedestrian": {
+      "mean": 15.815739751909964,
+      "sd": 1.0334769382201008,
+      "min": 14.03105232892467,
+      "max": 18.113858539390453
+     },
+     "Cyclist": {
+      "mean": 12.788865546218489,
+      "sd": 1.3805393835681623,
+      "min": 9.742647058823529,
+      "max": 15.625
+     }
+    },
+    "pairs": [
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "pristine.second.theirenv_ft_s1",
+      "all": 8.969183814118342,
+      "Car": 7.048514097028194,
+      "Pedestrian": 15.986198964922368,
+      "Cyclist": 14.338235294117647
+     },
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "variant.second.varft_s1",
+      "all": 8.595057595746775,
+      "Car": 6.934213868427737,
+      "Pedestrian": 14.203565267395055,
+      "Cyclist": 14.705882352941178
+     },
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "variant.second.varsigft_s1",
+      "all": 8.348921925765481,
+      "Car": 6.413512827025654,
+      "Pedestrian": 16.10120759056929,
+      "Cyclist": 11.580882352941178
+     },
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "variant.second.varradialmy_s1_ft_second",
+      "all": 8.604903022546027,
+      "Car": 6.642113284226568,
+      "Pedestrian": 16.33122484186314,
+      "Cyclist": 12.316176470588236
+     },
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "pristine.second.rmaefull_s1_ft_second",
+      "all": 8.979029240917594,
+      "Car": 7.010414020828041,
+      "Pedestrian": 16.10120759056929,
+      "Cyclist": 14.705882352941178
+     },
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "variant.second.cw30_s1_ft_second",
+      "all": 8.39814905976174,
+      "Car": 6.7945135890271775,
+      "Pedestrian": 14.778608395629671,
+      "Cyclist": 11.213235294117647
+     },
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 8.713202717337797,
+      "Car": 6.870713741427482,
+      "Pedestrian": 15.69867740080506,
+      "Cyclist": 13.051470588235295
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s1",
+      "b": "variant.second.varft_s1",
+      "all": 8.742738997735552,
+      "Car": 6.870713741427482,
+      "Pedestrian": 16.04370327774583,
+      "Cyclist": 12.5
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s1",
+      "b": "variant.second.varsigft_s1",
+      "all": 8.988874667716845,
+      "Car": 6.908813817627635,
+      "Pedestrian": 16.561242093156984,
+      "Cyclist": 14.88970588235294
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s1",
+      "b": "variant.second.varradialmy_s1_ft_second",
+      "all": 8.693511863739294,
+      "Car": 6.807213614427229,
+      "Pedestrian": 16.216216216216218,
+      "Cyclist": 11.948529411764707
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s1",
+      "b": "pristine.second.rmaefull_s1_ft_second",
+      "all": 8.358767352564733,
+      "Car": 6.642113284226568,
+      "Pedestrian": 15.296147211040829,
+      "Cyclist": 11.029411764705882
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s1",
+      "b": "variant.second.cw30_s1_ft_second",
+      "all": 9.215319484099636,
+      "Car": 7.061214122428244,
+      "Pedestrian": 17.88384128809661,
+      "Cyclist": 12.683823529411764
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s1",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 9.648518263266713,
+      "Car": 7.543815087630175,
+      "Pedestrian": 18.113858539390453,
+      "Cyclist": 13.051470588235295
+     },
+     {
+      "a": "variant.second.varft_s1",
+      "b": "variant.second.varsigft_s1",
+      "all": 8.437530766958748,
+      "Car": 6.743713487426975,
+      "Pedestrian": 14.66359976998275,
+      "Cyclist": 13.051470588235295
+     },
+     {
+      "a": "variant.second.varft_s1",
+      "b": "variant.second.varradialmy_s1_ft_second",
+      "all": 8.299694791769223,
+      "Car": 6.718313436626873,
+      "Pedestrian": 15.008625646923518,
+      "Cyclist": 9.742647058823529
+     },
+     {
+      "a": "variant.second.varft_s1",
+      "b": "pristine.second.rmaefull_s1_ft_second",
+      "all": 8.752584424534804,
+      "Car": 6.908813817627635,
+      "Pedestrian": 15.69867740080506,
+      "Cyclist": 13.23529411764706
+     },
+     {
+      "a": "variant.second.varft_s1",
+      "b": "variant.second.cw30_s1_ft_second",
+      "all": 8.368612779363986,
+      "Car": 6.7945135890271775,
+      "Pedestrian": 14.03105232892467,
+      "Cyclist": 13.051470588235295
+     },
+     {
+      "a": "variant.second.varft_s1",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 9.038101801713104,
+      "Car": 7.404114808229617,
+      "Pedestrian": 15.296147211040829,
+      "Cyclist": 12.683823529411764
+     },
+     {
+      "a": "variant.second.varsigft_s1",
+      "b": "variant.second.varradialmy_s1_ft_second",
+      "all": 7.876341439401398,
+      "Car": 6.248412496824994,
+      "Pedestrian": 14.491086831512364,
+      "Cyclist": 10.294117647058822
+     },
+     {
+      "a": "variant.second.varsigft_s1",
+      "b": "pristine.second.rmaefull_s1_ft_second",
+      "all": 8.939647533720587,
+      "Car": 7.226314452628905,
+      "Pedestrian": 14.606095457159288,
+      "Cyclist": 15.625
+     },
+     {
+      "a": "variant.second.varsigft_s1",
+      "b": "variant.second.cw30_s1_ft_second",
+      "all": 8.358767352564733,
+      "Car": 6.578613157226315,
+      "Pedestrian": 14.893617021276595,
+      "Cyclist": 13.23529411764706
+     },
+     {
+      "a": "variant.second.varsigft_s1",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 8.535985034951265,
+      "Car": 6.527813055626111,
+      "Pedestrian": 16.503737780333523,
+      "Cyclist": 12.132352941176471
+     },
+     {
+      "a": "variant.second.varradialmy_s1_ft_second",
+      "b": "pristine.second.rmaefull_s1_ft_second",
+      "all": 8.782120704932558,
+      "Car": 6.946913893827787,
+      "Pedestrian": 16.33122484186314,
+      "Cyclist": 11.213235294117647
+     },
+     {
+      "a": "variant.second.varradialmy_s1_ft_second",
+      "b": "variant.second.cw30_s1_ft_second",
+      "all": 8.988874667716845,
+      "Car": 7.035814071628144,
+      "Pedestrian": 16.733755031627375,
+      "Cyclist": 12.5
+     },
+     {
+      "a": "variant.second.varradialmy_s1_ft_second",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 8.870729546125824,
+      "Car": 6.883413766827534,
+      "Pedestrian": 16.27372052903968,
+      "Cyclist": 13.970588235294118
+     },
+     {
+      "a": "pristine.second.rmaefull_s1_ft_second",
+      "b": "variant.second.cw30_s1_ft_second",
+      "all": 8.929802106921334,
+      "Car": 7.226314452628905,
+      "Pedestrian": 15.238642898217366,
+      "Cyclist": 13.419117647058822
+     },
+     {
+      "a": "pristine.second.rmaefull_s1_ft_second",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 9.264546618095894,
+      "Car": 7.277114554229108,
+      "Pedestrian": 17.193789534215064,
+      "Cyclist": 12.683823529411764
+     },
+     {
+      "a": "variant.second.cw30_s1_ft_second",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 9.018410948114601,
+      "Car": 7.061214122428244,
+      "Pedestrian": 16.561242093156984,
+      "Cyclist": 13.23529411764706
+     }
+    ],
+    "f1_thr": {
+     "sigreg.second.scratch_s1": {
+      "Car": 0.7349518537521362,
+      "Pedestrian": 0.5510290265083313,
+      "Cyclist": 0.6319342255592346
+     },
+     "pristine.second.theirenv_ft_s1": {
+      "Car": 0.7605838775634766,
+      "Pedestrian": 0.560359001159668,
+      "Cyclist": 0.5478405356407166
+     },
+     "variant.second.varft_s1": {
+      "Car": 0.7425222396850586,
+      "Pedestrian": 0.5454081296920776,
+      "Cyclist": 0.5772716403007507
+     },
+     "variant.second.varsigft_s1": {
+      "Car": 0.7244039177894592,
+      "Pedestrian": 0.5442580580711365,
+      "Cyclist": 0.6190942525863647
+     },
+     "variant.second.varradialmy_s1_ft_second": {
+      "Car": 0.7129799723625183,
+      "Pedestrian": 0.5428668260574341,
+      "Cyclist": 0.5830655097961426
+     },
+     "pristine.second.rmaefull_s1_ft_second": {
+      "Car": 0.7674047946929932,
+      "Pedestrian": 0.5576167702674866,
+      "Cyclist": 0.5558829307556152
+     },
+     "variant.second.cw30_s1_ft_second": {
+      "Car": 0.7363590598106384,
+      "Pedestrian": 0.5591316223144531,
+      "Cyclist": 0.5327122211456299
+     },
+     "variant.second.segft_cw30_s1_ft_second": {
+      "Car": 0.7325884699821472,
+      "Pedestrian": 0.5212581753730774,
+      "Cyclist": 0.5932151675224304
+     }
+    }
+   },
+   "train": {
+    "status": "done",
+    "summary": {
+     "all": {
+      "mean": 6.602038818659805,
+      "sd": 0.3422161875372326,
+      "min": 6.019968676585748,
+      "max": 7.30227094753328
+     },
+     "Car": {
+      "mean": 4.658543703487523,
+      "sd": 0.32079228981190633,
+      "min": 4.136874361593463,
+      "max": 5.298774259448416
+     },
+     "Pedestrian": {
+      "mean": 14.562841530054646,
+      "sd": 0.7679851457067081,
+      "min": 13.114754098360656,
+      "max": 15.956284153005464
+     },
+     "Cyclist": {
+      "mean": 7.781072717895824,
+      "sd": 1.245103899409094,
+      "min": 4.873646209386282,
+      "max": 10.830324909747292
+     }
+    },
+    "pairs": [
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "pristine.second.theirenv_ft_s1",
+      "all": 6.78347689898199,
+      "Car": 4.558222676200204,
+      "Pedestrian": 15.737704918032788,
+      "Cyclist": 8.664259927797833
+     },
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "variant.second.varft_s1",
+      "all": 6.303837118245889,
+      "Car": 4.328396322778345,
+      "Pedestrian": 14.043715846994537,
+      "Cyclist": 8.664259927797833
+     },
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "variant.second.varsigft_s1",
+      "all": 6.108065779169929,
+      "Car": 4.200715015321757,
+      "Pedestrian": 14.098360655737704,
+      "Cyclist": 6.678700361010831
+     },
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "variant.second.varradialmy_s1_ft_second",
+      "all": 6.489819890368049,
+      "Car": 4.558222676200204,
+      "Pedestrian": 14.098360655737704,
+      "Cyclist": 8.664259927797833
+     },
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "pristine.second.rmaefull_s1_ft_second",
+      "all": 6.744322631166797,
+      "Car": 4.8391215526046985,
+      "Pedestrian": 14.59016393442623,
+      "Cyclist": 7.761732851985561
+     },
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "variant.second.cw30_s1_ft_second",
+      "all": 6.509397024275645,
+      "Car": 4.570990806945863,
+      "Pedestrian": 14.371584699453551,
+      "Cyclist": 7.9422382671480145
+     },
+     {
+      "a": "sigreg.second.scratch_s1",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 6.5485512920908375,
+      "Car": 4.660367722165475,
+      "Pedestrian": 14.371584699453551,
+      "Cyclist": 7.400722021660649
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s1",
+      "b": "variant.second.varft_s1",
+      "all": 6.509397024275645,
+      "Car": 4.877425944841675,
+      "Pedestrian": 13.497267759562842,
+      "Cyclist": 6.4981949458483745
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s1",
+      "b": "variant.second.varsigft_s1",
+      "all": 6.176585747846515,
+      "Car": 4.162410623084781,
+      "Pedestrian": 14.6448087431694,
+      "Cyclist": 6.678700361010831
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s1",
+      "b": "variant.second.varradialmy_s1_ft_second",
+      "all": 6.851996867658575,
+      "Car": 4.775280898876404,
+      "Pedestrian": 14.535519125683061,
+      "Cyclist": 10.830324909747292
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s1",
+      "b": "pristine.second.rmaefull_s1_ft_second",
+      "all": 7.028191072826938,
+      "Car": 4.979570990806946,
+      "Pedestrian": 15.355191256830599,
+      "Cyclist": 8.483754512635379
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s1",
+      "b": "variant.second.cw30_s1_ft_second",
+      "all": 6.891151135473766,
+      "Car": 4.864657814096017,
+      "Pedestrian": 15.683060109289618,
+      "Cyclist": 6.4981949458483745
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s1",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 6.930305403288958,
+      "Car": 5.005107252298264,
+      "Pedestrian": 14.48087431693989,
+      "Cyclist": 9.2057761732852
+     },
+     {
+      "a": "variant.second.varft_s1",
+      "b": "variant.second.varsigft_s1",
+      "all": 6.108065779169929,
+      "Car": 4.213483146067416,
+      "Pedestrian": 13.497267759562842,
+      "Cyclist": 8.483754512635379
+     },
+     {
+      "a": "variant.second.varft_s1",
+      "b": "variant.second.varradialmy_s1_ft_second",
+      "all": 6.509397024275645,
+      "Car": 4.570990806945863,
+      "Pedestrian": 14.043715846994537,
+      "Cyclist": 9.025270758122744
+     },
+     {
+      "a": "variant.second.varft_s1",
+      "b": "pristine.second.rmaefull_s1_ft_second",
+      "all": 6.744322631166797,
+      "Car": 4.775280898876404,
+      "Pedestrian": 14.754098360655737,
+      "Cyclist": 8.12274368231047
+     },
+     {
+      "a": "variant.second.varft_s1",
+      "b": "variant.second.cw30_s1_ft_second",
+      "all": 6.607282693813625,
+      "Car": 4.685903983656792,
+      "Pedestrian": 14.863387978142075,
+      "Cyclist": 6.4981949458483745
+     },
+     {
+      "a": "variant.second.varft_s1",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 6.117854346123727,
+      "Car": 4.417773237997958,
+      "Pedestrian": 13.114754098360656,
+      "Cyclist": 7.039711191335741
+     },
+     {
+      "a": "variant.second.varsigft_s1",
+      "b": "variant.second.varradialmy_s1_ft_second",
+      "all": 6.019968676585748,
+      "Car": 4.136874361593463,
+      "Pedestrian": 13.224043715846994,
+      "Cyclist": 8.844765342960288
+     },
+     {
+      "a": "variant.second.varsigft_s1",
+      "b": "pristine.second.rmaefull_s1_ft_second",
+      "all": 6.470242756460454,
+      "Car": 4.570990806945863,
+      "Pedestrian": 14.262295081967213,
+      "Cyclist": 7.581227436823104
+     },
+     {
+      "a": "variant.second.varsigft_s1",
+      "b": "variant.second.cw30_s1_ft_second",
+      "all": 6.3332028191072824,
+      "Car": 4.251787538304392,
+      "Pedestrian": 15.683060109289618,
+      "Cyclist": 4.873646209386282
+     },
+     {
+      "a": "variant.second.varsigft_s1",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 6.3332028191072824,
+      "Car": 4.443309499489275,
+      "Pedestrian": 14.153005464480875,
+      "Cyclist": 7.2202166064981945
+     },
+     {
+      "a": "variant.second.varradialmy_s1_ft_second",
+      "b": "pristine.second.rmaefull_s1_ft_second",
+      "all": 6.656225528582615,
+      "Car": 4.724208375893769,
+      "Pedestrian": 14.371584699453551,
+      "Cyclist": 8.483754512635379
+     },
+     {
+      "a": "variant.second.varradialmy_s1_ft_second",
+      "b": "variant.second.cw30_s1_ft_second",
+      "all": 6.989036805011746,
+      "Car": 4.941266598569969,
+      "Pedestrian": 15.136612021857923,
+      "Cyclist": 9.025270758122744
+     },
+     {
+      "a": "variant.second.varradialmy_s1_ft_second",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 6.63664839467502,
+      "Car": 4.673135852911134,
+      "Pedestrian": 14.371584699453551,
+      "Cyclist": 8.844765342960288
+     },
+     {
+      "a": "pristine.second.rmaefull_s1_ft_second",
+      "b": "variant.second.cw30_s1_ft_second",
+      "all": 7.30227094753328,
+      "Car": 5.298774259448416,
+      "Pedestrian": 15.956284153005464,
+      "Cyclist": 7.039711191335741
+     },
+     {
+      "a": "pristine.second.rmaefull_s1_ft_second",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 7.184808144087705,
+      "Car": 5.286006128702758,
+      "Pedestrian": 15.519125683060109,
+      "Cyclist": 6.4981949458483745
+     },
+     {
+      "a": "variant.second.cw30_s1_ft_second",
+      "b": "variant.second.segft_cw30_s1_ft_second",
+      "all": 6.9694596711041505,
+      "Car": 5.068947906026558,
+      "Pedestrian": 15.300546448087433,
+      "Cyclist": 6.31768953068592
+     }
+    ],
+    "f1_thr": {
+     "sigreg.second.scratch_s1": {
+      "Car": 0.6382132768630981,
+      "Pedestrian": 0.48081180453300476,
+      "Cyclist": 0.6957590579986572
+     },
+     "pristine.second.theirenv_ft_s1": {
+      "Car": 0.6267924904823303,
+      "Pedestrian": 0.47610488533973694,
+      "Cyclist": 0.6418573260307312
+     },
+     "variant.second.varft_s1": {
+      "Car": 0.6461253762245178,
+      "Pedestrian": 0.48044466972351074,
+      "Cyclist": 0.6708041429519653
+     },
+     "variant.second.varsigft_s1": {
+      "Car": 0.628760039806366,
+      "Pedestrian": 0.4732418358325958,
+      "Cyclist": 0.6418099999427795
+     },
+     "variant.second.varradialmy_s1_ft_second": {
+      "Car": 0.6316725015640259,
+      "Pedestrian": 0.49264273047447205,
+      "Cyclist": 0.7205739617347717
+     },
+     "pristine.second.rmaefull_s1_ft_second": {
+      "Car": 0.6603517532348633,
+      "Pedestrian": 0.48025915026664734,
+      "Cyclist": 0.7029810547828674
+     },
+     "variant.second.cw30_s1_ft_second": {
+      "Car": 0.6233559250831604,
+      "Pedestrian": 0.5117408037185669,
+      "Cyclist": 0.6267991065979004
+     },
+     "variant.second.segft_cw30_s1_ft_second": {
+      "Car": 0.6181907057762146,
+      "Pedestrian": 0.4786476194858551,
+      "Cyclist": 0.6787987351417542
+     }
+    },
+    "summary_valthr": {
+     "all": {
+      "mean": 7.749398702315696,
+      "sd": 0.34909052115531275,
+      "min": 6.9596711041503525,
+      "max": 8.437744714173846
+     },
+     "Car": {
+      "mean": 6.064862104187947,
+      "sd": 0.38942217343200114,
+      "min": 5.247701736465781,
+      "max": 6.933094994892748
+     },
+     "Pedestrian": {
+      "mean": 15.382513661202186,
+      "sd": 0.6751003535865401,
+      "min": 14.043715846994537,
+      "max": 16.830601092896174
+     },
+     "Cyclist": {
+      "mean": 6.349922640536358,
+      "sd": 0.9321953077957639,
+      "min": 4.693140794223827,
+      "max": 8.12274368231047
+     }
+    }
+   },
+   "train_minus_val_all": -2.137887199990246
+  },
+  "set2": {
+   "members": [
+    "sigreg.second.scratch_s2",
+    "pristine.second.theirenv_ft_s2",
+    "variant.second.varft_s2",
+    "variant.second.varsigft_s2",
+    "variant.second.varradialmy_s2_ft_second",
+    "pristine.second.rmaefull_s2_ft_second",
+    "variant.second.cw30_s2_ft_second",
+    "variant.second.segft_cw30_s2_ft_second"
+   ],
+   "members_ap": {
+    "sigreg.second.scratch_s2": {
+     "val": {
+      "Car": 81.44902876508706,
+      "Pedestrian": 49.71689548959527,
+      "Cyclist": 67.55665935578907,
+      "mAP": 66.24086120349047
+     },
+     "train": {
+      "Car": 92.1117367200764,
+      "Pedestrian": 70.23676262249819,
+      "Cyclist": 85.29979167891145,
+      "mAP": 82.54943034049535
+     }
+    },
+    "pristine.second.theirenv_ft_s2": {
+     "val": {
+      "Car": 81.45922792832773,
+      "Pedestrian": 52.22222156293069,
+      "Cyclist": 67.07069202376033,
+      "mAP": 66.91738050500625
+     },
+     "train": {
+      "Car": 92.36253557207242,
+      "Pedestrian": 73.5180848251784,
+      "Cyclist": 87.34784173252532,
+      "mAP": 84.40948737659205
+     }
+    },
+    "variant.second.varft_s2": {
+     "val": {
+      "Car": 81.7691567660565,
+      "Pedestrian": 54.04262312135552,
+      "Cyclist": 66.37531275915289,
+      "mAP": 67.39569754885497
+     },
+     "train": {
+      "Car": 92.20461695924345,
+      "Pedestrian": 71.3701435689839,
+      "Cyclist": 84.64383703139156,
+      "mAP": 82.73953251987297
+     }
+    },
+    "variant.second.varsigft_s2": {
+     "val": {
+      "Car": 81.96449589203321,
+      "Pedestrian": 53.302546949535525,
+      "Cyclist": 65.18202981064675,
+      "mAP": 66.8163575507385
+     },
+     "train": {
+      "Car": 92.67773290262473,
+      "Pedestrian": 72.49708908442489,
+      "Cyclist": 88.57433087289112,
+      "mAP": 84.58305095331357
+     }
+    },
+    "variant.second.varradialmy_s2_ft_second": {
+     "val": {
+      "Car": 81.69863112857229,
+      "Pedestrian": 52.74932621369432,
+      "Cyclist": 66.20067201972442,
+      "mAP": 66.88287645399701
+     },
+     "train": {
+      "Car": 92.44285503391166,
+      "Pedestrian": 75.0704219266379,
+      "Cyclist": 87.65205694289762,
+      "mAP": 85.05511130114905
+     }
+    },
+    "pristine.second.rmaefull_s2_ft_second": {
+     "val": {
+      "Car": 81.81754411756404,
+      "Pedestrian": 50.12693574842585,
+      "Cyclist": 68.0995137896452,
+      "mAP": 66.68133121854503
+     },
+     "train": {
+      "Car": 92.70838622343199,
+      "Pedestrian": 72.3433563389974,
+      "Cyclist": 86.02577630497701,
+      "mAP": 83.69250628913547
+     }
+    },
+    "variant.second.cw30_s2_ft_second": {
+     "val": {
+      "Car": 81.37395422855003,
+      "Pedestrian": 51.982321702637236,
+      "Cyclist": 68.43950707337126,
+      "mAP": 67.2652610015195
+     },
+     "train": {
+      "Car": 92.1998232692672,
+      "Pedestrian": 69.73003929298156,
+      "Cyclist": 86.38116894127016,
+      "mAP": 82.7703438345063
+     }
+    },
+    "variant.second.segft_cw30_s2_ft_second": {
+     "val": {
+      "Car": 81.69075123524341,
+      "Pedestrian": 49.8603981817139,
+      "Cyclist": 63.99756574520901,
+      "mAP": 65.18290505405544
+     },
+     "train": {
+      "Car": 92.12656246540506,
+      "Pedestrian": 70.72804510327316,
+      "Cyclist": 84.69777157501174,
+      "mAP": 82.51745971456332
+     }
+    }
+   },
+   "val": {
+    "status": "done",
+    "summary": {
+     "all": {
+      "mean": 8.814469964415814,
+      "sd": 0.2936666736714227,
+      "min": 8.299694791769223,
+      "max": 9.392537166486168
+     },
+     "Car": {
+      "mean": 6.997260423092276,
+      "sd": 0.345624677130546,
+      "min": 6.3500127000254,
+      "max": 7.632715265430531
+     },
+     "Pedestrian": {
+      "mean": 15.754127988170541,
+      "sd": 0.7627977770969718,
+      "min": 14.548591144335827,
+      "max": 17.02127659574468
+     },
+     "Cyclist": {
+      "mean": 12.933298319327731,
+      "sd": 2.0966356635596606,
+      "min": 9.558823529411764,
+      "max": 19.669117647058822
+     }
+    },
+    "pairs": [
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "pristine.second.theirenv_ft_s2",
+      "all": 9.185783203701881,
+      "Car": 7.416814833629667,
+      "Pedestrian": 16.3887291546866,
+      "Cyclist": 11.76470588235294
+     },
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "variant.second.varft_s2",
+      "all": 8.417839913360243,
+      "Car": 6.769113538227077,
+      "Pedestrian": 14.606095457159288,
+      "Cyclist": 12.5
+     },
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "variant.second.varsigft_s2",
+      "all": 8.939647533720587,
+      "Car": 6.921513843027687,
+      "Pedestrian": 16.04370327774583,
+      "Cyclist": 15.441176470588236
+     },
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "variant.second.varradialmy_s2_ft_second",
+      "all": 8.860884119326574,
+      "Car": 7.1501143002286005,
+      "Pedestrian": 15.526164462334673,
+      "Cyclist": 12.316176470588236
+     },
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "pristine.second.rmaefull_s2_ft_second",
+      "all": 8.811656985330314,
+      "Car": 7.086614173228346,
+      "Pedestrian": 15.583668775158138,
+      "Cyclist": 12.132352941176471
+     },
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "variant.second.cw30_s2_ft_second",
+      "all": 8.535985034951265,
+      "Car": 6.9723139446278894,
+      "Pedestrian": 15.008625646923518,
+      "Cyclist": 10.477941176470589
+     },
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 8.939647533720587,
+      "Car": 7.404114808229617,
+      "Pedestrian": 14.548591144335827,
+      "Cyclist": 13.23529411764706
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s2",
+      "b": "variant.second.varft_s2",
+      "all": 8.703357290538545,
+      "Car": 6.896113792227585,
+      "Pedestrian": 16.61874640598045,
+      "Cyclist": 9.558823529411764
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s2",
+      "b": "variant.second.varsigft_s2",
+      "all": 8.713202717337797,
+      "Car": 6.66751333502667,
+      "Pedestrian": 16.33122484186314,
+      "Cyclist": 13.970588235294118
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s2",
+      "b": "variant.second.varradialmy_s2_ft_second",
+      "all": 8.476912474155755,
+      "Car": 6.464312928625857,
+      "Pedestrian": 16.04370327774583,
+      "Cyclist": 13.419117647058822
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s2",
+      "b": "pristine.second.rmaefull_s2_ft_second",
+      "all": 8.368612779363986,
+      "Car": 6.680213360426721,
+      "Pedestrian": 15.296147211040829,
+      "Cyclist": 10.661764705882353
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s2",
+      "b": "variant.second.cw30_s2_ft_second",
+      "all": 9.392537166486168,
+      "Car": 7.632715265430531,
+      "Pedestrian": 16.791259344450836,
+      "Cyclist": 11.213235294117647
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s2",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 9.067638082110859,
+      "Car": 7.175514351028702,
+      "Pedestrian": 17.02127659574468,
+      "Cyclist": 11.029411764705882
+     },
+     {
+      "a": "variant.second.varft_s2",
+      "b": "variant.second.varsigft_s2",
+      "all": 8.319385645367728,
+      "Car": 6.3500127000254,
+      "Pedestrian": 14.548591144335827,
+      "Cyclist": 16.911764705882355
+     },
+     {
+      "a": "variant.second.varft_s2",
+      "b": "variant.second.varradialmy_s2_ft_second",
+      "all": 8.299694791769223,
+      "Car": 6.375412750825501,
+      "Pedestrian": 15.756181713628523,
+      "Cyclist": 12.316176470588236
+     },
+     {
+      "a": "variant.second.varft_s2",
+      "b": "pristine.second.rmaefull_s2_ft_second",
+      "all": 8.56552131534902,
+      "Car": 6.743713487426975,
+      "Pedestrian": 16.04370327774583,
+      "Cyclist": 11.029411764705882
+     },
+     {
+      "a": "variant.second.varft_s2",
+      "b": "variant.second.cw30_s2_ft_second",
+      "all": 8.801811558531062,
+      "Car": 7.213614427228854,
+      "Pedestrian": 15.123634272570444,
+      "Cyclist": 11.580882352941178
+     },
+     {
+      "a": "variant.second.varft_s2",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 8.555675888549768,
+      "Car": 6.527813055626111,
+      "Pedestrian": 16.3887291546866,
+      "Cyclist": 12.867647058823529
+     },
+     {
+      "a": "variant.second.varsigft_s2",
+      "b": "variant.second.varradialmy_s2_ft_second",
+      "all": 8.860884119326574,
+      "Car": 6.781813563627128,
+      "Pedestrian": 14.893617021276595,
+      "Cyclist": 19.669117647058822
+     },
+     {
+      "a": "variant.second.varsigft_s2",
+      "b": "pristine.second.rmaefull_s2_ft_second",
+      "all": 8.870729546125824,
+      "Car": 6.81991363982728,
+      "Pedestrian": 16.446233467510062,
+      "Cyclist": 14.338235294117647
+     },
+     {
+      "a": "variant.second.varsigft_s2",
+      "b": "variant.second.cw30_s2_ft_second",
+      "all": 8.969183814118342,
+      "Car": 7.162814325628651,
+      "Pedestrian": 15.411155836687751,
+      "Cyclist": 14.522058823529413
+     },
+     {
+      "a": "variant.second.varsigft_s2",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 9.018410948114601,
+      "Car": 7.035814071628144,
+      "Pedestrian": 17.02127659574468,
+      "Cyclist": 12.132352941176471
+     },
+     {
+      "a": "variant.second.varradialmy_s2_ft_second",
+      "b": "pristine.second.rmaefull_s2_ft_second",
+      "all": 8.693511863739294,
+      "Car": 7.073914147828296,
+      "Pedestrian": 14.548591144335827,
+      "Cyclist": 13.419117647058822
+     },
+     {
+      "a": "variant.second.varradialmy_s2_ft_second",
+      "b": "variant.second.cw30_s2_ft_second",
+      "all": 9.107019789307866,
+      "Car": 7.340614681229363,
+      "Pedestrian": 15.928694652098907,
+      "Cyclist": 12.867647058823529
+     },
+     {
+      "a": "variant.second.varradialmy_s2_ft_second",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 9.235010337698139,
+      "Car": 7.213614427228854,
+      "Pedestrian": 16.503737780333523,
+      "Cyclist": 15.257352941176471
+     },
+     {
+      "a": "pristine.second.rmaefull_s2_ft_second",
+      "b": "variant.second.cw30_s2_ft_second",
+      "all": 9.136556069705621,
+      "Car": 7.378714757429515,
+      "Pedestrian": 15.986198964922368,
+      "Cyclist": 12.683823529411764
+     },
+     {
+      "a": "pristine.second.rmaefull_s2_ft_second",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 8.831347838928817,
+      "Car": 7.1501143002286005,
+      "Pedestrian": 15.526164462334673,
+      "Cyclist": 11.76470588235294
+     },
+     {
+      "a": "variant.second.cw30_s2_ft_second",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 9.126710642906371,
+      "Car": 7.518415036830074,
+      "Pedestrian": 15.181138585393905,
+      "Cyclist": 13.051470588235295
+     }
+    ],
+    "f1_thr": {
+     "sigreg.second.scratch_s2": {
+      "Car": 0.7408961057662964,
+      "Pedestrian": 0.5475316047668457,
+      "Cyclist": 0.5795513391494751
+     },
+     "pristine.second.theirenv_ft_s2": {
+      "Car": 0.7412800192832947,
+      "Pedestrian": 0.5364788770675659,
+      "Cyclist": 0.5436445474624634
+     },
+     "variant.second.varft_s2": {
+      "Car": 0.7287297248840332,
+      "Pedestrian": 0.5356562733650208,
+      "Cyclist": 0.5312268733978271
+     },
+     "variant.second.varsigft_s2": {
+      "Car": 0.7543637752532959,
+      "Pedestrian": 0.5439088940620422,
+      "Cyclist": 0.6065829992294312
+     },
+     "variant.second.varradialmy_s2_ft_second": {
+      "Car": 0.7241982221603394,
+      "Pedestrian": 0.5526915192604065,
+      "Cyclist": 0.5053885579109192
+     },
+     "pristine.second.rmaefull_s2_ft_second": {
+      "Car": 0.7368467450141907,
+      "Pedestrian": 0.5741027593612671,
+      "Cyclist": 0.5133631825447083
+     },
+     "variant.second.cw30_s2_ft_second": {
+      "Car": 0.744321346282959,
+      "Pedestrian": 0.5656906366348267,
+      "Cyclist": 0.5667976140975952
+     },
+     "variant.second.segft_cw30_s2_ft_second": {
+      "Car": 0.7236685156822205,
+      "Pedestrian": 0.5311192274093628,
+      "Cyclist": 0.5674117207527161
+     }
+    }
+   },
+   "train": {
+    "status": "done",
+    "summary": {
+     "all": {
+      "mean": 6.627908602751987,
+      "sd": 0.2557593141398553,
+      "min": 6.166797180892717,
+      "max": 7.2141738449491
+     },
+     "Car": {
+      "mean": 4.607471180504889,
+      "sd": 0.25578112070860887,
+      "min": 4.1496424923391215,
+      "max": 5.107252298263535
+     },
+     "Pedestrian": {
+      "mean": 14.898516783762688,
+      "sd": 0.7385798084327291,
+      "min": 12.896174863387976,
+      "max": 16.612021857923498
+     },
+     "Cyclist": {
+      "mean": 7.8713254254770515,
+      "sd": 0.8032574139209694,
+      "min": 6.4981949458483745,
+      "max": 9.747292418772563
+     }
+    },
+    "pairs": [
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "pristine.second.theirenv_ft_s2",
+      "all": 6.587705559906029,
+      "Car": 4.3794688457609805,
+      "Pedestrian": 15.737704918032788,
+      "Cyclist": 7.581227436823104
+     },
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "variant.second.varft_s2",
+      "all": 6.920516836335161,
+      "Car": 4.915730337078652,
+      "Pedestrian": 14.808743169398909,
+      "Cyclist": 9.2057761732852
+     },
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "variant.second.varsigft_s2",
+      "all": 6.597494126859828,
+      "Car": 4.443309499489275,
+      "Pedestrian": 14.863387978142075,
+      "Cyclist": 9.747292418772563
+     },
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "variant.second.varradialmy_s2_ft_second",
+      "all": 6.489819890368049,
+      "Car": 4.405005107252298,
+      "Pedestrian": 14.699453551912569,
+      "Cyclist": 8.844765342960288
+     },
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "pristine.second.rmaefull_s2_ft_second",
+      "all": 6.568128425998434,
+      "Car": 4.634831460674158,
+      "Pedestrian": 14.316939890710382,
+      "Cyclist": 8.303249097472925
+     },
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "variant.second.cw30_s2_ft_second",
+      "all": 6.3527799530148785,
+      "Car": 4.39223697650664,
+      "Pedestrian": 14.098360655737704,
+      "Cyclist": 8.483754512635379
+     },
+     {
+      "a": "sigreg.second.scratch_s2",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 7.047768206734534,
+      "Car": 5.107252298263535,
+      "Pedestrian": 14.863387978142075,
+      "Cyclist": 8.664259927797833
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s2",
+      "b": "variant.second.varft_s2",
+      "all": 6.812842599843383,
+      "Car": 4.902962206332993,
+      "Pedestrian": 14.699453551912569,
+      "Cyclist": 7.761732851985561
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s2",
+      "b": "variant.second.varsigft_s2",
+      "all": 6.431088488645262,
+      "Car": 4.5071501532175695,
+      "Pedestrian": 14.535519125683061,
+      "Cyclist": 6.859205776173286
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s2",
+      "b": "variant.second.varradialmy_s2_ft_second",
+      "all": 6.342991386061081,
+      "Car": 4.443309499489275,
+      "Pedestrian": 14.043715846994537,
+      "Cyclist": 7.761732851985561
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s2",
+      "b": "pristine.second.rmaefull_s2_ft_second",
+      "all": 6.577916992952232,
+      "Car": 4.366700715015321,
+      "Pedestrian": 15.956284153005464,
+      "Cyclist": 6.859205776173286
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s2",
+      "b": "variant.second.cw30_s2_ft_second",
+      "all": 6.617071260767424,
+      "Car": 4.405005107252298,
+      "Pedestrian": 15.846994535519126,
+      "Cyclist": 7.400722021660649
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s2",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 7.2141738449491,
+      "Car": 5.04341164453524,
+      "Pedestrian": 16.612021857923498,
+      "Cyclist": 6.859205776173286
+     },
+     {
+      "a": "variant.second.varft_s2",
+      "b": "variant.second.varsigft_s2",
+      "all": 6.568128425998434,
+      "Car": 4.634831460674158,
+      "Pedestrian": 14.59016393442623,
+      "Cyclist": 7.400722021660649
+     },
+     {
+      "a": "variant.second.varft_s2",
+      "b": "variant.second.varradialmy_s2_ft_second",
+      "all": 6.166797180892717,
+      "Car": 4.468845760980592,
+      "Pedestrian": 12.896174863387976,
+      "Cyclist": 7.9422382671480145
+     },
+     {
+      "a": "variant.second.varft_s2",
+      "b": "pristine.second.rmaefull_s2_ft_second",
+      "all": 6.734534064212999,
+      "Car": 4.724208375893769,
+      "Pedestrian": 15.136612021857923,
+      "Cyclist": 7.400722021660649
+     },
+     {
+      "a": "variant.second.varft_s2",
+      "b": "variant.second.cw30_s2_ft_second",
+      "all": 6.734534064212999,
+      "Car": 4.762512768130746,
+      "Pedestrian": 15.027322404371585,
+      "Cyclist": 7.2202166064981945
+     },
+     {
+      "a": "variant.second.varft_s2",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 6.646436961628817,
+      "Car": 4.6092951991828395,
+      "Pedestrian": 15.027322404371585,
+      "Cyclist": 7.761732851985561
+     },
+     {
+      "a": "variant.second.varsigft_s2",
+      "b": "variant.second.varradialmy_s2_ft_second",
+      "all": 6.254894283476899,
+      "Car": 4.251787538304392,
+      "Pedestrian": 14.043715846994537,
+      "Cyclist": 8.844765342960288
+     },
+     {
+      "a": "variant.second.varsigft_s2",
+      "b": "pristine.second.rmaefull_s2_ft_second",
+      "all": 6.489819890368049,
+      "Car": 4.583758937691522,
+      "Pedestrian": 14.316939890710382,
+      "Cyclist": 7.581227436823104
+     },
+     {
+      "a": "variant.second.varsigft_s2",
+      "b": "variant.second.cw30_s2_ft_second",
+      "all": 6.68559122944401,
+      "Car": 4.59652706843718,
+      "Pedestrian": 15.519125683060109,
+      "Cyclist": 7.039711191335741
+     },
+     {
+      "a": "variant.second.varsigft_s2",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 6.832419733750979,
+      "Car": 4.92849846782431,
+      "Pedestrian": 14.535519125683061,
+      "Cyclist": 8.303249097472925
+     },
+     {
+      "a": "variant.second.varradialmy_s2_ft_second",
+      "b": "pristine.second.rmaefull_s2_ft_second",
+      "all": 6.362568519968677,
+      "Car": 4.290091930541369,
+      "Pedestrian": 14.808743169398909,
+      "Cyclist": 7.761732851985561
+     },
+     {
+      "a": "variant.second.varradialmy_s2_ft_second",
+      "b": "variant.second.cw30_s2_ft_second",
+      "all": 6.303837118245889,
+      "Car": 4.1496424923391215,
+      "Pedestrian": 15.46448087431694,
+      "Cyclist": 6.4981949458483745
+     },
+     {
+      "a": "variant.second.varradialmy_s2_ft_second",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 6.881362568519969,
+      "Car": 4.71144024514811,
+      "Pedestrian": 15.573770491803279,
+      "Cyclist": 8.844765342960288
+     },
+     {
+      "a": "pristine.second.rmaefull_s2_ft_second",
+      "b": "variant.second.cw30_s2_ft_second",
+      "all": 6.519185591229444,
+      "Car": 4.481613891726251,
+      "Pedestrian": 14.754098360655737,
+      "Cyclist": 8.12274368231047
+     },
+     {
+      "a": "pristine.second.rmaefull_s2_ft_second",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 7.057556773688332,
+      "Car": 4.966802860061287,
+      "Pedestrian": 15.628415300546447,
+      "Cyclist": 8.303249097472925
+     },
+     {
+      "a": "variant.second.cw30_s2_ft_second",
+      "b": "variant.second.segft_cw30_s2_ft_second",
+      "all": 6.78347689898199,
+      "Car": 4.902962206332993,
+      "Pedestrian": 14.754098360655737,
+      "Cyclist": 7.039711191335741
+     }
+    ],
+    "f1_thr": {
+     "sigreg.second.scratch_s2": {
+      "Car": 0.6084104776382446,
+      "Pedestrian": 0.5047896504402161,
+      "Cyclist": 0.6721838712692261
+     },
+     "pristine.second.theirenv_ft_s2": {
+      "Car": 0.6252643465995789,
+      "Pedestrian": 0.4607992470264435,
+      "Cyclist": 0.6594669818878174
+     },
+     "variant.second.varft_s2": {
+      "Car": 0.6665838956832886,
+      "Pedestrian": 0.47608423233032227,
+      "Cyclist": 0.6327819228172302
+     },
+     "variant.second.varsigft_s2": {
+      "Car": 0.6507405042648315,
+      "Pedestrian": 0.4899316728115082,
+      "Cyclist": 0.6816017031669617
+     },
+     "variant.second.varradialmy_s2_ft_second": {
+      "Car": 0.6477254629135132,
+      "Pedestrian": 0.48738232254981995,
+      "Cyclist": 0.6772440671920776
+     },
+     "pristine.second.rmaefull_s2_ft_second": {
+      "Car": 0.6465969085693359,
+      "Pedestrian": 0.5058856010437012,
+      "Cyclist": 0.6691654920578003
+     },
+     "variant.second.cw30_s2_ft_second": {
+      "Car": 0.6296415328979492,
+      "Pedestrian": 0.4889608323574066,
+      "Cyclist": 0.6479273438453674
+     },
+     "variant.second.segft_cw30_s2_ft_second": {
+      "Car": 0.6475019454956055,
+      "Pedestrian": 0.5099144577980042,
+      "Cyclist": 0.5914734601974487
+     }
+    },
+    "summary_valthr": {
+     "all": {
+      "mean": 7.894129656561136,
+      "sd": 0.3225937727141703,
+      "min": 7.204385277995301,
+      "max": 8.41816758026625
+     },
+     "Car": {
+      "mean": 6.1314387859331685,
+      "sd": 0.3331217599299401,
+      "min": 5.515832482124617,
+      "max": 6.626659856996936
+     },
+     "Pedestrian": {
+      "mean": 15.80405932864949,
+      "sd": 0.8807892825372103,
+      "min": 14.207650273224044,
+      "max": 17.54098360655738
+     },
+     "Cyclist": {
+      "mean": 6.685146982980918,
+      "sd": 1.1754504410638715,
+      "min": 4.1516245487364625,
+      "max": 8.844765342960288
+     }
+    }
+   },
+   "train_minus_val_all": -2.186561361663827
+  },
+  "set3": {
+   "members": [
+    "sigreg.second.scratch_s3",
+    "pristine.second.theirenv_ft_s3",
+    "variant.second.varft_s3",
+    "variant.second.varsigft_s3",
+    "variant.second.varradialmy_s3_ft_second",
+    "pristine.second.rmaefull_s3_ft_second",
+    "variant.second.cw30_s3_ft_second",
+    "variant.second.segft_cw30_s3_ft_second"
+   ],
+   "members_ap": {
+    "sigreg.second.scratch_s3": {
+     "val": {
+      "Car": 81.56493565362217,
+      "Pedestrian": 49.513439629657206,
+      "Cyclist": 67.21456181068459,
+      "mAP": 66.09764569798799
+     },
+     "train": {
+      "Car": 92.31135794219064,
+      "Pedestrian": 70.03047642019877,
+      "Cyclist": 86.0036749215495,
+      "mAP": 82.78183642797964
+     }
+    },
+    "pristine.second.theirenv_ft_s3": {
+     "val": {
+      "Car": 81.78265502576399,
+      "Pedestrian": 51.83774199641738,
+      "Cyclist": 69.93618692929957,
+      "mAP": 67.85219465049364
+     },
+     "train": {
+      "Car": 92.26714396302818,
+      "Pedestrian": 70.50348658207328,
+      "Cyclist": 86.13018522849728,
+      "mAP": 82.96693859119958
+     }
+    },
+    "variant.second.varft_s3": {
+     "val": {
+      "Car": 81.51793042209003,
+      "Pedestrian": 50.733657502081186,
+      "Cyclist": 66.9620406748624,
+      "mAP": 66.40454286634453
+     },
+     "train": {
+      "Car": 92.48862589598585,
+      "Pedestrian": 72.11348446583983,
+      "Cyclist": 85.53320124406568,
+      "mAP": 83.37843720196379
+     }
+    },
+    "variant.second.varsigft_s3": {
+     "val": {
+      "Car": 81.73171322814198,
+      "Pedestrian": 51.84097997449928,
+      "Cyclist": 66.85749720165934,
+      "mAP": 66.81006346810021
+     },
+     "train": {
+      "Car": 92.45130570960754,
+      "Pedestrian": 71.67254562157675,
+      "Cyclist": 86.20731769616604,
+      "mAP": 83.44372300911677
+     }
+    },
+    "variant.second.varradialmy_s3_ft_second": {
+     "val": {
+      "Car": 81.14798303635904,
+      "Pedestrian": 52.41972428397468,
+      "Cyclist": 65.886391211354,
+      "mAP": 66.48469951056256
+     },
+     "train": {
+      "Car": 92.53961508649786,
+      "Pedestrian": 72.37127227720272,
+      "Cyclist": 85.96447126013712,
+      "mAP": 83.62511954127923
+     }
+    },
+    "pristine.second.rmaefull_s3_ft_second": {
+     "val": {
+      "Car": 81.83058055729347,
+      "Pedestrian": 48.7435214753147,
+      "Cyclist": 65.98547775398595,
+      "mAP": 65.5198599288647
+     },
+     "train": {
+      "Car": 92.67924911060477,
+      "Pedestrian": 71.62832787959756,
+      "Cyclist": 87.54973119302036,
+      "mAP": 83.95243606107424
+     }
+    },
+    "variant.second.cw30_s3_ft_second": {
+     "val": {
+      "Car": 81.46546861351297,
+      "Pedestrian": 50.3478015034159,
+      "Cyclist": 65.50793087189398,
+      "mAP": 65.77373366294096
+     },
+     "train": {
+      "Car": 92.54215089323004,
+      "Pedestrian": 69.89895351371148,
+      "Cyclist": 85.05030968567077,
+      "mAP": 82.49713803087076
+     }
+    },
+    "variant.second.segft_cw30_s3_ft_second": {
+     "val": {
+      "Car": 81.62176090006834,
+      "Pedestrian": 52.301339920497746,
+      "Cyclist": 67.86813497779877,
+      "mAP": 67.26374526612162
+     },
+     "train": {
+      "Car": 92.64769302262742,
+      "Pedestrian": 72.98828392880961,
+      "Cyclist": 86.95376880265952,
+      "mAP": 84.19658191803218
+     }
+    }
+   },
+   "val": {
+    "status": "done",
+    "summary": {
+     "all": {
+      "mean": 8.88584930871039,
+      "sd": 0.3236367505399324,
+      "min": 8.348921925765481,
+      "max": 9.756817958058482
+     },
+     "Car": {
+      "mean": 6.950542472513518,
+      "sd": 0.2815486786578443,
+      "min": 6.426212852425704,
+      "max": 7.6200152400304795
+     },
+     "Pedestrian": {
+      "mean": 16.3353322927791,
+      "sd": 0.7663932215634062,
+      "min": 14.491086831512364,
+      "max": 17.5963197239793
+     },
+     "Cyclist": {
+      "mean": 13.084296218487397,
+      "sd": 0.9519642385298617,
+      "min": 11.397058823529411,
+      "max": 15.625
+     }
+    },
+    "pairs": [
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "pristine.second.theirenv_ft_s3",
+      "all": 9.116865216107119,
+      "Car": 7.035814071628144,
+      "Pedestrian": 17.07878090856814,
+      "Cyclist": 13.786764705882353
+     },
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "variant.second.varft_s3",
+      "all": 8.693511863739294,
+      "Car": 7.023114046228092,
+      "Pedestrian": 15.123634272570444,
+      "Cyclist": 12.316176470588236
+     },
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "variant.second.varsigft_s3",
+      "all": 8.959338387319091,
+      "Car": 7.048514097028194,
+      "Pedestrian": 16.446233467510062,
+      "Cyclist": 12.683823529411764
+     },
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "variant.second.varradialmy_s3_ft_second",
+      "all": 8.62459387614453,
+      "Car": 6.629413258826518,
+      "Pedestrian": 16.216216216216218,
+      "Cyclist": 13.23529411764706
+     },
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "pristine.second.rmaefull_s3_ft_second",
+      "all": 8.447376193758,
+      "Car": 6.692913385826772,
+      "Pedestrian": 15.296147211040829,
+      "Cyclist": 11.948529411764707
+     },
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "variant.second.cw30_s3_ft_second",
+      "all": 8.555675888549768,
+      "Car": 6.642113284226568,
+      "Pedestrian": 15.986198964922368,
+      "Cyclist": 12.5
+     },
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 9.756817958058482,
+      "Car": 7.6200152400304795,
+      "Pedestrian": 17.5963197239793,
+      "Cyclist": 15.625
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s3",
+      "b": "variant.second.varft_s3",
+      "all": 9.205474057300384,
+      "Car": 7.251714503429006,
+      "Pedestrian": 17.25129384703853,
+      "Cyclist": 11.76470588235294
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s3",
+      "b": "variant.second.varsigft_s3",
+      "all": 8.56552131534902,
+      "Car": 6.718313436626873,
+      "Pedestrian": 15.813686026451984,
+      "Cyclist": 12.132352941176471
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s3",
+      "b": "variant.second.varradialmy_s3_ft_second",
+      "all": 9.018410948114601,
+      "Car": 7.1120142240284485,
+      "Pedestrian": 16.3887291546866,
+      "Cyclist": 13.051470588235295
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s3",
+      "b": "pristine.second.rmaefull_s3_ft_second",
+      "all": 8.50644875455351,
+      "Car": 6.642113284226568,
+      "Pedestrian": 15.813686026451984,
+      "Cyclist": 12.132352941176471
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s3",
+      "b": "variant.second.cw30_s3_ft_second",
+      "all": 8.791966131731812,
+      "Car": 6.896113792227585,
+      "Pedestrian": 15.468660149511212,
+      "Cyclist": 14.88970588235294
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s3",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 9.166092350103378,
+      "Car": 7.1120142240284485,
+      "Pedestrian": 17.07878090856814,
+      "Cyclist": 13.602941176470587
+     },
+     {
+      "a": "variant.second.varft_s3",
+      "b": "variant.second.varsigft_s3",
+      "all": 9.126710642906371,
+      "Car": 7.086614173228346,
+      "Pedestrian": 17.30879815986199,
+      "Cyclist": 12.5
+     },
+     {
+      "a": "variant.second.varft_s3",
+      "b": "variant.second.varradialmy_s3_ft_second",
+      "all": 9.008565521315349,
+      "Car": 6.946913893827787,
+      "Pedestrian": 16.96377228292122,
+      "Cyclist": 13.419117647058822
+     },
+     {
+      "a": "variant.second.varft_s3",
+      "b": "pristine.second.rmaefull_s3_ft_second",
+      "all": 9.008565521315349,
+      "Car": 7.213614427228854,
+      "Pedestrian": 15.813686026451984,
+      "Cyclist": 13.23529411764706
+     },
+     {
+      "a": "variant.second.varft_s3",
+      "b": "variant.second.cw30_s3_ft_second",
+      "all": 8.585212168947525,
+      "Car": 6.578613157226315,
+      "Pedestrian": 15.813686026451984,
+      "Cyclist": 14.522058823529413
+     },
+     {
+      "a": "variant.second.varft_s3",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 9.116865216107119,
+      "Car": 7.1501143002286005,
+      "Pedestrian": 16.503737780333523,
+      "Cyclist": 13.970588235294118
+     },
+     {
+      "a": "variant.second.varsigft_s3",
+      "b": "variant.second.varradialmy_s3_ft_second",
+      "all": 8.782120704932558,
+      "Car": 6.66751333502667,
+      "Pedestrian": 16.90626797009776,
+      "Cyclist": 13.419117647058822
+     },
+     {
+      "a": "variant.second.varsigft_s3",
+      "b": "pristine.second.rmaefull_s3_ft_second",
+      "all": 8.998720094516097,
+      "Car": 6.959613919227839,
+      "Pedestrian": 17.02127659574468,
+      "Cyclist": 12.867647058823529
+     },
+     {
+      "a": "variant.second.varsigft_s3",
+      "b": "variant.second.cw30_s3_ft_second",
+      "all": 8.39814905976174,
+      "Car": 6.426212852425704,
+      "Pedestrian": 15.871190339275445,
+      "Cyclist": 13.051470588235295
+     },
+     {
+      "a": "variant.second.varsigft_s3",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 9.087328935709364,
+      "Car": 7.353314706629413,
+      "Pedestrian": 16.216216216216218,
+      "Cyclist": 11.397058823529411
+     },
+     {
+      "a": "variant.second.varradialmy_s3_ft_second",
+      "b": "pristine.second.rmaefull_s3_ft_second",
+      "all": 8.348921925765481,
+      "Car": 6.718313436626873,
+      "Pedestrian": 14.491086831512364,
+      "Cyclist": 12.316176470588236
+     },
+     {
+      "a": "variant.second.varradialmy_s3_ft_second",
+      "b": "variant.second.cw30_s3_ft_second",
+      "all": 8.7328935709363,
+      "Car": 6.845313690627382,
+      "Pedestrian": 15.871190339275445,
+      "Cyclist": 13.23529411764706
+     },
+     {
+      "a": "variant.second.varradialmy_s3_ft_second",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 9.225164910898888,
+      "Car": 7.239014478028956,
+      "Pedestrian": 17.136285221391603,
+      "Cyclist": 12.683823529411764
+     },
+     {
+      "a": "pristine.second.rmaefull_s3_ft_second",
+      "b": "variant.second.cw30_s3_ft_second",
+      "all": 8.67382101014079,
+      "Car": 6.680213360426721,
+      "Pedestrian": 16.446233467510062,
+      "Cyclist": 12.683823529411764
+     },
+     {
+      "a": "pristine.second.rmaefull_s3_ft_second",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 9.107019789307866,
+      "Car": 7.251714503429006,
+      "Pedestrian": 16.10120759056929,
+      "Cyclist": 13.602941176470587
+     },
+     {
+      "a": "variant.second.cw30_s3_ft_second",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 9.195628630501131,
+      "Car": 7.073914147828296,
+      "Pedestrian": 17.36630247268545,
+      "Cyclist": 13.786764705882353
+     }
+    ],
+    "f1_thr": {
+     "sigreg.second.scratch_s3": {
+      "Car": 0.7129743099212646,
+      "Pedestrian": 0.5596503019332886,
+      "Cyclist": 0.5658714175224304
+     },
+     "pristine.second.theirenv_ft_s3": {
+      "Car": 0.7507501244544983,
+      "Pedestrian": 0.5485538840293884,
+      "Cyclist": 0.586530327796936
+     },
+     "variant.second.varft_s3": {
+      "Car": 0.7405539751052856,
+      "Pedestrian": 0.5483598113059998,
+      "Cyclist": 0.5473186373710632
+     },
+     "variant.second.varsigft_s3": {
+      "Car": 0.7439877986907959,
+      "Pedestrian": 0.5265438556671143,
+      "Cyclist": 0.5686483979225159
+     },
+     "variant.second.varradialmy_s3_ft_second": {
+      "Car": 0.7096711993217468,
+      "Pedestrian": 0.5718862414360046,
+      "Cyclist": 0.559840977191925
+     },
+     "pristine.second.rmaefull_s3_ft_second": {
+      "Car": 0.7393835186958313,
+      "Pedestrian": 0.5670849680900574,
+      "Cyclist": 0.5834190249443054
+     },
+     "variant.second.cw30_s3_ft_second": {
+      "Car": 0.7235397100448608,
+      "Pedestrian": 0.5566778779029846,
+      "Cyclist": 0.5943758487701416
+     },
+     "variant.second.segft_cw30_s3_ft_second": {
+      "Car": 0.7546421885490417,
+      "Pedestrian": 0.5078915953636169,
+      "Cyclist": 0.5693356990814209
+     }
+    }
+   },
+   "train": {
+    "status": "done",
+    "summary": {
+     "all": {
+      "mean": 6.58735596822911,
+      "sd": 0.27161494368643935,
+      "min": 6.049334377447142,
+      "max": 7.292482380579483
+     },
+     "Car": {
+      "mean": 4.669031810885744,
+      "sd": 0.22956489338013367,
+      "min": 4.239019407558733,
+      "max": 5.222165474974464
+     },
+     "Pedestrian": {
+      "mean": 14.365729898516785,
+      "sd": 0.6698110797460373,
+      "min": 13.333333333333334,
+      "max": 15.46448087431694
+     },
+     "Cyclist": {
+      "mean": 8.01315110881898,
+      "sd": 1.3661814603907914,
+      "min": 5.595667870036101,
+      "max": 10.830324909747292
+     }
+    },
+    "pairs": [
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "pristine.second.theirenv_ft_s3",
+      "all": 6.861785434612373,
+      "Car": 4.864657814096017,
+      "Pedestrian": 15.136612021857923,
+      "Cyclist": 7.761732851985561
+     },
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "variant.second.varft_s3",
+      "all": 6.3527799530148785,
+      "Car": 4.532686414708886,
+      "Pedestrian": 13.60655737704918,
+      "Cyclist": 8.12274368231047
+     },
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "variant.second.varsigft_s3",
+      "all": 6.313625685199686,
+      "Car": 4.5071501532175695,
+      "Pedestrian": 13.661202185792352,
+      "Cyclist": 7.581227436823104
+     },
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "variant.second.varradialmy_s3_ft_second",
+      "all": 6.78347689898199,
+      "Car": 4.8391215526046985,
+      "Pedestrian": 14.699453551912569,
+      "Cyclist": 8.12274368231047
+     },
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "pristine.second.rmaefull_s3_ft_second",
+      "all": 6.362568519968677,
+      "Car": 4.239019407558733,
+      "Pedestrian": 15.081967213114755,
+      "Cyclist": 7.581227436823104
+     },
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "variant.second.cw30_s3_ft_second",
+      "all": 6.382145653876273,
+      "Car": 4.570990806945863,
+      "Pedestrian": 13.387978142076504,
+      "Cyclist": 8.844765342960288
+     },
+     {
+      "a": "sigreg.second.scratch_s3",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 6.7638997650743935,
+      "Car": 4.81358529111338,
+      "Pedestrian": 14.262295081967213,
+      "Cyclist": 9.566787003610107
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s3",
+      "b": "variant.second.varft_s3",
+      "all": 6.558339859044636,
+      "Car": 4.775280898876404,
+      "Pedestrian": 13.989071038251366,
+      "Cyclist": 7.2202166064981945
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s3",
+      "b": "variant.second.varsigft_s3",
+      "all": 6.362568519968677,
+      "Car": 4.570990806945863,
+      "Pedestrian": 13.715846994535518,
+      "Cyclist": 7.400722021660649
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s3",
+      "b": "variant.second.varradialmy_s3_ft_second",
+      "all": 6.734534064212999,
+      "Car": 4.724208375893769,
+      "Pedestrian": 14.6448087431694,
+      "Cyclist": 9.025270758122744
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s3",
+      "b": "pristine.second.rmaefull_s3_ft_second",
+      "all": 6.587705559906029,
+      "Car": 4.532686414708886,
+      "Pedestrian": 15.46448087431694,
+      "Cyclist": 6.31768953068592
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s3",
+      "b": "variant.second.cw30_s3_ft_second",
+      "all": 7.292482380579483,
+      "Car": 5.222165474974464,
+      "Pedestrian": 15.191256830601093,
+      "Cyclist": 10.469314079422382
+     },
+     {
+      "a": "pristine.second.theirenv_ft_s3",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 6.851996867658575,
+      "Car": 4.954034729315628,
+      "Pedestrian": 14.863387978142075,
+      "Cyclist": 7.2202166064981945
+     },
+     {
+      "a": "variant.second.varft_s3",
+      "b": "variant.second.varsigft_s3",
+      "all": 6.049334377447142,
+      "Car": 4.290091930541369,
+      "Pedestrian": 13.715846994535518,
+      "Cyclist": 5.595667870036101
+     },
+     {
+      "a": "variant.second.varft_s3",
+      "b": "variant.second.varradialmy_s3_ft_second",
+      "all": 6.714956930305403,
+      "Car": 4.775280898876404,
+      "Pedestrian": 14.754098360655737,
+      "Cyclist": 7.581227436823104
+     },
+     {
+      "a": "variant.second.varft_s3",
+      "b": "pristine.second.rmaefull_s3_ft_second",
+      "all": 6.509397024275645,
+      "Car": 4.532686414708886,
+      "Pedestrian": 14.808743169398909,
+      "Cyclist": 7.039711191335741
+     },
+     {
+      "a": "variant.second.varft_s3",
+      "b": "variant.second.cw30_s3_ft_second",
+      "all": 6.450665622552858,
+      "Car": 4.634831460674158,
+      "Pedestrian": 13.879781420765028,
+      "Cyclist": 7.581227436823104
+     },
+     {
+      "a": "variant.second.varft_s3",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 6.440877055599061,
+      "Car": 4.647599591419816,
+      "Pedestrian": 13.333333333333334,
+      "Cyclist": 9.025270758122744
+     },
+     {
+      "a": "variant.second.varsigft_s3",
+      "b": "variant.second.varradialmy_s3_ft_second",
+      "all": 6.440877055599061,
+      "Car": 4.570990806945863,
+      "Pedestrian": 14.153005464480875,
+      "Cyclist": 7.400722021660649
+     },
+     {
+      "a": "variant.second.varsigft_s3",
+      "b": "pristine.second.rmaefull_s3_ft_second",
+      "all": 6.176585747846515,
+      "Car": 4.405005107252298,
+      "Pedestrian": 13.879781420765028,
+      "Cyclist": 5.776173285198556
+     },
+     {
+      "a": "variant.second.varsigft_s3",
+      "b": "variant.second.cw30_s3_ft_second",
+      "all": 6.431088488645262,
+      "Car": 4.71144024514811,
+      "Pedestrian": 13.387978142076504,
+      "Cyclist": 7.761732851985561
+     },
+     {
+      "a": "variant.second.varsigft_s3",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 6.342991386061081,
+      "Car": 4.468845760980592,
+      "Pedestrian": 13.825136612021858,
+      "Cyclist": 8.12274368231047
+     },
+     {
+      "a": "variant.second.varradialmy_s3_ft_second",
+      "b": "pristine.second.rmaefull_s3_ft_second",
+      "all": 6.744322631166797,
+      "Car": 4.583758937691522,
+      "Pedestrian": 15.136612021857923,
+      "Cyclist": 9.566787003610107
+     },
+     {
+      "a": "variant.second.varradialmy_s3_ft_second",
+      "b": "variant.second.cw30_s3_ft_second",
+      "all": 6.842208300704778,
+      "Car": 5.068947906026558,
+      "Pedestrian": 14.6448087431694,
+      "Cyclist": 6.137184115523466
+     },
+     {
+      "a": "variant.second.varradialmy_s3_ft_second",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 6.989036805011746,
+      "Car": 4.8518896833503575,
+      "Pedestrian": 15.191256830601093,
+      "Cyclist": 10.108303249097473
+     },
+     {
+      "a": "pristine.second.rmaefull_s3_ft_second",
+      "b": "variant.second.cw30_s3_ft_second",
+      "all": 6.53876272513704,
+      "Car": 4.417773237997958,
+      "Pedestrian": 14.699453551912569,
+      "Cyclist": 9.566787003610107
+     },
+     {
+      "a": "pristine.second.rmaefull_s3_ft_second",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 6.666014095536413,
+      "Car": 4.634831460674158,
+      "Pedestrian": 15.245901639344261,
+      "Cyclist": 7.039711191335741
+     },
+     {
+      "a": "variant.second.cw30_s3_ft_second",
+      "b": "variant.second.segft_cw30_s3_ft_second",
+      "all": 6.900939702427565,
+      "Car": 4.992339121552605,
+      "Pedestrian": 13.879781420765028,
+      "Cyclist": 10.830324909747292
+     }
+    ],
+    "f1_thr": {
+     "sigreg.second.scratch_s3": {
+      "Car": 0.6328073143959045,
+      "Pedestrian": 0.4717864394187927,
+      "Cyclist": 0.6883598566055298
+     },
+     "pristine.second.theirenv_ft_s3": {
+      "Car": 0.6499994993209839,
+      "Pedestrian": 0.48307716846466064,
+      "Cyclist": 0.6400019526481628
+     },
+     "variant.second.varft_s3": {
+      "Car": 0.6405909061431885,
+      "Pedestrian": 0.4895837903022766,
+      "Cyclist": 0.6536943316459656
+     },
+     "variant.second.varsigft_s3": {
+      "Car": 0.6370341181755066,
+      "Pedestrian": 0.4778394401073456,
+      "Cyclist": 0.6573939323425293
+     },
+     "variant.second.varradialmy_s3_ft_second": {
+      "Car": 0.6500277519226074,
+      "Pedestrian": 0.5034822821617126,
+      "Cyclist": 0.7039273381233215
+     },
+     "pristine.second.rmaefull_s3_ft_second": {
+      "Car": 0.6389557123184204,
+      "Pedestrian": 0.49332454800605774,
+      "Cyclist": 0.62049400806427
+     },
+     "variant.second.cw30_s3_ft_second": {
+      "Car": 0.6450026631355286,
+      "Pedestrian": 0.47244635224342346,
+      "Cyclist": 0.6922391057014465
+     },
+     "variant.second.segft_cw30_s3_ft_second": {
+      "Car": 0.6455802917480469,
+      "Pedestrian": 0.469391793012619,
+      "Cyclist": 0.6048296689987183
+     }
+    },
+    "summary_valthr": {
+     "all": {
+      "mean": 7.757788902561809,
+      "sd": 0.29507332379546086,
+      "min": 7.243539545810493,
+      "max": 8.437744714173846
+     },
+     "Car": {
+      "mean": 5.9376368014008465,
+      "sd": 0.2674765016302849,
+      "min": 5.349846782431053,
+      "max": 6.447906026557712
+     },
+     "Pedestrian": {
+      "mean": 16.075331772053083,
+      "sd": 0.776656284456488,
+      "min": 14.59016393442623,
+      "max": 17.48633879781421
+     },
+     "Cyclist": {
+      "mean": 6.014698298091801,
+      "sd": 0.6462694612573111,
+      "min": 4.873646209386282,
+      "max": 7.400722021660649
+     }
+    }
+   },
+   "train_minus_val_all": -2.2984933404812793
+  }
+ }
+}

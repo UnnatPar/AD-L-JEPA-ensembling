@@ -1,0 +1,95 @@
+/mnt/sda1/up2093/adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py:10: NumbaDeprecationWarning: The 'nopython' keyword argument was not supplied to the 'numba.jit' decorator. The implicit default value for this argument is currently False, but it will be changed to True in Numba 0.59.0. See https://numba.readthedocs.io/en/stable/reference/deprecation.html#deprecation-of-object-mode-fall-back-behaviour-when-using-jit for details.
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+specs 108
+/mnt/sda1/up2093/adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py:10: NumbaDeprecationWarning: The 'nopython' keyword argument was not supplied to the 'numba.jit' decorator. The implicit default value for this argument is currently False, but it will be changed to True in Numba 0.59.0. See https://numba.readthedocs.io/en/stable/reference/deprecation.html#deprecation-of-object-mode-fall-back-behaviour-when-using-jit for details.
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/core/typed_passes.py:334: NumbaPerformanceWarning: 
+The keyword argument 'parallel=True' was specified but no transformation for parallel execution was possible.
+
+To find out why, try turning on parallel diagnostics, see https://numba.readthedocs.io/en/stable/user/parallel.html#diagnostics for help.
+
+File "../adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py", line 122:
+@numba.jit(nopython=True, parallel=True)
+def d3_box_overlap_kernel(boxes, qboxes, rinc, criterion=-1):
+^
+
+  warnings.warn(errors.NumbaPerformanceWarning(msg,
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 39 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 36 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 39 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 18 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 15 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 18 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 15 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 120 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 112 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/core/typed_passes.py:334: NumbaPerformanceWarning: 
+The keyword argument 'parallel=True' was specified but no transformation for parallel execution was possible.
+
+To find out why, try turning on parallel diagnostics, see https://numba.readthedocs.io/en/stable/user/parallel.html#diagnostics for help.
+
+File "../adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py", line 122:
+@numba.jit(nopython=True, parallel=True)
+def d3_box_overlap_kernel(boxes, qboxes, rinc, criterion=-1):
+^
+
+  warnings.warn(errors.NumbaPerformanceWarning(msg,
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 120 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 15 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 120 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 15 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 18 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py:10: NumbaDeprecationWarning: The 'nopython' keyword argument was not supplied to the 'numba.jit' decorator. The implicit default value for this argument is currently False, but it will be changed to True in Numba 0.59.0. See https://numba.readthedocs.io/en/stable/reference/deprecation.html#deprecation-of-object-mode-fall-back-behaviour-when-using-jit for details.
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/core/typed_passes.py:334: NumbaPerformanceWarning: 
+The keyword argument 'parallel=True' was specified but no transformation for parallel execution was possible.
+
+To find out why, try turning on parallel diagnostics, see https://numba.readthedocs.io/en/stable/user/parallel.html#diagnostics for help.
+
+File "../adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py", line 122:
+@numba.jit(nopython=True, parallel=True)
+def d3_box_overlap_kernel(boxes, qboxes, rinc, criterion=-1):
+^
+
+  warnings.warn(errors.NumbaPerformanceWarning(msg,
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 36 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 36 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 18 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 15 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 18 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 120 will likely result in GPU under-utilscratch|s1-8     K8 69.95 (Car 83.94 Ped 56.36 Cyc 69.56) members 65.70 gain +4.25
+scratch|s9-16    K8 70.89 (Car 83.85 Ped 56.38 Cyc 72.43) members 66.02 gain +4.87
+scratch|s17-24   K8 70.49 (Car 83.48 Ped 56.72 Cyc 71.28) members 66.08 gain +4.42
+also|s1-8        K8 70.18 (Car 83.09 Ped 55.95 Cyc 71.51) members 66.34 gain +3.84
+also|s9-16       K8 70.59 (Car 83.01 Ped 56.85 Cyc 71.92) members 66.30 gain +4.30
+also|s17-24      K8 70.61 (Car 82.64 Ped 56.41 Cyc 72.79) members 66.40 gain +4.21
+occmae|s1-8      K8 71.05 (Car 83.77 Ped 56.25 Cyc 73.13) members 66.24 gain +4.81
+occmae|s9-16     K8 70.64 (Car 83.74 Ped 56.28 Cyc 71.90) members 66.39 gain +4.25
+occmae|s17-24    K8 71.13 (Car 83.76 Ped 57.12 Cyc 72.51) members 66.17 gain +4.95
+adljepa|s1-8     K8 70.97 (Car 83.99 Ped 57.20 Cyc 71.72) members 66.81 gain +4.16
+adljepa|s9-16    K8 70.88 (Car 83.72 Ped 57.59 Cyc 71.32) members 66.54 gain +4.34
+adljepa|s17-24   K8 71.25 (Car 83.99 Ped 57.67 Cyc 72.08) members 66.72 gain +4.52
+scratch  ensembles [69.95 70.89 70.49] mean 70.44 sd 0.47
+also     ensembles [70.18 70.59 70.61] mean 70.46 sd 0.24
+occmae   ensembles [71.05 70.64 71.13] mean 70.94 sd 0.26
+adljepa  ensembles [70.97 70.88 71.25] mean 71.03 sd 0.19
+pooled ensemble sd 0.310 (df 8); sd of difference of two independent 8-seed ensembles 0.439 (df 8)

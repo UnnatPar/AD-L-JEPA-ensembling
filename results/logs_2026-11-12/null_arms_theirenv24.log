@@ -1,0 +1,15 @@
+full-val mAP: {'pristine.second.theirenv_ft_s1': 67.11, 'pristine.second.theirenv_ft_s2': 66.92, 'pristine.second.theirenv_ft_s3': 67.85, 'pristine.second.theirenv_ft_s4': 66.0, 'pristine.second.theirenv_ft_s5': 66.95, 'pristine.second.theirenv_ft_s6': 67.12, 'pristine.second.theirenv_ft_s7': 66.21, 'pristine.second.theirenv_ft_s8': 66.33, 'pristine.second.theirenv_ft_s9': 66.94, 'pristine.second.theirenv_ft_s10': 65.92, 'pristine.second.theirenv_ft_s11': 66.64, 'pristine.second.theirenv_ft_s12': 67.58, 'pristine.second.theirenv_ft_s13': 67.0, 'pristine.second.theirenv_ft_s14': 66.07, 'pristine.second.theirenv_ft_s15': 66.61, 'pristine.second.theirenv_ft_s16': 65.55, 'pristine.second.theirenv_ft_s17': 66.6, 'pristine.second.theirenv_ft_s18': 66.79, 'pristine.second.theirenv_ft_s19': 66.77, 'pristine.second.theirenv_ft_s20': 66.43, 'pristine.second.theirenv_ft_s21': 65.4, 'pristine.second.theirenv_ft_s22': 66.8, 'pristine.second.theirenv_ft_s23': 67.39, 'pristine.second.theirenv_ft_s24': 67.62}
+n=1  seed-split sd of diff 0.88 | drive-bootstrap sd (fixed split) 0.81 | combined sd 1.26
+n=2  seed-split sd of diff 0.61 | drive-bootstrap sd (fixed split) 0.57 | combined sd 0.88
+n=3  seed-split sd of diff 0.50 | drive-bootstrap sd (fixed split) 0.46 | combined sd 0.72
+n=4  seed-split sd of diff 0.44 | drive-bootstrap sd (fixed split) 0.41 | combined sd 0.63
+n=5  seed-split sd of diff 0.39 | drive-bootstrap sd (fixed split) 0.36 | combined sd 0.57
+n=6  seed-split sd of diff 0.35 | drive-bootstrap sd (fixed split) 0.33 | combined sd 0.51
+n=7  seed-split sd of diff 0.33 | drive-bootstrap sd (fixed split) 0.31 | combined sd 0.48
+n=8  seed-split sd of diff 0.29 | drive-bootstrap sd (fixed split) 0.29 | combined sd 0.44
+n=9  seed-split sd of diff 0.29 | drive-bootstrap sd (fixed split) 0.27 | combined sd 0.42
+n=10  seed-split sd of diff 0.30 | drive-bootstrap sd (fixed split) 0.25 | combined sd 0.41
+n=11  seed-split sd of diff 0.26 | drive-bootstrap sd (fixed split) 0.24 | combined sd 0.38
+n=12  seed-split sd of diff 0.27 | drive-bootstrap sd (fixed split) 0.23 | combined sd 0.37
+/mnt/sda1/up2093/adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py:10: NumbaDeprecationWarning: The 'nopython' keyword argument was not supplied to the 'numba.jit' decorator. The implicit default value for this argument is currently False, but it will be changed to True in Numba 0.59.0. See https://numba.readthedocs.io/en/stable/reference/deprecation.html#deprecation-of-object-mode-fall-back-behaviour-when-using-jit for details.
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):

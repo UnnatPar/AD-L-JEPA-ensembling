@@ -1,0 +1,12 @@
+scratch  n24 65.93 ± 0.66 best 67.22 min 64.97 | C/P/Y 81.58/50.37/65.84 | b3 66.52 reach adl 0.60 orig 0.99
+also     n24 66.35 ± 0.59 best 67.34 min 64.55 | C/P/Y 81.49/50.31/67.24 | b3 66.81 reach adl 0.72 orig 0.00
+occmae   n24 66.27 ± 0.59 best 67.26 min 65.13 | C/P/Y 81.54/50.51/66.75 | b3 66.78 reach adl 0.44 orig 0.00
+adljepa  n24 66.69 ± 0.63 best 67.85 min 65.40 | C/P/Y 81.67/51.40/67.01 | b3 67.22 reach adl 0.00 orig 0.00
+ANOVA F 6.18 seed sd 0.62 method sd 0.29 ICC 0.18 | pooled per-class seed sd {'car': 0.23, 'ped': 1.07, 'cyc': 1.41}
+vs scratch also     +0.42 p 0.0256 holm 0.0513 per-class {'car': -0.09, 'ped': -0.06, 'cyc': 1.4}
+vs scratch occmae   +0.34 p 0.0661 holm 0.0661 per-class {'car': -0.04, 'ped': 0.14, 'cyc': 0.91}
+vs scratch adljepa  +0.76 p 0.0002 holm 0.0006 per-class {'car': 0.09, 'ped': 1.03, 'cyc': 1.16}
+pair adljepa-also     +0.34 p 0.0554 holm 0.1108
+pair adljepa-occmae   +0.42 p 0.0200 holm 0.0600
+pair also-occmae      +0.08 p 0.6504 holm 0.6504
+uv run --with numpy python stats_n.py pc_all.txt 24   1.29s user 0.05s system 91% cpu 1.453 total

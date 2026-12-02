@@ -1,0 +1,70 @@
+/mnt/sda1/up2093/adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py:10: NumbaDeprecationWarning: The 'nopython' keyword argument was not supplied to the 'numba.jit' decorator. The implicit default value for this argument is currently False, but it will be changed to True in Numba 0.59.0. See https://numba.readthedocs.io/en/stable/reference/deprecation.html#deprecation-of-object-mode-fall-back-behaviour-when-using-jit for details.
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+/mnt/sda1/up2093/adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py:10: NumbaDeprecationWarning: The 'nopython' keyword argument was not supplied to the 'numba.jit' decorator. The implicit default value for this argument is currently False, but it will be changed to True in Numba 0.59.0. See https://numba.readthedocs.io/en/stable/reference/deprecation.html#deprecation-of-object-mode-fall-back-behaviour-when-using-jit for details.
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/core/typed_passes.py:334: NumbaPerformanceWarning: 
+The keyword argument 'parallel=True' was specified but no transformation for parallel execution was possible.
+
+To find out why, try turning on parallel diagnostics, see https://numba.readthedocs.io/en/stable/user/parallel.html#diagnostics for help.
+
+File "../adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py", line 122:
+@numba.jit(nopython=True, parallel=True)
+def d3_box_overlap_kernel(boxes, qboxes, rinc, criterion=-1):
+^
+
+  warnings.warn(errors.NumbaPerformanceWarning(msg,
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 42 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 42 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 39 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 21 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 27 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 24 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 30 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 36 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 48 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 51 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/minicondaE1. random 8-recipe ensembles (n=60): mean 71.18 sd 0.37 min 70.29 max 71.93 | paper 8-family: 71.39 / 71.48 / 71.72 -> percentile of 71.39: 72, of 70.97 (8 theirenv seeds): 27
+    leave out sigreg.second.scratch_s1                      71.25
+    leave out pristine.second.theirenv_ft_s1                71.04
+    leave out variant.second.varft_s1                       71.28
+    leave out variant.second.varsigft_s1                    71.55
+    leave out variant.second.varradialmy_s1_ft_second       71.32
+    leave out pristine.second.rmaefull_s1_ft_second         71.30
+    leave out variant.second.cw30_s1_ft_second              71.27
+    leave out variant.second.segft_cw30_s1_ft_second        71.13
+E1b. theirenv_ft, all 28 subsets of K=2: mean 69.03 sd 0.52 min 68.02 max 69.97
+E1b. theirenv_ft, all 70 subsets of K=4: mean 70.43 sd 0.30 min 69.69 max 71.01
+E1b. theirenv_ft, all 1 subsets of K=8: mean 70.97 sd 0.00 min 70.97 max 70.97
+     (8 families seed 1/2/3: 71.39 / 71.48 / 71.72)
+
+E2. coin model, tau fitted at K=8: 0.380
+    K= 1  recall obs 75.03%  pred 75.03% | per-object corr 1.000 | fused mAP 66.30
+    K= 2  recall obs 76.61%  pred 79.41% | per-object corr 0.970 | fused mAP 69.04
+    K= 3  recall obs 76.82%  pred 75.33% | per-object corr 0.976 | fused mAP 69.82
+    K= 4  recall obs 77.50%  pred 77.69% | per-object corr 0.979 | fused mAP 70.48
+    K= 6  recall obs 77.55%  pred 77.03% | per-object corr 0.980 | fused mAP 70.84
+    K= 8  recall obs 77.75%  pred 76.69% | per-object corr 0.976 | fused mAP 71.39
+    K=12  recall obs 77.92%  pred 77.97% | per-object corr 0.977 | fused mAP 71.59
+    K=16  recall obs 77.58%  pred 77.39% | per-object corr 0.977 | fused mAP 71.68
+    K=24  recall obs 78.31%  pred 77.63% | per-object corr 0.969 | fused mAP 71.67
+
+K-curve: A 71.94 B 5.73 R2 0.995 | fit without K=1: A 72.01 B 6.14 R2 0.986 -> K=1 predicted 65.88 (observed 66.30)
+    K= 1 mean 66.30 sd 0.72 recall obs 75.03%
+    K= 2 mean 69.04 sd 0.29 recall obs 76.61%
+    K= 3 mean 69.82 sd 0.62 recall obs 76.82%
+    K= 4 mean 70.48 sd 0.61 recall obs 77.50%
+    K= 6 mean 70.84 sd 0.50 recall obs 77.55%
+    K= 8 mean 71.39 sd 0.19 recall obs 77.75%
+    K=12 mean 71.59 sd 0.39 recall obs 77.92%
+    K=16 mean 71.68 sd 0.23 recall obs 77.58%
+    K=24 mean 71.67 sd 0.36 recall obs 78.31%

@@ -1,0 +1,62 @@
+detectors: healthy SECOND 105, frozen-encoder SECOND 5, PV-RCNN 12; objects 10157
+Rasch fit on healthy SECOND: mean log-lik per cell -0.1402
+
+T1 held-out calibration (coin p from half A -> find rate in half B, 20 random splits)
+   p in [0.0, 0.1): predicted 0.016  observed 0.021  (objects 1576)
+   p in [0.1, 0.2): predicted 0.152  observed 0.158  (objects 271)
+   p in [0.2, 0.3): predicted 0.249  observed 0.254  (objects 218)
+   p in [0.3, 0.4): predicted 0.345  observed 0.350  (objects 202)
+   p in [0.4, 0.5): predicted 0.442  observed 0.444  (objects 191)
+   p in [0.5, 0.6): predicted 0.550  observed 0.556  (objects 253)
+   p in [0.6, 0.7): predicted 0.654  observed 0.648  (objects 228)
+   p in [0.7, 0.8): predicted 0.752  observed 0.750  (objects 248)
+   p in [0.8, 0.9): predicted 0.851  observed 0.849  (objects 376)
+   p in [0.9, 1.0): predicted 0.993  observed 0.992  (objects 6589)
+   max |obs - pred| = 0.006
+
+T2 pairwise disagreement: observed vs coin-model prediction (objects, all classes)
+   same recipe (seed twins)           pairs  129 | observed   880  predicted   927 | ratio 0.950 (5-95%: 0.897-1.018) | gross flips  880  net  64
+   different recipes                  pairs 5331 | observed   904  predicted   929 | ratio 0.973 (5-95%: 0.916-1.037) | gross flips  904  net  77
+   frozen encoder vs full fine-tune   pairs  525 | observed  3003  predicted  2761 | ratio 1.178 (5-95%: 1.004-1.331) | gross flips 3003  net 2485
+   PV-RCNN vs SECOND                  pairs 1260 | observed  1263  predicted   924 | ratio 1.368 (5-95%: 1.299-1.433) | gross flips 1263  net 169
+   PV-RCNN vs PV-RCNN                 pairs   66 | observed   808  predicted   899 | ratio 0.899 (5-95%: 0.847-0.953) | gross flips  808  net  93
+
+T3 recipe structure: mean ratio(same recipe) - mean ratio(different recipe) = -0.0235 over 129 twin pairs; permutation null -0.0000 +/- 0.0040; one-sided p = 0.000
+
+T4 recall by distance: spread across healthy SECOND detectors (observed sd) vs independent coin flips (simulated sd)
+   Car         0-10 m  n  561 | healthy recall 0.919, sd 0.0066 | model-simulated sd 0.0052 | pure coin (same p for all) sd 0.0045 | frozen 0.737 | PV 0.921
+   Car        10-20 m  n 2314 | healthy recall 0.948, sd 0.0033 | model-simulated sd 0.0033 | pure coin (same p for all) sd 0.0023 | frozen 0.731 | PV 0.962
+   Car        20-30 m  n 2039 | healthy recall 0.878, sd 0.0056 | model-simulated sd 0.0058 | pure coin (same p for all) sd 0.0037 | frozen 0.634 | PV 0.913
+   Car        30-40 m  n 1783 | healthy recall 0.730, sd 0.0105 | model-simulated sd 0.0096 | pure coin (same p for all) sd 0.0054 | frozen 0.412 | PV 0.748
+   Car        40-50 m  n 1116 | healthy recall 0.438, sd 0.0220 | model-simulated sd 0.0145 | pure coin (same p for all) sd 0.0083 | frozen 0.182 | PV 0.372
+   Car        50-60 m  n   59 | healthy recall 0.214, sd 0.0350 | model-simulated sd 0.0303 | pure coin (same p for all) sd 0.0288 | frozen 0.085 | PV 0.133
+   Pedestrian  0-10 m  n  535 | healthy recall 0.697, sd 0.0226 | model-simulated sd 0.0153 | pure coin (same p for all) sd 0.0113 | frozen 0.474 | PV 0.768
+   Pedestrian 10-20 m  n  710 | healthy recall 0.554, sd 0.0268 | model-simulated sd 0.0175 | pure coin (same p for all) sd 0.0112 | frozen 0.295 | PV 0.548
+   Pedestrian 20-30 m  n  348 | healthy recall 0.465, sd 0.0293 | model-simulated sd 0.0203 | pure coin (same p for all) sd 0.0157 | frozen 0.276 | PV 0.563
+   Pedestrian 30-40 m  n   91 | healthy recall 0.287, sd 0.0402 | model-simulated sd 0.0327 | pure coin (same p for all) sd 0.0300 | frozen 0.182 | PV 0.339
+   Pedestrian 40-50 m  n   44 | healthy recall 0.053, sd 0.0268 | model-simulated sd 0.0278 | pure coin (same p for all) sd 0.0258 | frozen 0.032 | PV 0.066
+   Cyclist     0-10 m  n   50 | healthy recall 0.893, sd 0.0335 | model-simulated sd 0.0296 | pure coin (same p for all) sd 0.0287 | frozen 0.600 | PV 0.930
+   Cyclist    10-20 m  n  133 | healthy recall 0.899, sd 0.0210 | model-simulated sd 0.0170 | pure coin (same p for all) sd 0.0157 | frozen 0.632 | PV 0.947
+   Cyclist    20-30 m  n  165 | healthy recall 0.569, sd 0.0249 | model-simulated sd 0.0181 | pure coin (same p for all) sd 0.0165 | frozen 0.328 | PV 0.638
+   Cyclist    30-40 m  n  114 | healthy recall 0.648, sd 0.0568 | model-simulated sd 0.0357 | pure coin (same p for all) sd 0.0309 | frozen 0.318 | PV 0.725
+   Cyclist    40-50 m  n   68 | healthy recall 0.396, sd 0.0621 | model-simulated sd 0.0395 | pure coin (same p for all) sd 0.0366 | frozen 0.129 | PV 0.401
+
+T4b extra spread by distance: is a detector's residual recall (observed - model) shared by its seed twins?
+   Car         0-10 m: residual sd 0.0064 | between-recipe F 0.62, permutation p 0.921
+   Car        10-20 m: residual sd 0.0029 | between-recipe F 0.97, permutation p 0.526
+   Car        20-30 m: residual sd 0.0053 | between-recipe F 0.82, permutation p 0.715
+   Car        30-40 m: residual sd 0.0076 | between-recipe F 0.85, permutation p 0.651
+   Car        40-50 m: residual sd 0.0166 | between-recipe F 1.02, permutation p 0.460
+   Car        50-60 m: residual sd 0.0327 | between-recipe F 1.47, permutation p 0.099
+   Pedestrian  0-10 m: residual sd 0.0182 | between-recipe F 1.06, permutation p 0.409
+   Pedestrian 10-20 m: residual sd 0.0218 | between-recipe F 1.19, permutation p 0.277
+   Pedestrian 20-30 m: residual sd 0.0257 | between-recipe F 0.84, permutation p 0.690
+   Pedestrian 30-40 m: residual sd 0.0385 | between-recipe F 0.81, permutation p 0.712
+   Pedestrian 40-50 m: residual sd 0.0260 | between-recipe F 1.23, permutation p 0.254
+   Cyclist     0-10 m: residual sd 0.0336 | between-recipe F 1.73, permutation p 0.041
+   Cyclist    10-20 m: residual sd 0.0202 | between-recipe F 0.98, permutation p 0.511
+   Cyclist    20-30 m: residual sd 0.0258 | between-recipe F 1.01, permutation p 0.460
+   Cyclist    30-40 m: residual sd 0.0552 | between-recipe F 1.12, permutation p 0.338
+   Cyclist    40-50 m: residual sd 0.0605 | between-recipe F 0.96, permutation p 0.526
+
+saved /mnt/sda1/up2093/deep/proof.json

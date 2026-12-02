@@ -1,0 +1,476 @@
+{
+ "note": "Union-vs-fusion test for the paper's Eq. (union) (queued 2026-11-28; see q48_union.md).",
+ "nboot": 1000,
+ "groups": {
+  "scratch": [
+   "q48.scratch_te_s1",
+   "q48.scratch_te_s2",
+   "q48.scratch_te_s3",
+   "q48.scratch_te_s4",
+   "q48.scratch_te_s5",
+   "q48.scratch_te_s6",
+   "q48.scratch_te_s7",
+   "q48.scratch_te_s8"
+  ],
+  "also": [
+   "q48.also_te_s1",
+   "q48.also_te_s2",
+   "q48.also_te_s3",
+   "q48.also_te_s4",
+   "q48.also_te_s5",
+   "q48.also_te_s6",
+   "q48.also_te_s7",
+   "q48.also_te_s8"
+  ],
+  "occmae": [
+   "q48.occmae_te_s1",
+   "q48.occmae_te_s2",
+   "q48.occmae_te_s3",
+   "q48.occmae_te_s4",
+   "q48.occmae_te_s5",
+   "q48.occmae_te_s6",
+   "q48.occmae_te_s7",
+   "q48.occmae_te_s8"
+  ],
+  "adljepa": [
+   "pristine.second.theirenv_ft_s1",
+   "pristine.second.theirenv_ft_s2",
+   "pristine.second.theirenv_ft_s3",
+   "pristine.second.theirenv_ft_s4",
+   "pristine.second.theirenv_ft_s5",
+   "pristine.second.theirenv_ft_s6",
+   "pristine.second.theirenv_ft_s7",
+   "pristine.second.theirenv_ft_s8"
+  ],
+  "adljepa_s9-16": [
+   "pristine.second.theirenv_ft_s9",
+   "pristine.second.theirenv_ft_s10",
+   "pristine.second.theirenv_ft_s11",
+   "pristine.second.theirenv_ft_s12",
+   "pristine.second.theirenv_ft_s13",
+   "pristine.second.theirenv_ft_s14",
+   "pristine.second.theirenv_ft_s15",
+   "pristine.second.theirenv_ft_s16"
+  ],
+  "adljepa_s17-24": [
+   "pristine.second.theirenv_ft_s17",
+   "pristine.second.theirenv_ft_s18",
+   "pristine.second.theirenv_ft_s19",
+   "pristine.second.theirenv_ft_s20",
+   "pristine.second.theirenv_ft_s21",
+   "pristine.second.theirenv_ft_s22",
+   "pristine.second.theirenv_ft_s23",
+   "pristine.second.theirenv_ft_s24"
+  ]
+ },
+ "results": {
+  "scratch": {
+   "fused_mAP": 69.95193308728177,
+   "all": {
+    "objects": 10157,
+    "single": 0.748092448557645,
+    "union": 0.8482819730235306,
+    "fused": 0.7818253421285812,
+    "realized": 0.33669082422306773,
+    "fused_not_union": 3,
+    "union_not_fused": 678,
+    "realized_ci95": [
+     0.3119301492322001,
+     0.3611056074871868
+    ]
+   },
+   "contested": {
+    "objects": 2681,
+    "single": 0.5372528907124208,
+    "union": 0.8922044013427826,
+    "fused": 0.6613204028347631,
+    "realized": 0.3495336923683172,
+    "fused_not_union": 2,
+    "union_not_fused": 621,
+    "realized_ci95": [
+     0.32452589461060244,
+     0.3762921687198796
+    ]
+   },
+   "contested_Car": {
+    "objects": 1660,
+    "single": 0.5844879518072289,
+    "union": 0.9186746987951807,
+    "fused": 0.6993975903614458,
+    "realized": 0.3438485804416404,
+    "fused_not_union": 1,
+    "union_not_fused": 365,
+    "realized_ci95": [
+     0.31307420494699667,
+     0.3774026196426565
+    ]
+   },
+   "contested_Pedestrian": {
+    "objects": 832,
+    "single": 0.44666466346153844,
+    "union": 0.8317307692307693,
+    "fused": 0.5817307692307693,
+    "realized": 0.3507608271556771,
+    "fused_not_union": 1,
+    "union_not_fused": 209,
+    "realized_ci95": [
+     0.30704135641876745,
+     0.39567965418540807
+    ]
+   },
+   "contested_Cyclist": {
+    "objects": 189,
+    "single": 0.5211640211640212,
+    "union": 0.9259259259259259,
+    "fused": 0.6772486772486772,
+    "realized": 0.38562091503267965,
+    "fused_not_union": 0,
+    "union_not_fused": 47,
+    "realized_ci95": [
+     0.2994350282485876,
+     0.47507422227959206
+    ]
+   }
+  },
+  "also": {
+   "fused_mAP": 70.18349859886807,
+   "all": {
+    "objects": 10157,
+    "single": 0.7497661711135177,
+    "union": 0.847986610219553,
+    "fused": 0.769223195825539,
+    "realized": 0.1980954767572985,
+    "fused_not_union": 9,
+    "union_not_fused": 809,
+    "realized_ci95": [
+     0.1746146313167062,
+     0.22285760639684865
+    ]
+   },
+   "contested": {
+    "objects": 2681,
+    "single": 0.5442931741887356,
+    "union": 0.8925773964938456,
+    "fused": 0.6143230138008205,
+    "realized": 0.20107095046854065,
+    "fused_not_union": 7,
+    "union_not_fused": 753,
+    "realized_ci95": [
+     0.1745400261760655,
+     0.22743630812634777
+    ]
+   },
+   "contested_Car": {
+    "objects": 1660,
+    "single": 0.5631777108433735,
+    "union": 0.8939759036144578,
+    "fused": 0.5963855421686747,
+    "realized": 0.10038697928522633,
+    "fused_not_union": 0,
+    "union_not_fused": 494,
+    "realized_ci95": [
+     0.069508119109806,
+     0.13082680347728176
+    ]
+   },
+   "contested_Pedestrian": {
+    "objects": 832,
+    "single": 0.5022536057692307,
+    "union": 0.8894230769230769,
+    "fused": 0.609375,
+    "realized": 0.2766783081102058,
+    "fused_not_union": 3,
+    "union_not_fused": 236,
+    "realized_ci95": [
+     0.22937368565728516,
+     0.3251621202918512
+    ]
+   },
+   "contested_Cyclist": {
+    "objects": 189,
+    "single": 0.5634920634920635,
+    "union": 0.8941798941798942,
+    "fused": 0.7936507936507936,
+    "realized": 0.6959999999999998,
+    "fused_not_union": 4,
+    "union_not_fused": 23,
+    "realized_ci95": [
+     0.5936184410069761,
+     0.8048780487804879
+    ]
+   }
+  },
+  "occmae": {
+   "fused_mAP": 71.04995728442805,
+   "all": {
+    "objects": 10157,
+    "single": 0.7513783597518953,
+    "union": 0.8507433297233435,
+    "fused": 0.7787732598208132,
+    "realized": 0.2756997770621748,
+    "fused_not_union": 5,
+    "union_not_fused": 736,
+    "realized_ci95": [
+     0.249334923410002,
+     0.3001643165018622
+    ]
+   },
+   "contested": {
+    "objects": 2681,
+    "single": 0.5504009697873927,
+    "union": 0.9022752704214845,
+    "fused": 0.6508765386049982,
+    "realized": 0.2855439247383068,
+    "fused_not_union": 4,
+    "union_not_fused": 678,
+    "realized_ci95": [
+     0.25824644691222653,
+     0.3122360668519398
+    ]
+   },
+   "contested_Car": {
+    "objects": 1660,
+    "single": 0.574472891566265,
+    "union": 0.9024096385542169,
+    "fused": 0.6403614457831325,
+    "realized": 0.200918484500574,
+    "fused_not_union": 0,
+    "union_not_fused": 435,
+    "realized_ci95": [
+     0.17070490744087222,
+     0.23279737853349897
+    ]
+   },
+   "contested_Pedestrian": {
+    "objects": 832,
+    "single": 0.5006009615384616,
+    "union": 0.8942307692307693,
+    "fused": 0.6526442307692307,
+    "realized": 0.3862595419847326,
+    "fused_not_union": 4,
+    "union_not_fused": 205,
+    "realized_ci95": [
+     0.33622237741213,
+     0.43726643614297317
+    ]
+   },
+   "contested_Cyclist": {
+    "objects": 189,
+    "single": 0.5582010582010583,
+    "union": 0.9365079365079365,
+    "fused": 0.7354497354497355,
+    "realized": 0.4685314685314685,
+    "fused_not_union": 0,
+    "union_not_fused": 38,
+    "realized_ci95": [
+     0.3877525825144871,
+     0.5619911225943224
+    ]
+   }
+  },
+  "adljepa": {
+   "fused_mAP": 70.96726526873731,
+   "all": {
+    "objects": 10157,
+    "single": 0.7526213448853007,
+    "union": 0.8492665157034558,
+    "fused": 0.7753273604410751,
+    "realized": 0.2349420603590982,
+    "fused_not_union": 2,
+    "union_not_fused": 753,
+    "realized_ci95": [
+     0.2107684622829155,
+     0.2611265337561545
+    ]
+   },
+   "contested": {
+    "objects": 2681,
+    "single": 0.5548302872062664,
+    "union": 0.9004102946661693,
+    "fused": 0.6385676986199179,
+    "realized": 0.24230976794387463,
+    "fused_not_union": 2,
+    "union_not_fused": 704,
+    "realized_ci95": [
+     0.2189240109505889,
+     0.26808558939309757
+    ]
+   },
+   "contested_Car": {
+    "objects": 1660,
+    "single": 0.5756777108433735,
+    "union": 0.9108433734939759,
+    "fused": 0.6590361445783133,
+    "realized": 0.24870815547068081,
+    "fused_not_union": 1,
+    "union_not_fused": 419,
+    "realized_ci95": [
+     0.21595328614179765,
+     0.28152529247130664
+    ]
+   },
+   "contested_Pedestrian": {
+    "objects": 832,
+    "single": 0.51171875,
+    "union": 0.8834134615384616,
+    "fused": 0.5853365384615384,
+    "realized": 0.1980598221503637,
+    "fused_not_union": 0,
+    "union_not_fused": 248,
+    "realized_ci95": [
+     0.15318960600460835,
+     0.2435304091710518
+    ]
+   },
+   "contested_Cyclist": {
+    "objects": 189,
+    "single": 0.5615079365079365,
+    "union": 0.8835978835978836,
+    "fused": 0.6931216931216931,
+    "realized": 0.4086242299794662,
+    "fused_not_union": 1,
+    "union_not_fused": 37,
+    "realized_ci95": [
+     0.3134191008149434,
+     0.5108181929033044
+    ]
+   }
+  },
+  "adljepa_s9-16": {
+   "fused_mAP": 70.87509316984364,
+   "all": {
+    "objects": 10157,
+    "single": 0.7506276459584523,
+    "union": 0.8501526041153884,
+    "fused": 0.783302156148469,
+    "realized": 0.3283046865339427,
+    "fused_not_union": 7,
+    "union_not_fused": 686,
+    "realized_ci95": [
+     0.30282033994223523,
+     0.3541046411569587
+    ]
+   },
+   "contested": {
+    "objects": 2681,
+    "single": 0.5488623647892578,
+    "union": 0.886609474076837,
+    "fused": 0.6665423349496457,
+    "realized": 0.3484262838210933,
+    "fused_not_union": 6,
+    "union_not_fused": 596,
+    "realized_ci95": [
+     0.3223452572475956,
+     0.3755024510167491
+    ]
+   },
+   "contested_Car": {
+    "objects": 1660,
+    "single": 0.5755271084337349,
+    "union": 0.8993975903614457,
+    "fused": 0.6771084337349398,
+    "realized": 0.31364798883980494,
+    "fused_not_union": 1,
+    "union_not_fused": 370,
+    "realized_ci95": [
+     0.2802863330612133,
+     0.3470011071890554
+    ]
+   },
+   "contested_Pedestrian": {
+    "objects": 832,
+    "single": 0.4911358173076923,
+    "union": 0.8581730769230769,
+    "fused": 0.6478365384615384,
+    "realized": 0.4269340974212035,
+    "fused_not_union": 5,
+    "union_not_fused": 180,
+    "realized_ci95": [
+     0.3776168211143186,
+     0.47839394821064873
+    ]
+   },
+   "contested_Cyclist": {
+    "objects": 189,
+    "single": 0.5687830687830688,
+    "union": 0.8994708994708994,
+    "fused": 0.656084656084656,
+    "realized": 0.2639999999999998,
+    "fused_not_union": 0,
+    "union_not_fused": 46,
+    "realized_ci95": [
+     0.16564417177914123,
+     0.3725769311283231
+    ]
+   }
+  },
+  "adljepa_s17-24": {
+   "fused_mAP": 71.24594784458498,
+   "all": {
+    "objects": 10157,
+    "single": 0.7520552328443438,
+    "union": 0.8497587870434183,
+    "fused": 0.7834990646844541,
+    "realized": 0.3218289457110465,
+    "fused_not_union": 7,
+    "union_not_fused": 680,
+    "realized_ci95": [
+     0.2961821876189349,
+     0.3477360994625345
+    ]
+   },
+   "contested": {
+    "objects": 2681,
+    "single": 0.5539910481163745,
+    "union": 0.886609474076837,
+    "fused": 0.6687803058560239,
+    "realized": 0.3451079338379592,
+    "fused_not_union": 7,
+    "union_not_fused": 591,
+    "realized_ci95": [
+     0.31956401743845403,
+     0.37139341815833643
+    ]
+   },
+   "contested_Car": {
+    "objects": 1660,
+    "single": 0.5779367469879518,
+    "union": 0.8909638554216868,
+    "fused": 0.6771084337349398,
+    "realized": 0.31681501082511426,
+    "fused_not_union": 2,
+    "union_not_fused": 357,
+    "realized_ci95": [
+     0.28365869249921016,
+     0.35006658033018784
+    ]
+   },
+   "contested_Pedestrian": {
+    "objects": 832,
+    "single": 0.5073617788461539,
+    "union": 0.8762019230769231,
+    "fused": 0.6514423076923077,
+    "realized": 0.3906313645621181,
+    "fused_not_union": 5,
+    "union_not_fused": 192,
+    "realized_ci95": [
+     0.3446213733555352,
+     0.44089652935686907
+    ]
+   },
+   "contested_Cyclist": {
+    "objects": 189,
+    "single": 0.548941798941799,
+    "union": 0.8941798941798942,
+    "fused": 0.671957671957672,
+    "realized": 0.3563218390804598,
+    "fused_not_union": 0,
+    "union_not_fused": 42,
+    "realized_ci95": [
+     0.24181879648411098,
+     0.45981496459077187
+    ]
+   }
+  }
+ }
+}

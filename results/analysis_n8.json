@@ -1,0 +1,380 @@
+{
+ "A": {
+  "Car": 7874,
+  "Pedestrian": 1739,
+  "Cyclist": 544
+ },
+ "B": {
+  "grid_sd_map": 0.60414746262467,
+  "grid_sd": [
+   0.31426670596337375,
+   0.8240010190708718,
+   2.0416074827393134
+  ],
+  "boot": {
+   "drive": {
+    "single_sd_map": 4.727627282880531,
+    "single_sd": [
+     3.8769684917800777,
+     6.7537719446011835,
+     8.782929715100206
+    ],
+    "pairs": {
+     "seed pair (same SSL, other FT seed)": {
+      "obs": [
+       -0.3688266382150829,
+       -0.48481723288273315,
+       3.641186911978238
+      ],
+      "sd_map": 0.7977516095797933,
+      "sd": [
+       0.6479821412396958,
+       0.8933111746481435,
+       1.946554505276614
+      ]
+     },
+     "seed pair (other SSL seed)": {
+      "obs": [
+       0.6075056161321157,
+       0.1688750539510977,
+       3.805422321336664
+      ],
+      "sd_map": 0.5114802783460082,
+      "sd": [
+       0.6526405768770644,
+       1.0077796439636688,
+       1.6040009164814433
+      ]
+     },
+     "pretrained vs scratch": {
+      "obs": [
+       -0.32151158239150845,
+       -0.5910213734323335,
+       2.038748975015352
+      ],
+      "sd_map": 0.6059679633906652,
+      "sd": [
+       0.7007097274560329,
+       1.3428421998806916,
+       0.9985726284114822
+      ]
+     },
+     "pretrained vs collapsed SSL": {
+      "obs": [
+       0.28158062147261376,
+       1.0321566387243308,
+       1.0832656552601776
+      ],
+      "sd_map": 0.4994611750891553,
+      "sd": [
+       0.536803678424969,
+       1.0465970082181109,
+       1.0972625520374708
+      ]
+     }
+    }
+   },
+   "frame": {
+    "single_sd_map": 0.9724153022737644,
+    "single_sd": [
+     0.4766795148163274,
+     1.616541296599113,
+     2.2855116448523973
+    ],
+    "pairs": {
+     "seed pair (same SSL, other FT seed)": {
+      "obs": [
+       -0.3688266382150829,
+       -0.48481723288273315,
+       3.641186911978238
+      ],
+      "sd_map": 0.584674341267294,
+      "sd": [
+       0.332431337027694,
+       0.9707964605233327,
+       1.421865704789459
+      ]
+     },
+     "seed pair (other SSL seed)": {
+      "obs": [
+       0.6075056161321157,
+       0.1688750539510977,
+       3.805422321336664
+      ],
+      "sd_map": 0.5962966803412193,
+      "sd": [
+       0.31346683137545217,
+       0.8943253117357669,
+       1.472079584527851
+      ]
+     },
+     "pretrained vs scratch": {
+      "obs": [
+       -0.32151158239150845,
+       -0.5910213734323335,
+       2.038748975015352
+      ],
+      "sd_map": 0.6005793562237993,
+      "sd": [
+       0.3090119344543781,
+       1.1106356254966823,
+       1.2418065810892875
+      ]
+     },
+     "pretrained vs collapsed SSL": {
+      "obs": [
+       0.28158062147261376,
+       1.0321566387243308,
+       1.0832656552601776
+      ],
+      "sd_map": 0.6201845349273539,
+      "sd": [
+       0.41250541710733235,
+       1.0086895378960994,
+       1.431295923122001
+      ]
+     }
+    }
+   }
+  }
+ },
+ "C": {
+  "Car": {
+   "n": 7874,
+   "hist": [
+    868,
+    121,
+    85,
+    90,
+    61,
+    53,
+    90,
+    56,
+    53,
+    63,
+    72,
+    66,
+    73,
+    98,
+    83,
+    109,
+    166,
+    198,
+    396,
+    5073
+   ],
+   "pools": {
+    "never (<5%)": 0.11023622047244094,
+    "contested": 0.24549149098298195,
+    "always (>95%)": 0.6442722885445771
+   },
+   "mean_recall": 0.7794757725437781,
+   "union_recall": 0.9264668529337059,
+   "contested_miss_localisation": 0.4898825944697504,
+   "contested_miss_nodet": 0.056508628985693206
+  },
+  "Pedestrian": {
+   "n": 1739,
+   "hist": [
+    385,
+    67,
+    62,
+    49,
+    40,
+    51,
+    48,
+    30,
+    38,
+    27,
+    29,
+    44,
+    35,
+    46,
+    30,
+    50,
+    45,
+    70,
+    123,
+    470
+   ],
+   "pools": {
+    "never (<5%)": 0.2213916043703278,
+    "contested": 0.5083381253594019,
+    "always (>95%)": 0.2702702702702703
+   },
+   "mean_recall": 0.5330761457594756,
+   "union_recall": 0.8723404255319149,
+   "contested_miss_localisation": 0.35894039735099337,
+   "contested_miss_nodet": 0.09682816312303939
+  },
+  "Cyclist": {
+   "n": 544,
+   "hist": [
+    95,
+    13,
+    11,
+    9,
+    8,
+    14,
+    10,
+    9,
+    6,
+    6,
+    9,
+    12,
+    12,
+    14,
+    8,
+    11,
+    16,
+    19,
+    36,
+    226
+   ],
+   "pools": {
+    "never (<5%)": 0.17463235294117646,
+    "contested": 0.4099264705882353,
+    "always (>95%)": 0.41544117647058826
+   },
+   "mean_recall": 0.6397772701313535,
+   "union_recall": 0.8602941176470589,
+   "contested_miss_localisation": 0.19659947057625737,
+   "contested_miss_nodet": 0.1101608633679495
+  }
+ },
+ "D": {
+  "same SSL ckpt, other FT seed": {
+   "disagree": 0.08618686620064979,
+   "n_obj": 875.4
+  },
+  "other SSL seed, same FT seed": {
+   "disagree": 0.08726329953070133,
+   "n_obj": 886.3333333333334
+  },
+  "pretrained vs scratch": {
+   "disagree": 0.08900265826523579,
+   "n_obj": 904.0
+  },
+  "scratch vs scratch": {
+   "disagree": 0.08649207443142659,
+   "n_obj": 878.5
+  },
+  "pretrained vs collapsed SSL (g5)": {
+   "disagree": 0.08982311049850678,
+   "n_obj": 912.3333333333334
+  },
+  "pretrained vs released ckpt": {
+   "disagree": 0.08742738997735551,
+   "n_obj": 888.0
+  },
+  "variant vs variant+SIGReg": {
+   "disagree": 0.08667257392274623,
+   "n_obj": 880.3333333333334
+  }
+ },
+ "detectors": [
+  "pristine.second.adljradial_s1_ft_second",
+  "pristine.second.adljradial_s2_ft_second",
+  "pristine.second.adljradial_s3_ft_second",
+  "pristine.second.hzenv_ftfinal",
+  "pristine.second.hzenv_gpu0",
+  "pristine.second.newckpt_adjepa",
+  "pristine.second.pristine_ftfinal",
+  "pristine.second.pristine_full_s1",
+  "pristine.second.pristine_full_s2",
+  "pristine.second.pristine_full_s3",
+  "pristine.second.psigft_s1",
+  "pristine.second.psigft_s2",
+  "pristine.second.psigft_s3",
+  "pristine.second.psiglj2ft_s1",
+  "pristine.second.psiglj2ft_s2",
+  "pristine.second.psiglj2ft_s3",
+  "pristine.second.psigljft_s1",
+  "pristine.second.psigljft_s2",
+  "pristine.second.psigljft_s3",
+  "pristine.second.psigplft_s1",
+  "pristine.second.psigplft_s2",
+  "pristine.second.psigplft_s3",
+  "pristine.second.rmaefull_s1_ft_second",
+  "pristine.second.rmaefull_s2_ft_second",
+  "pristine.second.rmaefull_s3_ft_second",
+  "pristine.second.theirenv_ft_s1",
+  "pristine.second.theirenv_ft_s2",
+  "pristine.second.theirenv_ft_s3",
+  "pristine.second.theirenv_ft_s4",
+  "pristine.second.theirenv_ft_s5",
+  "pristine.second.theirenv_ft_s6",
+  "pristine.second.theirenv_ft_s7",
+  "pristine.second.theirenv_ft_s8",
+  "sigreg.s_frozen.frozen_base",
+  "sigreg.s_frozen.frozen_g5",
+  "sigreg.s_ftctl_anchor1077.ftctl_anchor1077",
+  "sigreg.s_ftctl_iso200.ftctl_iso200",
+  "sigreg.s_ftctl_null5922.ftctl_null5922",
+  "sigreg.s_ftctlf_anchor1071.ftctlf_anchor1071",
+  "sigreg.s_ftctlf_iso205.ftctlf_iso205",
+  "sigreg.s_ftctlf_null7138.ftctlf_null7138",
+  "sigreg.s_sigregft_g1000.ft1000_g5",
+  "sigreg.s_sigregft_g200.ft200_g5",
+  "sigreg.second.base_s1",
+  "sigreg.second.base_s2",
+  "sigreg.second.base_s3",
+  "sigreg.second.ftpp001_s1",
+  "sigreg.second.ftpp005_s1",
+  "sigreg.second.ftpp005_s2",
+  "sigreg.second.ftpp005_s3",
+  "sigreg.second.ftpp005_s4",
+  "sigreg.second.ftpp005_s5",
+  "sigreg.second.ftpp01_s1",
+  "sigreg.second.g5_s1",
+  "sigreg.second.g5_s2",
+  "sigreg.second.g5_s3",
+  "sigreg.second.nest_c1_f2",
+  "sigreg.second.nest_c1_f3",
+  "sigreg.second.nest_c2_f2",
+  "sigreg.second.nest_c2_f3",
+  "sigreg.second.nest_c3_f2",
+  "sigreg.second.nest_c3_f3",
+  "sigreg.second.released_s1",
+  "sigreg.second.released_s2",
+  "sigreg.second.released_s3",
+  "sigreg.second.scratch_s1",
+  "sigreg.second.scratch_s2",
+  "sigreg.second.scratch_s3",
+  "sigreg.second.their_ft_final",
+  "sigreg.second.theirs_resume80",
+  "variant.second.cw30_s1_ft_second",
+  "variant.second.cw30_s2_ft_second",
+  "variant.second.cw30_s3_ft_second",
+  "variant.second.frozen_cw30_s1_second",
+  "variant.second.frozen_pristine_ssl_s1_second",
+  "variant.second.frozen_random_s1_second",
+  "variant.second.mysigft_s1",
+  "variant.second.mysigft_s2",
+  "variant.second.mysigft_s3",
+  "variant.second.pubssl_varft_s1",
+  "variant.second.pubssl_varft_s2",
+  "variant.second.pubssl_varft_s3",
+  "variant.second.segft_cw30_s1_ft_second",
+  "variant.second.segft_cw30_s2_ft_second",
+  "variant.second.segft_cw30_s3_ft_second",
+  "variant.second.varbaseft_s1",
+  "variant.second.varbaseft_s2",
+  "variant.second.varbaseft_s3",
+  "variant.second.varft_s1",
+  "variant.second.varft_s2",
+  "variant.second.varft_s3",
+  "variant.second.varradial_s1_ft_second",
+  "variant.second.varradial_s2_ft_second",
+  "variant.second.varradial_s3_ft_second",
+  "variant.second.varradialmy_s1_ft_second",
+  "variant.second.varradialmy_s2_ft_second",
+  "variant.second.varradialmy_s3_ft_second",
+  "variant.second.varsigft_s1",
+  "variant.second.varsigft_s2",
+  "variant.second.varsigft_s3",
+  "work.second.paper_repro",
+  "work.second.sigreg_n1",
+  "work.second.sigreg_n5"
+ ]
+}

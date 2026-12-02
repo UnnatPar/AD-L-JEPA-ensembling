@@ -1,0 +1,19 @@
+extracted pristine.second.theirenv_ft_s4
+extracted pristine.second.theirenv_ft_s5
+extracted pristine.second.theirenv_ft_s6
+extracted pristine.second.theirenv_ft_s7
+extracted pristine.second.theirenv_ft_s8
+full-val mAP: {'pristine.second.theirenv_ft_s1': 67.11, 'pristine.second.theirenv_ft_s2': 66.92, 'pristine.second.theirenv_ft_s3': 67.85, 'pristine.second.theirenv_ft_s4': 66.0, 'pristine.second.theirenv_ft_s5': 66.95, 'pristine.second.theirenv_ft_s6': 67.12, 'pristine.second.theirenv_ft_s7': 66.21, 'pristine.second.theirenv_ft_s8': 66.33}
+n=1  seed-split sd of diff 0.83 | drive-bootstrap sd (fixed split) 0.96 | combined sd 1.30
+n=2  seed-split sd of diff 0.61 | drive-bootstrap sd (fixed split) 0.68 | combined sd 0.93
+n=3  seed-split sd of diff 0.48 | drive-bootstrap sd (fixed split) 0.56 | combined sd 0.75
+n=4  seed-split sd of diff 0.42 | drive-bootstrap sd (fixed split) 0.47 | combined sd 0.64
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+The keyword argument 'parallel=True' was specified but no transformation for parallel execution was possible.
+
+
+File "../adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py", line 122:
+@numba.jit(nopython=True, parallel=True)
+def d3_box_overlap_kernel(boxes, qboxes, rinc, criterion=-1):
+^
+

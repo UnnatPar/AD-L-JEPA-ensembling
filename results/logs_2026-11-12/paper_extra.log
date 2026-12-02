@@ -1,0 +1,90 @@
+R {"n": 24, "seeds": [67.1148, 66.9174, 67.8522, 65.9954, 66.9511, 67.1203, 66.2078, 66.3292, 66.9425, 65.9223, 66.6358, 67.5834, 66.999, 66.0699, 66.6109, 65.5498, 66.5972, 66.7873, 66.7681, 66.427, 65.3971, 66.7963, 67.387, 67.6155], "mean": 66.69071395433569, "sd": 0.6269557344108801, "range": [65.39705322560606, 67.85219465049364], "best_of_3": {"own_sd": {"sd": 0.6269557344108801, "expected": 67.22130659236763, "p_ge_67_92": 0.07301433028406235}, "pooled_sd": {"sd": 0.6671002551234911, "expected": 67.2552809002467, "p_ge_67_92": 0.09488268205931705}, "empirical": {"n_triples": 2024, "mean":
+P {"n_detectors": 105, "classes": {"Car": {"n": 7874, "always": 0.6868173736347473, "contested": 0.20116840233680466, "never": 0.11201422402844806, "contested_miss_box_iou_055_070": 0.51596107530175, "contested_miss_no_box_iou_lt_01": 0.0015174506828528073}, "Pedestrian": {"n": 1739, "always": 0.3208740655549166, "contested": 0.4594594594594595, "never": 0.21966647498562392}, "Cyclist": {"n": 544, "always": 0.4797794117647059, "contested": 0.34375, "never": 0.17647058823529413}}, "expected_disagreement_share_01_09": 0.8558865225212801, "objects_share_01_09": 0.20252042926060845}
+D {"pretrained vs scratch": {"pairs": 267, "mean": 8.865014036186183, "sd": 0.2826432609027033}, "pretrained vs collapsed encoder (g5)": {"pairs": 267, "mean": 8.926999663338028, "sd": 0.3104092007018669}, "SIGReg vs non-SIGReg (pretrained)": {"pairs": 1518, "mean": 8.918257403559894, "sd": 0.2958089897130294}, "different configuration, pretrained only (baseline)": {"pairs": 3543, "mean": 8.886018718648964, "sd": 0.3111080009284697}, "n": {"pretrained": 89, "scratch": 3, "collapsed": 3, "sigreg": 23, "non_sigreg": 66}}
+V {"n_pv": 12, "classes": {"Car": {"n_never": 882, "pv_mean_find_rate": 0.09108087679516251, "share_found_by_majority_pv": 0.0691609977324263}, "Pedestrian": {"n_never": 382, "pv_mean_find_rate": 0.11082024432809773, "share_found_by_majority_pv": 0.08115183246073299}, "Cyclist": {"n_never": 96, "pv_mean_find_rate": 0.08854166666666667, "share_found_by_majority_pv": 0.07291666666666667}}}
+K {2: 6, 3: 6, 4: 6, 6: 6, 8: 6, 12: 6, 16: 6, 24: 6, 1: 95}
+S PC1 code base F 2.59 p 0.0586 | objective F 7.10 p 0.0002
+S PC2 code base F 7.83 p 0.0014 | objective F 3.57 p 0.0018
+S PC3 code base F 4.48 p 0.0056 | objective F 2.88 p 0.0086
+S PC4 code base F 1.26 p 0.1714 | objective F 0.97 p 0.4039
+S PC5 code base F 1.17 p 0.2260 | objective F 0.66 p 0.6499
+S PC6 code base F 1.81 p 0.1836 | objective F 4.95 p 0.0010
+A {"full": {"F": 1.6681118072621888, "p": 0.05682758743561711, "seed_sd": 0.667100255123491, "config_sd": 0.26941573159111704, "icc": 0.14023139976650922, "df": [21, 73]}, "n_per_config": {"pristine.second.adljradial_ft_second": 3, "pristine.second.theirenv_ft": 24, "variant.second.varft": 3, "sigreg.second.ftpp005": 5, "sigreg.second.scratch": 3, "variant.second.cw30_ft_second": 3, "variant.second.segft_cw30_ft_second": 3, "variant.second.varsigft": 3, "pristine.second.rmaefull_ft_second": 3, "variant.second.varradial_ft_second": 3, "variant.second.mysigft": 3, "variant.second.pubssl_varft": 3, "sigreg.second.g5": 3, "pristine.second.psigplft": 3, "sigreg.second.base": 9, "variant.second.varradialmy_ft_second": 3, "sigreg.second.released": 3, "variant.second.varbaseft": 3, "pristine.second.pristine_full": 3, "pristine.second.psiglj2ft": 3, "pristine.second.psigft": 3, "pristine.second.psi
+/mnt/sda1/up2093/adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py:10: NumbaDeprecationWarning: The 'nopython' keyword argument was not supplied to the 'numba.jit' decorator. The implicit default value for this argument is currently False, but it will be changed to True in Numba 0.59.0. See https://numba.readthedocs.io/en/stable/reference/deprecation.html#deprecation-of-object-mode-fall-back-behaviour-when-using-jit for details.
+  def get_thresholds(scores: np.ndarray, num_gt, num_sample_pts=41):
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 88 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 110 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 80 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 115 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 105 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 84 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 100 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 120 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 92 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 95 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 125 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 108 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 76 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 88 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/core/typed_passes.py:334: NumbaPerformanceWarning: 
+The keyword argument 'parallel=True' was specified but no transformation for parallel execution was possible.
+
+To find out why, try turning on parallel diagnostics, see https://numba.readthedocs.io/en/stable/user/parallel.html#diagnostics for help.
+
+File "../adljepa-variant/pcdet/datasets/kitti/kitti_object_eval_python/eval.py", line 122:
+@numba.jit(nopython=True, parallel=True)
+def d3_box_overlap_kernel(boxes, qboxes, rinc, criterion=-1):
+^
+
+  warnings.warn(errors.NumbaPerformanceWarning(msg,
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 110 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 80 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 115 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 105 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 88 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 84 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 100 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 120 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 92 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 95 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 125 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 108 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 76 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 124 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 96 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+E {"selected": {"set1": {"members": ["sigreg.second.scratch_s1", "pristine.second.theirenv_ft_s1", "variant.second.varft_s1", "variant.second.varsigft_s1", "variant.second.varradialmy_s1_ft_second", "pristine.second.rmaefull_s1_ft_second", "variant.second.cw30_s1_ft_second", "variant.second.segft_cw30_s1_ft_second"], "member_mean": 66.4099440034591, "fused": {"mAP": 71.39237827028995, "Car": 84.06664075077693, "Pedestrian": 57.51525839104722, "Cyclist": 72.59523566904572}}, "set2": {"members": ["sigreg.second.scratch_s2", "pristine.second.theirenv_ft_s2", "variant.second.varft_s2", "variant.second.varsigft_s2", "variant.second.varradialmy_s2_ft_second", "pristine.second.rmaefull_s2_ft_second", "variant.second.cw30_s2_ft_second", "variant.second.segft_cw30_s2_ft_second"], "member_mean": 66.67283381702589, "fused": {"mAP": 71.47868091645704, "Car": 83.87167957822312, "Pedestrian": 58.5820598
+E2 {"adljepa_blocks": [70.96726526873731, 70.87509316984365, 71.24594784458498], "fam8_sets": [71.39237827028995, 71.47868091645704, 71.71619049861154], "pred_sd_mean_of_8": 0.23585555706454822, "adljepa_member_means": [66.81101157794808, 66.53919669948517, 66.72193358557382], "fam8_member_means": [66.4099440034591, 66.67283381702589, 66.52581063142702], "sd_adljepa": 0.19308584605171786, "sd_fam8": 0.16768686470185917, "diff": 0.49964780073086956, "welch_t": 3.384015303022718, "welch_p_two_sided": 0.028526574568053787, "exact_perm_p_one_sided": 0.05}
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 116 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+/mnt/sda1/up2093/miniconda3/envs/adljepa/lib/python3.8/site-packages/numba/cuda/dispatcher.py:536: NumbaPerformanceWarning: Grid size 104 will likely result in GPU under-utilization due to low occupancy.
+  warn(NumbaPerformanceWarning(msg))
+saved paper_extra.json

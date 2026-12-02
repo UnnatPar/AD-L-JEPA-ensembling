@@ -1,0 +1,32 @@
+2026-11-28T15:13:42-05:00
+SKIP also_s17-24 (missing 1 result.pkl)
+SKIP occmae_s17-24 (missing 1 result.pkl)
+scratch_s1-8     AP mAP members 65.70 -> rescore 68.76 -> avg 69.95 | Car 81.61/81.86/83.94 Ped 50.14/54.12/56.36 Cyc 65.35/70.29/69.56
+scratch_s9-16    AP mAP members 66.02 -> rescore 69.14 -> avg 70.89 | Car 81.58/81.83/83.85 Ped 50.35/55.28/56.38 Cyc 66.12/70.29/72.43
+scratch_s17-24   AP mAP members 66.08 -> rescore 69.22 -> avg 70.49 | Car 81.55/81.64/83.48 Ped 50.61/55.15/56.72 Cyc 66.07/70.88/71.28
+also_s1-8        AP mAP members 66.34 -> rescore 69.07 -> avg 70.18 | Car 81.60/81.87/83.09 Ped 49.92/54.18/55.95 Cyc 67.50/71.16/71.51
+also_s9-16       AP mAP members 66.30 -> rescore 69.05 -> avg 70.59 | Car 81.44/81.63/83.01 Ped 50.41/54.11/56.85 Cyc 67.05/71.39/71.92
+occmae_s1-8      AP mAP members 66.24 -> rescore 68.36 -> avg 71.05 | Car 81.52/81.79/83.77 Ped 50.33/53.63/56.25 Cyc 66.87/69.66/73.13
+occmae_s9-16     AP mAP members 66.39 -> rescore 69.07 -> avg 70.64 | Car 81.58/81.71/83.74 Ped 50.39/54.15/56.28 Cyc 67.21/71.35/71.90
+adljepa_s1-8     AP mAP members 66.81 -> rescore 69.23 -> avg 70.97 | Car 81.66/81.76/83.99 Ped 51.42/54.86/57.20 Cyc 67.34/71.08/71.72
+adljepa_s9-16    AP mAP members 66.54 -> rescore 69.43 -> avg 70.88 | Car 81.68/81.70/83.72 Ped 51.04/55.21/57.59 Cyc 66.89/71.39/71.32
+adljepa_s17-24   AP mAP members 66.72 -> rescore 69.34 -> avg 71.25 | Car 81.65/81.81/83.99 Ped 51.73/57.41/57.67 Cyc 66.78/68.81/72.08
+M1 scratch bins by scratch_s1-8, gain in scratch_s9-16 (avg): k0:-0.02(n1541) k1:-0.03(n380) k2:+0.03(n249) k3:+0.11(n231) k4:+0.16(n242) k5:+0.25(n238) k6:+0.17(n328) k7:+0.12(n494) k8:+0.01(n6454)
+M1 scratch bins by scratch_s1-8, gain in scratch_s17-24 (avg): k0:-0.01(n1541) k1:+0.02(n380) k2:+0.03(n249) k3:+0.09(n231) k4:+0.16(n242) k5:+0.17(n238) k6:+0.20(n328) k7:+0.12(n494) k8:+0.01(n6454)
+M1 scratch bins by scratch_s9-16, gain in scratch_s1-8 (avg): k0:-0.01(n1511) k1:-0.00(n357) k2:+0.11(n263) k3:+0.16(n236) k4:+0.22(n260) k5:+0.22(n260) k6:+0.20(n337) k7:+0.11(n499) k8:+0.01(n6434)
+M1 scratch bins by scratch_s9-16, gain in scratch_s17-24 (avg): k0:-0.01(n1511) k1:-0.04(n357) k2:+0.07(n263) k3:+0.05(n236) k4:+0.19(n260) k5:+0.19(n260) k6:+0.20(n337) k7:+0.11(n499) k8:+0.01(n6434)
+M1 scratch bins by scratch_s17-24, gain in scratch_s1-8 (avg): k0:-0.01(n1484) k1:-0.00(n360) k2:+0.06(n297) k3:+0.16(n236) k4:+0.21(n249) k5:+0.25(n279) k6:+0.21(n318) k7:+0.12(n509) k8:+0.01(n6425)
+M1 scratch bins by scratch_s17-24, gain in scratch_s9-16 (avg): k0:-0.02(n1484) k1:-0.03(n360) k2:+0.02(n297) k3:+0.10(n236) k4:+0.17(n249) k5:+0.20(n279) k6:+0.19(n318) k7:+0.12(n509) k8:+0.01(n6425)
+M1 also bins by also_s1-8, gain in also_s9-16 (avg): k0:-0.02(n1544) k1:-0.06(n350) k2:-0.07(n275) k3:-0.02(n217) k4:+0.09(n238) k5:+0.13(n255) k6:+0.16(n307) k7:+0.11(n465) k8:+0.01(n6506)
+M1 also bins by also_s9-16, gain in also_s1-8 (avg): k0:-0.01(n1484) k1:-0.03(n353) k2:+0.01(n287) k3:+0.03(n246) k4:+0.09(n217) k5:+0.12(n250) k6:+0.18(n350) k7:+0.09(n503) k8:+0.01(n6467)
+M1 occmae bins by occmae_s1-8, gain in occmae_s9-16 (avg): k0:-0.02(n1516) k1:-0.02(n340) k2:+0.03(n253) k3:+0.09(n245) k4:+0.15(n245) k5:+0.21(n273) k6:+0.15(n322) k7:+0.10(n508) k8:+0.01(n6455)
+M1 occmae bins by occmae_s9-16, gain in occmae_s1-8 (avg): k0:-0.01(n1478) k1:+0.01(n327) k2:+0.04(n259) k3:+0.08(n265) k4:+0.15(n252) k5:+0.19(n249) k6:+0.15(n315) k7:+0.14(n498) k8:+0.01(n6514)
+M1 adljepa bins by adljepa_s1-8, gain in adljepa_s9-16 (avg): k0:-0.01(n1531) k1:+0.02(n319) k2:+0.04(n252) k3:+0.15(n243) k4:+0.20(n241) k5:+0.22(n246) k6:+0.22(n326) k7:+0.13(n539) k8:+0.01(n6460)
+M1 adljepa bins by adljepa_s1-8, gain in adljepa_s17-24 (avg): k0:-0.01(n1531) k1:-0.02(n319) k2:+0.06(n252) k3:+0.17(n243) k4:+0.19(n241) k5:+0.25(n246) k6:+0.19(n326) k7:+0.12(n539) k8:+0.01(n6460)
+M1 adljepa bins by adljepa_s9-16, gain in adljepa_s1-8 (avg): k0:-0.01(n1522) k1:-0.06(n347) k2:+0.03(n261) k3:+0.08(n238) k4:+0.12(n233) k5:+0.20(n275) k6:+0.16(n326) k7:+0.12(n493) k8:+0.01(n6462)
+M1 adljepa bins by adljepa_s9-16, gain in adljepa_s17-24 (avg): k0:-0.01(n1522) k1:-0.02(n347) k2:+0.07(n261) k3:+0.18(n238) k4:+0.24(n233) k5:+0.21(n275) k6:+0.17(n326) k7:+0.12(n493) k8:+0.01(n6462)
+M1 adljepa bins by adljepa_s17-24, gain in adljepa_s1-8 (avg): k0:-0.02(n1526) k1:-0.05(n328) k2:+0.02(n261) k3:+0.09(n241) k4:+0.15(n247) k5:+0.15(n254) k6:+0.18(n311) k7:+0.11(n500) k8:+0.01(n6489)
+M1 adljepa bins by adljepa_s17-24, gain in adljepa_s9-16 (avg): k0:-0.01(n1526) k1:-0.02(n328) k2:+0.10(n261) k3:+0.18(n241) k4:+0.20(n247) k5:+0.22(n254) k6:+0.21(n311) k7:+0.12(n500) k8:+0.01(n6489)
+wrote /mnt/sda1/up2093/deep/q48_mech.json
+EXIT 0
+2026-11-28T15:29:54-05:00

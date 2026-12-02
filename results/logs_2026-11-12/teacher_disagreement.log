@@ -1,0 +1,49 @@
+train extracts needed: 24 (10 cached)
+  extracted variant.second.varsigft_s2 in 19s
+  extracted pristine.second.rmaefull_s2_ft_second in 25s
+  extracted variant.second.cw30_s2_ft_second in 25s
+  extracted variant.second.segft_cw30_s2_ft_second in 26s
+  extracted variant.second.varradialmy_s2_ft_second in 25s
+  extracted sigreg.second.scratch_s3 in 26s
+  extracted sigreg.second.scratch_s2 in 27s
+  extracted variant.second.varft_s2 in 27s
+  extracted variant.second.varft_s3 in 10s
+  extracted pristine.second.rmaefull_s3_ft_second in 13s
+  extracted variant.second.varradialmy_s3_ft_second in 13s
+  extracted variant.second.segft_cw30_s3_ft_second in 13s
+  extracted variant.second.cw30_s3_ft_second in 15s
+  extracted variant.second.varsigft_s3 in 17s
+set1 val   disagreement %: all 8.74 +- 0.37 [7.88-9.65] | Car 6.90 Ped 15.82 Cyc 12.79
+set1 train disagreement %: all 6.60 +- 0.34 [6.02-7.30] | Car 4.66 Ped 14.56 Cyc 7.78
+set1 train @val thr: all 7.75
+   sigreg.second.scratch_s1                      train Car 92.28 Ped 70.29 Cyc 85.57 mAP 82.72 | val mAP 66.04
+   pristine.second.theirenv_ft_s1                train Car 92.75 Ped 72.06 Cyc 87.77 mAP 84.19 | val mAP 67.11
+   variant.second.varft_s1                       train Car 92.37 Ped 71.02 Cyc 87.80 mAP 83.73 | val mAP 66.43
+   variant.second.varsigft_s1                    train Car 92.81 Ped 74.11 Cyc 87.62 mAP 84.85 | val mAP 65.97
+   variant.second.varradialmy_s1_ft_second       train Car 92.54 Ped 72.10 Cyc 85.65 mAP 83.43 | val mAP 66.58
+   pristine.second.rmaefull_s1_ft_second         train Car 92.39 Ped 70.46 Cyc 86.25 mAP 83.03 | val mAP 66.13
+   variant.second.cw30_s1_ft_second              train Car 92.13 Ped 69.79 Cyc 85.53 mAP 82.48 | val mAP 66.85
+   variant.second.segft_cw30_s1_ft_second        train Car 92.47 Ped 71.58 Cyc 85.13 mAP 83.06 | val mAP 66.16
+set2 val   disagreement %: all 8.81 +- 0.29 [8.30-9.39] | Car 7.00 Ped 15.75 Cyc 12.93
+set2 train disagreement %: all 6.63 +- 0.26 [6.17-7.21] | Car 4.61 Ped 14.90 Cyc 7.87
+set2 train @val thr: all 7.89
+   sigreg.second.scratch_s2                      train Car 92.11 Ped 70.24 Cyc 85.30 mAP 82.55 | val mAP 66.24
+   pristine.second.theirenv_ft_s2                train Car 92.36 Ped 73.52 Cyc 87.35 mAP 84.41 | val mAP 66.92
+   variant.second.varft_s2                       train Car 92.20 Ped 71.37 Cyc 84.64 mAP 82.74 | val mAP 67.40
+   variant.second.varsigft_s2                    train Car 92.68 Ped 72.50 Cyc 88.57 mAP 84.58 | val mAP 66.82
+   variant.second.varradialmy_s2_ft_second       train Car 92.44 Ped 75.07 Cyc 87.65 mAP 85.06 | val mAP 66.88
+   pristine.second.rmaefull_s2_ft_second         train Car 92.71 Ped 72.34 Cyc 86.03 mAP 83.69 | val mAP 66.68
+   variant.second.cw30_s2_ft_second              train Car 92.20 Ped 69.73 Cyc 86.38 mAP 82.77 | val mAP 67.27
+   variant.second.segft_cw30_s2_ft_second        train Car 92.13 Ped 70.73 Cyc 84.70 mAP 82.52 | val mAP 65.18
+set3 val   disagreement %: all 8.89 +- 0.32 [8.35-9.76] | Car 6.95 Ped 16.34 Cyc 13.08
+set3 train disagreement %: all 6.59 +- 0.27 [6.05-7.29] | Car 4.67 Ped 14.37 Cyc 8.01
+set3 train @val thr: all 7.76
+   sigreg.second.scratch_s3                      train Car 92.31 Ped 70.03 Cyc 86.00 mAP 82.78 | val mAP 66.10
+   pristine.second.theirenv_ft_s3                train Car 92.27 Ped 70.50 Cyc 86.13 mAP 82.97 | val mAP 67.85
+   variant.second.varft_s3                       train Car 92.49 Ped 72.11 Cyc 85.53 mAP 83.38 | val mAP 66.40
+   variant.second.varsigft_s3                    train Car 92.45 Ped 71.67 Cyc 86.21 mAP 83.44 | val mAP 66.81
+   variant.second.varradialmy_s3_ft_second       train Car 92.54 Ped 72.37 Cyc 85.96 mAP 83.63 | val mAP 66.48
+   pristine.second.rmaefull_s3_ft_second         train Car 92.68 Ped 71.63 Cyc 87.55 mAP 83.95 | val mAP 65.52
+   variant.second.cw30_s3_ft_second              train Car 92.54 Ped 69.90 Cyc 85.05 mAP 82.50 | val mAP 65.77
+   variant.second.segft_cw30_s3_ft_second        train Car 92.65 Ped 72.99 Cyc 86.95 mAP 84.20 | val mAP 67.26
+wrote /mnt/sda1/up2093/deep/teacher_disagreement.json
